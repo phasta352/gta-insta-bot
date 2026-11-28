@@ -2,7 +2,7 @@
   "telegram_offset": 889593718,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795874907.9877646,
+  "last_scout": 1795878511.9608712,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2558,7 +2558,21 @@
     "36b8a7be4d67a58e": 1795874917.174109,
     "eda978c94f5bfb8a": 1795874917.174109,
     "9e7ad61e5d413f6f": 1795874917.174109,
-    "a94eea14052a434f": 1795874917.174109
+    "a94eea14052a434f": 1795874917.174109,
+    "39c5b140ab7d5a37": 1795878521.862228,
+    "1ae76fa83b11909e": 1795878521.862228,
+    "d001849472f778bf": 1795878521.862228,
+    "114b903f7c0c5f09": 1795878521.862228,
+    "140d6a6ab1778817": 1795878521.862228,
+    "a1c759b4176a5d05": 1795878521.862228,
+    "bde62419fa48baa8": 1795878521.862228,
+    "159d1efab80e0951": 1795878521.862228,
+    "53fce8b12f1fbe7a": 1795878521.862228,
+    "5a971998e13ca2cb": 1795878521.862228,
+    "b78607143842d28e": 1795878521.862228,
+    "512558c2d7729fde": 1795878521.862228,
+    "38412f6f48c081fc": 1795878521.862228,
+    "9fb0166252bd407b": 1795878521.862228
   },
   "drafts": {
     "c4643081cb": {
@@ -2836,6 +2850,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
       "text_message_id": 747
+    },
+    "bde1b7b03e": {
+      "id": "bde1b7b03e",
+      "created": 1795878551.9461257,
+      "headline": "Rockstar spent months animating GTA 6 characters with full hands",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-took-so-long-partly-because-rockstar-took-months-to-animate-characters-with-their-hands-full-but-darn-it-it-matters/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795878548/gta-bot/bde1b7b03e-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795878548/gta-bot/bde1b7b03e-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795878549/gta-bot/bde1b7b03e-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795878549/gta-bot/bde1b7b03e-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795878550/gta-bot/bde1b7b03e-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795878551/gta-bot/bde1b7b03e-4.jpg"
+      ],
+      "full_caption": "Even carrying a coffee is a big deal in GTA 6. 🥤\n\nRockstar's director of animation, Mike Jones, says the team spent months on how Jason and Lucia handle everyday actions when their hands are busy, like opening doors, using a phone or reloading. It's a small detail, but it shows how much care went into the game.\n\nWhat tiny GTA 6 detail impressed you the most?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTA #Gaming #GamingNews #GTA6News #Animation",
+      "alt_text": "Graphic with the headline about Rockstar spending months animating GTA 6 characters who have their hands full.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "Hands full, new problems",
+          "text": "If Jason or Lucia hold a sandwich in one hand and a drink in the other, the devs had to rethink phone use, hugs, door opening and even weapon reloads."
+        },
+        {
+          "title": "The hip-bump door",
+          "text": "Jones says Lucia may turn her back and open a door with her hip when her hands are occupied. He says it took months of development, but it matters."
+        },
+        {
+          "title": "Three versions of everything",
+          "text": "On Bluesky, Jones said every item interaction got three versions: both hands free, only the right hand free, and only the left hand free."
+        },
+        {
+          "title": "A pain now, a payoff later",
+          "text": "Jones called the process a massive pain. Once every interaction could cope with busy hands, though, the game logic got easier. Some animations were also reused for crouching."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
+      "text_message_id": 753
     }
   },
   "queue": [],
@@ -3507,12 +3561,12 @@
     1795810208.0821538,
     1795856941.9207914,
     1795864142.0383506,
-    1795867769.4864771
+    1795867769.4864771,
+    1795878553.4995759
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
@@ -3541,6 +3595,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996636/Vice_City_20.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg"
   ]
 }
