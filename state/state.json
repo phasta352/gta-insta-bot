@@ -2594,46 +2594,6 @@
     "0534b50d15d08802": 1795882118.971101
   },
   "drafts": {
-    "c4643081cb": {
-      "id": "c4643081cb",
-      "created": 1795795762.6844552,
-      "headline": "Rockstar dev explains why he voted against the union deal",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-dev-defends-rockstar-after-landslide-vote-against-union-deal-says-its-the-best-place-ive-ever-worked-and-it-was-endlessly-frustrating-to-see-people-imply-otherwise/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795795759/gta-bot/c4643081cb-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795795759/gta-bot/c4643081cb-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795795760/gta-bot/c4643081cb-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795795760/gta-bot/c4643081cb-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795795761/gta-bot/c4643081cb-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795795762/gta-bot/c4643081cb-4.jpg"
-      ],
-      "full_caption": "A GTA VI developer is speaking out after Rockstar North staff voted against union recognition. 📣\n\nVehicle AI programmer Thomas March shared on LinkedIn why he voted no, calling Rockstar the best workplace he's had. He stressed these are his personal views, and other current and former devs have shared different perspectives.\n\nSwipe for the vote numbers and the context.\n\nWhat's your take on the vote?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #RockstarNorth #GamingNews #GameDev #LeonidaDaily #VideoGames",
-      "alt_text": "News graphic with the headline about a Rockstar developer explaining why he voted against a union recognition deal.",
-      "score": 5,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "The vote result",
-          "text": "Turnout was 93.2%. 1,163 Rockstar employees voted against the union recognition deal and 381 voted for it, a split of 75.3% to 24.7%. The ballot began in early November."
-        },
-        {
-          "title": "A dev explains his choice",
-          "text": "Associate principal vehicle AI programmer Thomas March posted on LinkedIn that he voted against recognition. He said these are his own views and called Rockstar the best place he's worked."
-        },
-        {
-          "title": "His reasons",
-          "text": "March said Rockstar rewards individual creativity and that a union would come between close working relationships. He also praised the trust, the benefits and the management, and said any overtime was his own choice."
-        },
-        {
-          "title": "Not the only voice",
-          "text": "Some former devs have taken a different view, and the IWGB has criticised the company's practices. One animation programmer said he worries about layoffs. March's view is one perspective among many."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_05.jpg",
-      "text_message_id": 697
-    },
     "850d50c560": {
       "id": "850d50c560",
       "created": 1795799333.2845635,
@@ -3617,8 +3577,6 @@
     }
   ],
   "drafts_sent": [
-    1795709421.8226151,
-    1795709453.35184,
     1795712998.2120404,
     1795759773.769674,
     1795759796.2218812,
