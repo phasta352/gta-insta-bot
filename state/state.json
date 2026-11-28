@@ -2611,25 +2611,6 @@
     "7320e979ca880cb1": 1795885722.3941174
   },
   "drafts": {
-    "850d50c560": {
-      "id": "850d50c560",
-      "created": 1795799333.2845635,
-      "headline": "GTA VI Reportedly Sells 53 Million Copies in Week One",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeEZMUEN1UGZkNlpSZ3ZjazlLdGFkSUZnZC1KeU1PNzZfdXF4Njh5VzJ4WUFmUmxlOVdwNW92aFBwd2FVMURQWlYzRjFFcFZ3aE96UE1EZUtMcEI1OVk1X3gtYU9nRmctaGdFVFg4d1JXQkJGSUJHOUtSVC0tTE1KOGdxYnk2OWhqcktRV2dmX2JWemJEMG4tTFRLUkxFOHdk?oc=5",
-      "source": "RockstarINTEL",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795799332/gta-bot/850d50c560-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795799332/gta-bot/850d50c560-0.jpg"
-      ],
-      "full_caption": "53 million copies in one week? That's the number making the rounds. 🚨\n\nAccording to RockstarINTEL, GTA VI hit 53 million copies sold in its first week, generating $4.7 billion. If that holds up, it would be a huge opening for the Leonida crime saga. We only have the headline so far, so treat the figures as reported until Rockstar or Take-Two confirm them.\n\nWhere do you think the launch numbers will land? 👀\n\nSource: RockstarINTEL\n\n#GTAVI #GTA6 #RockstarGames #Leonida #ViceCity #GTANews #TakeTwo #VideoGameSales #GamingNews #SalesRecord",
-      "alt_text": "News graphic reading 'GTA VI reportedly sells 53 million copies in week one' with the RECORDS label, in the style of The Leonida Daily.",
-      "score": 9,
-      "reel_url": null,
-      "category": "RECORDS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
-      "text_message_id": 699
-    },
     "8c0c69c29e": {
       "id": "8c0c69c29e",
       "created": 1795802942.3301263,
@@ -3632,7 +3613,6 @@
     }
   ],
   "drafts_sent": [
-    1795712998.2120404,
     1795759773.769674,
     1795759796.2218812,
     1795763343.93318,
