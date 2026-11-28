@@ -2,7 +2,7 @@
   "telegram_offset": 889593718,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795889309.913937,
+  "last_scout": 1795892929.3183253,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2623,7 +2623,24 @@
     "e461f651c69c6485": 1795889318.7264009,
     "6586a3bf12eeccd0": 1795889318.7264009,
     "2ae2ce7bb516f7ab": 1795889318.7264009,
-    "82a2ef8f07193141": 1795889318.7264009
+    "82a2ef8f07193141": 1795889318.7264009,
+    "384bc5e3e6349f5e": 1795892938.3732295,
+    "6fac77988026880d": 1795892938.3732295,
+    "8ffcdac846c1c525": 1795892938.3732295,
+    "febd402340011b19": 1795892938.3732295,
+    "c7932872f3e62fc5": 1795892938.3732295,
+    "394f4853c470d66f": 1795892938.3732295,
+    "6c3ae7fdfa398bec": 1795892938.3732295,
+    "6884a3ea4bbf9640": 1795892938.3732295,
+    "a71d3b0a37c0efe8": 1795892938.3732295,
+    "590affacc851634c": 1795892938.3732295,
+    "e35eef2a7a521e3c": 1795892938.3732295,
+    "79b2c2c7200774c3": 1795892938.3732295,
+    "b872827eccf2d83e": 1795892938.3732295,
+    "2ecdd06773dd74fb": 1795892938.3732295,
+    "7662f1dd9e4eef69": 1795892938.3732295,
+    "2bdcd82972cc7e9f": 1795892938.3732295,
+    "e7743b828d14cdd2": 1795892938.3732295
   },
   "drafts": {
     "dcffa44bc2": {
@@ -2939,6 +2956,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg",
       "text_message_id": 765
+    },
+    "dc22f7e635": {
+      "id": "dc22f7e635",
+      "created": 1795892947.0221615,
+      "headline": "GTA Online Independence Day Bonuses Are Coming",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdnhfWE82dXIxSTA3cjVaMURMdGZzeGhoMkNjUnhham1XUDVJY1FpYWRSSkZzWEZxV1c3X3dKOUtWN1BRckMtNnJDckg1ZmloMGx2bTlkTTNsWmZLcm5zN3RDRFMwN21MeU1ydWJIMUJkSHFEM2VIeEpnODZhakwyUm41b3ROWC10SVVhLUJR?oc=5",
+      "source": "Rockstar Games",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795892946/gta-bot/dc22f7e635-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795892946/gta-bot/dc22f7e635-0.jpg"
+      ],
+      "full_caption": "Independence Day is coming to GTA Online. 🎆\n\nRockstar Games has announced Independence Day bonuses for GTA Online. The headline is all we have for now, so we can't confirm which bonuses are included or how long they last. Check Rockstar's official channels for the full details before you plan your sessions.\n\nWhich GTA Online activity would you grind first if the rewards get a boost?\n\nSource: Rockstar Games\n\n#GTAOnline #GTAVI #GrandTheftAutoVI #RockstarGames #GTA #Leonida #GTAOnlineBonuses #IndependenceDay #GTANews #Gaming",
+      "alt_text": "Graphic announcing Independence Day bonuses coming to GTA Online, with the Leonida Daily branding.",
+      "score": 9,
+      "reel_url": null,
+      "category": "GTA ONLINE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
+      "text_message_id": 767
     }
   },
   "queue": [],
@@ -3610,12 +3646,12 @@
     1795882137.245852,
     1795882153.531855,
     1795885745.4303553,
-    1795885755.6392784
+    1795885755.6392784,
+    1795892948.0890124
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Jason_Duval_15.jpg",
@@ -3644,6 +3680,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_10.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg"
   ]
 }
