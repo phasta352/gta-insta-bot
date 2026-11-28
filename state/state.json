@@ -2,7 +2,7 @@
   "telegram_offset": 889593718,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795882108.1161766,
+  "last_scout": 1795885714.2018795,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2591,7 +2591,24 @@
     "e04dd0098e73c7fd": 1795882118.971101,
     "c512f4506a86319f": 1795882118.971101,
     "41ea2aed9074d198": 1795882118.971101,
-    "0534b50d15d08802": 1795882118.971101
+    "0534b50d15d08802": 1795882118.971101,
+    "bef2712b77ad4469": 1795885722.3941174,
+    "6837737882b0fa02": 1795885722.3941174,
+    "95b38c6be2aef71e": 1795885722.3941174,
+    "e9429b82467d5af6": 1795885722.3941174,
+    "1c03b1e2e9f5a46a": 1795885722.3941174,
+    "badf25e7fcf5fd24": 1795885722.3941174,
+    "a08b41feef467484": 1795885722.3941174,
+    "3e1efd3545d00b69": 1795885722.3941174,
+    "d3569a16a2c2619f": 1795885722.3941174,
+    "dc80cdcf36b689de": 1795885722.3941174,
+    "43e41252cb8d0ff9": 1795885722.3941174,
+    "163799554c46e55e": 1795885722.3941174,
+    "f6869c2e339ccf20": 1795885722.3941174,
+    "740bc80620009f67": 1795885722.3941174,
+    "65218705501c1588": 1795885722.3941174,
+    "aabbb83bb47ef6be": 1795885722.3941174,
+    "7320e979ca880cb1": 1795885722.3941174
   },
   "drafts": {
     "850d50c560": {
@@ -2928,6 +2945,44 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_10.jpg",
       "text_message_id": 761
+    },
+    "3e8ed3ccbd": {
+      "id": "3e8ed3ccbd",
+      "created": 1795885744.2242103,
+      "headline": "GTA 6 Guide: Unlock More Hair and Makeup for Jason and Lucia",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1BYzhwSFNoQzF6R2o4bEV2d0xPZ2dJRV9vckUyb2wtSDU5ZS1fZG9ia3FBOHpTT1c0dFRYbHRCYWxiNk45cFlXTUFfT1U3Q3pwOV9vTVdwNGxWTmJmOXI5SXU4WnZ3cjJwSnRKY3hDU0Y4ZzdMLUpr?oc=5",
+      "source": "GameSpot",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795885743/gta-bot/3e8ed3ccbd-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795885743/gta-bot/3e8ed3ccbd-0.jpg"
+      ],
+      "full_caption": "Want a fresher look for Jason and Lucia? 💄\n\nGameSpot has published a guide on unlocking extra hair and makeup options for both protagonists in GTA 6. The guide centres on magazine styles as the way to expand your choices. If you like customising your character, it's worth a read before you spend time hunting around Leonida.\n\nWe'll keep an eye out for more tips on character customisation.\n\nWhich look are you going for first: Jason or Lucia?\n\nSource: GameSpot\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #Jason #Lucia #RockstarGames #GTA6Guide #GTA6Tips #GamingNews",
+      "alt_text": "Graphic with the text 'GTA 6 Guide: Unlock More Hair and Makeup for Jason and Lucia' under a GUIDE label.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
+      "text_message_id": 763
+    },
+    "6451473556": {
+      "id": "6451473556",
+      "created": 1795885754.5718358,
+      "headline": "GTA 6 Stores Will Have Specially Curated Inventories",
+      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQZm4zeDlScG9MWFBQQ2g3MDN0M2JPVmx2TkRBODIxdk5VaDU0d3ZmLUF0bkVyRHh2OUg0bi1Dd3M3b0c0b3VqckkzTF9DS21FNFBUYnJvc29Wbm1CUmozWWlCejNiZTdBbmpHenV4cFpwYU9vZXZjLUUzZXJmZGNDVWtMRE1TeDBPb2RpUXlEOXNjLUxXTnpMR0IxUndtdXh1UXdURUI0dnJhaXl4TFdTUDFmU0pvM2xYZlRXNWNxUWRrcFR2RTRIYzRDLVJ3RDFWRVlTcl9kS2FqUUFkT2EyUjVyTUxiWWYxWmdwLWpjRWRFdTF1XzNFQllxa0xTWmJpY1lGbXo0MXJwVVJueGMzWGxXeTBmbUZNaEt2bmlIaFdpYjJqS0pkWXhIRlVnanBTdTBib0k3ZUJCa0h4VHdLYkIzZENYQXl4c3JBUEdHY05iZUpMVGVMR3E5ekpMYkxfc0JDRjBlR0hYem80a0hSbw?oc=5",
+      "source": "TechRadar",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795885753/gta-bot/6451473556-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795885753/gta-bot/6451473556-0.jpg"
+      ],
+      "full_caption": "Your GTA 6 wardrobe could be more personal than ever 👕\n\nAccording to a GTA 6 developer, every store across Leonida has a specially curated inventory. The aim is to give players a real sense of uniqueness when putting together looks for Jason and Lucia. The dev says they hope it lets players leave a \"stamp of individuality\" on their characters.\n\nThe headline doesn't say which stores or items to expect, so we'll wait for more details. Still, it suggests shopping around could matter for your style.\n\nWhich would you rather do: hunt for rare outfits in different stores, or find one favourite shop and stick with it?\n\nSource: TechRadar\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTA #GTANews #Gaming #GamingNews #JasonAndLucia",
+      "alt_text": "Graphic with the headline 'GTA 6 Stores Will Have Specially Curated Inventories' in the style of a gaming news post.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg",
+      "text_message_id": 765
     }
   },
   "queue": [],
@@ -3598,13 +3653,13 @@
     1795867769.4864771,
     1795878553.4995759,
     1795882137.245852,
-    1795882153.531855
+    1795882153.531855,
+    1795885745.4303553,
+    1795885755.6392784
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
@@ -3632,6 +3687,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_10.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_10.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg"
   ]
 }
