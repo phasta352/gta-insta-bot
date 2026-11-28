@@ -2,7 +2,7 @@
   "telegram_offset": 889593718,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795892929.3183253,
+  "last_scout": 1795896533.6092985,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2640,7 +2640,15 @@
     "2ecdd06773dd74fb": 1795892938.3732295,
     "7662f1dd9e4eef69": 1795892938.3732295,
     "2bdcd82972cc7e9f": 1795892938.3732295,
-    "e7743b828d14cdd2": 1795892938.3732295
+    "e7743b828d14cdd2": 1795892938.3732295,
+    "1f458c016ec5cd7b": 1795896540.4297516,
+    "50c4547cf0b3c859": 1795896540.4297516,
+    "9b8c744f987b8257": 1795896540.4297516,
+    "b6edd0b223ce1526": 1795896540.4297516,
+    "37c10ab0b5cc02a5": 1795896540.4297516,
+    "c983f7a598a17ba0": 1795896540.4297516,
+    "ffa6fee9508faa95": 1795896540.4297516,
+    "378bc08c263d20bd": 1795896540.4297516
   },
   "drafts": {
     "38c206405b": {
@@ -2935,6 +2943,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
       "text_message_id": 767
+    },
+    "4d04abb73d": {
+      "id": "4d04abb73d",
+      "created": 1795896559.5493891,
+      "headline": "How Long Is GTA 6? One Estimate Says 50 to 200 Hours",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFeXlPSE1SNGxBM0xsR0xBY0FDR2UyaUhiRkhxajFrQ3pXOUtuVXFGMUxyU1JhR19XTU5QSG40bUJ2MzR5MWtLaS1LQVEtcHg0ZGdwdUdNR0Z2X0lzaDV6TUNmOA?oc=5",
+      "source": "eGamers.io",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795896559/gta-bot/4d04abb73d-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795896559/gta-bot/4d04abb73d-0.jpg"
+      ],
+      "full_caption": "How long will you be in Leonida? One estimate has an answer. 🌴\n\nA report from eGamers puts GTA 6 at somewhere between 50 and 200 hours, depending on how you play. That's a huge gap, so it likely comes down to whether you stick to the main path or explore everything else. Treat it as an estimate, not an official playtime from Rockstar.\n\nAre you a straight-to-the-finish player or a 200-hour completionist?\n\nSource: eGamers.io\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTA #GTANews #Gaming #GamingNews #OpenWorld",
+      "alt_text": "Graphic with the headline asking how long GTA 6 is, showing an estimate range of 50 to 200 hours.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
+      "text_message_id": 769
     }
   },
   "queue": [],
@@ -3607,12 +3634,12 @@
     1795882153.531855,
     1795885745.4303553,
     1795885755.6392784,
-    1795892948.0890124
+    1795892948.0890124,
+    1795896561.2198036
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Jason_Duval_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
@@ -3641,6 +3668,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_10.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg"
   ]
 }
