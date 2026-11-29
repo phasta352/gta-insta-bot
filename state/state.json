@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795950512.1131186,
+  "last_scout": 1795954111.9901204,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2721,7 +2721,17 @@
     "3ba7512214b3d0bc": 1795950519.8836977,
     "e437fd56fc9d3675": 1795950519.8836977,
     "d6f88aefa7eafd54": 1795950519.8836977,
-    "ccfef7fa1c1223e8": 1795950519.8836977
+    "ccfef7fa1c1223e8": 1795950519.8836977,
+    "22aa0739f28f6d11": 1795954120.4007046,
+    "11e226e4ef068f63": 1795954120.4007046,
+    "9ad68a3f0df544cf": 1795954120.4007046,
+    "a7ce6bb8bbfb45cc": 1795954120.4007046,
+    "fad71775d34e9e06": 1795954120.4007046,
+    "b519c85a16c7b941": 1795954120.4007046,
+    "5e2d70ee9b55f418": 1795954120.4007046,
+    "cfc24347712722f3": 1795954120.4007046,
+    "cce57c019c0f7bc8": 1795954120.4007046,
+    "4de4d2ab0d20ed56": 1795954120.4007046
   },
   "drafts": {
     "4fb0bc88e0": {
@@ -2957,6 +2967,65 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
       "text_message_id": 780
+    },
+    "e3b4bc0c26": {
+      "id": "e3b4bc0c26",
+      "created": 1795954147.206049,
+      "headline": "Rockstar rewrote GTA 6's vehicle simulation for every type",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954143/gta-bot/e3b4bc0c26-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954143/gta-bot/e3b4bc0c26-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954144/gta-bot/e3b4bc0c26-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954144/gta-bot/e3b4bc0c26-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954145/gta-bot/e3b4bc0c26-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954146/gta-bot/e3b4bc0c26-4.jpg"
+      ],
+      "full_caption": "Every vehicle in GTA 6 has been rebuilt under the hood. 🚗 Rockstar technical director Ben Lyons says the vehicle simulation was completely rewritten for every vehicle type, adding more detail, realism and believability. Aircraft get especially deep treatment, with weather and part-by-part damage in play. ✈️ Which vehicle are you keenest to test first?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Rockstar #RockstarGames #Leonida #GTANews #VehiclePhysics #GTA #Gaming",
+      "alt_text": "Graphic with the headline that Rockstar completely rewrote the vehicle simulation for every vehicle type in GTA 6.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "A full vehicle rewrite",
+          "text": "Rockstar technical director Ben Lyons says the vehicle simulation was completely rewritten for every vehicle type. The goal: more detail, realism, authenticity and believability."
+        },
+        {
+          "title": "Aircraft get deep detail",
+          "text": "Aircraft simulate each individual airfoil, propeller and control surface, plus different engine types. Turbulence from clouds and varying weather conditions can affect them."
+        },
+        {
+          "title": "Damage hits part by part",
+          "text": "The extra fidelity lets the game model damage and breakage on each part of an aircraft in more variable ways. Players will have to fight those effects to avoid crashing."
+        },
+        {
+          "title": "How it feels on the ground",
+          "text": "GamesRadar+'s writer says sports cars, motorcycles and off-road trucks feel noticeably more grounded, if sometimes a bit more unwieldy. That's one writer's impression."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
+      "text_message_id": 787
+    },
+    "026bdeed87": {
+      "id": "026bdeed87",
+      "created": 1795954159.2522743,
+      "headline": "GTA 6 Player Hits 100% Just Nine Days After Launch",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXI0RnVaZGxzZmpqdEQxaThab1E5R1E3YjBrZWlBRDdDRVYxNTFlUmVkNUZYNmZUMWZTUlRmTkg1cnoxYkJNU2MycXptR1JEVDQ0SkFDanE4OE5IVGNKZlBNb2RBNm9DSXhVckxYT25VWWlTUC00aG1kR2FyTUw4VXlISGNTQXFHektIM1lVaF8?oc=5",
+      "source": "GAMINGbible",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954158/gta-bot/026bdeed87-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954158/gta-bot/026bdeed87-0.jpg"
+      ],
+      "full_caption": "Nine days. That's all one player reportedly needed to hit 100% completion in GTA 6. 🏆\n\nAccording to GAMINGbible, the feat also unlocked a rare achievement. That's a huge milestone for a game this big, and it's sure to spark debate about how fast completionists can really go.\n\nWe'll share more details once they're confirmed.\n\nDo you plan to chase 100% right away, or take your time exploring Leonida?\n\nSource: GAMINGbible\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTANews #Gaming #100Percent #Achievements #GamingCommunity",
+      "alt_text": "News graphic with the headline 'GTA 6 Player Hits 100% Just Nine Days After Launch' in the style of The Leonida Daily.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
+      "text_message_id": 789
     }
   },
   "queue": [
@@ -3676,15 +3745,13 @@
     1795932578.2370205,
     1795936133.1291394,
     1795943344.3589592,
-    1795950537.3923204
+    1795950537.3923204,
+    1795954149.67777,
+    1795954160.794212
   ],
-  "feed_errors": {
-    "Google News: GTA Online Rockstar": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=GTA+Online+Rockstar+when%3A1d&hl=en-US&gl=US&ceid=US:en"
-  },
+  "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996607/Port_Gellhorn_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996704/Cal_Hampton_03.jpg",
@@ -3712,6 +3779,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg"
   ]
 }
