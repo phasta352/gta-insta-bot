@@ -2724,25 +2724,6 @@
     "ccfef7fa1c1223e8": 1795950519.8836977
   },
   "drafts": {
-    "87cfa5b185": {
-      "id": "87cfa5b185",
-      "created": 1795864140.8957243,
-      "headline": "Players Are Finding an Unexpected Pastime in GTA VI: Birdwatching",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSG9NWWE2U2VnbGM4NlhWV1gzeFpneEQ2U2tEVmJFX1RtNG10X1ZxUHF0UklHMVgxajhwb2hNQ3gzUngxZUstczVnYm5wVlhCSWl0M0xhb09WcVpLaHpIM3QwLUxGVHFvcXJjVC0tVTJ6RERCWFF2VFBWOEhwamZxaWtHV3FZYThDV1lOZGhjRW5QMS1FRDkwY09iM1RGNjhySEZDbjZJZnN2Q1d2WXhLLVhTZ9IBxwFBVV95cUxQRHlLX1NpOGdhaUZfbDFwN2N0Y1JORnFiR2FBSlg4eTZhekpnSzNEeXJoRncwOXBhai1NcUtZQmQ1Q0o2Z0VGT0R2R1pnR0lnRmFJNmJLM2k4bVV4bFc4LWptTUpGMGdMcTdUMmQzWVpEX1Zab1BySXhOMHZoLWE2b3hzVGZWTzhjZ1hDWFlwUVBQdWtOOS1nMTR4U2VGWHdCVlBLUkNYclktV0FPanFZWEFNRzVZMlc1YjdhYUJmQkdkR3dYLTJJ?oc=5",
-      "source": "Cleveland.com",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795864140/gta-bot/87cfa5b185-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795864140/gta-bot/87cfa5b185-0.jpg"
-      ],
-      "full_caption": "Forget the heists for a minute, because some players are kicking back with birdwatching in GTA VI. 🐦\n\nAccording to a Cleveland.com report, it's an unexpected pastime that players are discovering in the game. It's a good reminder that Leonida's world has plenty to see beyond the chaos, and the community is finding its own ways to enjoy it.\n\nHave you spotted any wildlife worth stopping for? Tell us where in the comments!\n\nSource: Cleveland.com\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #Leonida #GTACommunity #Birdwatching #GamingNews #OpenWorld #HiddenGems",
-      "alt_text": "News graphic with the headline about players discovering birdwatching as an unexpected pastime in GTA VI.",
-      "score": 7,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996636/Vice_City_20.jpg",
-      "text_message_id": 741
-    },
     "4fb0bc88e0": {
       "id": "4fb0bc88e0",
       "created": 1795867767.7716758,
@@ -2979,28 +2960,6 @@
     }
   },
   "queue": [
-    {
-      "id": "5c14ae4962",
-      "created": 1795932576.3570988,
-      "headline": "Rockstar Announces GTA VI Updates, Including a Weather Fix",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlBYYnRINkxBbkxaYkZXdHZvLU8yYnRweTM1Y0JIUHVUSng5b2pqckRDcGNJU2luSElfSmM0NVU5enozckZhblRadnBvQ1NlV2xWbUhRR2hEbm96TG1FSFNaaXU1Sm5NTTZpUHZlNG5kOGdvTXJHTl9HeVdaS0twYWNXWVBwcjFQUjVHaTliVTA?oc=5",
-      "source": "Yahoo Tech",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795932575/gta-bot/5c14ae4962-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795932575/gta-bot/5c14ae4962-0.jpg"
-      ],
-      "full_caption": "Rockstar has announced new updates for GTA VI, and one of them is a fix for a weather issue. 🌦️\n\nThe headline confirms the fix is part of the announced updates. We don't have the full details yet, so we're not guessing at what exactly was wrong or what else is included. We'll share more once the full details are out.\n\nHave you run into weather problems in Leonida? Tell us in the comments!\n\nSource: Yahoo Tech\n\n#GTAVI #GTA6 #RockstarGames #Leonida #GTANews #PatchNotes #GameUpdate #ViceCity #Gaming #GamingNews",
-      "alt_text": "News graphic reading 'Rockstar Announces GTA VI Updates, Including a Weather Fix' in the style of The Leonida Daily.",
-      "score": 9,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1795943910/gta-bot/5c14ae4962-reel.mp4",
-      "category": "PATCH NOTES",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
-      "text_message_id": 771,
-      "kind": "carousel",
-      "post_now": false,
-      "approved_at": 1795944188.5363321
-    },
     {
       "id": "5c14ae4962",
       "created": 1795932576.3570988,
@@ -3683,11 +3642,17 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjdtOVBHb19CV0Z2WGxqR29ZaENoclUzQTVtcldXbE9MVXgtOVM5RWRvNzJwalE1aEV5cE8xV3VYT3Z1aWQzcnJoUHBleHNjazk4R1hoczFIX29ZYWtRdUFNRllVUHk2aWRiSGN5dnJoNm9LbkpZNzBqQUx2ZzVhenprY2NHMmhtQy1xd3BB?oc=5",
       "at": 1795948726.4613688,
       "media_id": "18142140445634969"
+    },
+    {
+      "id": "5c14ae4962",
+      "headline": "Rockstar Announces GTA VI Updates, Including a Weather Fix",
+      "kind": "carousel",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlBYYnRINkxBbkxaYkZXdHZvLU8yYnRweTM1Y0JIUHVUSng5b2pqckRDcGNJU2luSElfSmM0NVU5enozckZhblRadnBvQ1NlV2xWbUhRR2hEbm96TG1FSFNaaXU1Sm5NTTZpUHZlNG5kOGdvTXJHTl9HeVdaS0twYWNXWVBwcjFQUjVHaTliVTA?oc=5",
+      "at": 1795952356.8430495,
+      "media_id": "18159597889509861"
     }
   ],
   "drafts_sent": [
-    1795777782.371236,
-    1795777792.2870758,
     1795784958.8816707,
     1795788556.753453,
     1795795764.414591,
