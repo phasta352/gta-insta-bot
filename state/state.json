@@ -2,7 +2,7 @@
   "telegram_offset": 889593718,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795932547.8343146,
+  "last_scout": 1795936114.908868,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2685,7 +2685,11 @@
     "dcd70ec5729e8da7": 1795932557.975614,
     "ae320f562b5a6ac9": 1795932557.975614,
     "3ecb068c65c2c8de": 1795932557.975614,
-    "a4277ba98dc0ca4a": 1795932557.975614
+    "a4277ba98dc0ca4a": 1795932557.975614,
+    "9c093cb576012738": 1795936121.3484843,
+    "927542ad3c7f3612": 1795936121.3484843,
+    "052d6f4984073d53": 1795936121.3484843,
+    "ebea44fcf1894c6d": 1795936121.3484843
   },
   "drafts": {
     "0363a0aa56": {
@@ -2959,6 +2963,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
       "text_message_id": 771
+    },
+    "6da0e1b021": {
+      "id": "6da0e1b021",
+      "created": 1795936131.2453003,
+      "headline": "Analyst Estimates GTA 6 Sold 53 Million Copies in Week One",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ05xYkoyUGpyY014OTJUSGRUeUlleXhvNjJlM3RCVVZMaUpKZkgyUVdYNGMwbHJmVWd6SXd3UlNmeVZOVzNURlVmS3BqNWlTcnZVZXBTRkYyTk9MVXd2ZjMybmExeUdwRHlCUkI2ZFUwem5PWEc1d29FTS1CVHdPdXJ3ZERQZk9QQUVGSGR4WUFNZ2tzekhvSm8wYw?oc=5",
+      "source": "eGamers.io",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795936130/gta-bot/6da0e1b021-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795936130/gta-bot/6da0e1b021-0.jpg"
+      ],
+      "full_caption": "53 million copies in a single week? That's the estimate making the rounds. 📈\n\nAnalytics firm Alinea Analytics puts GTA 6's launch-week sales at 53 million copies, according to eGamers.io. This is a third-party estimate, not an official sales figure from Rockstar or Take-Two, so treat it as an analyst's projection until the publisher shares its own numbers.\n\nIf it holds up, it would show just how huge Leonida's debut was. Do you think the official numbers will match?\n\nSource: eGamers.io\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #Leonida #GTANews #GamingNews #VideoGameSales #AlineaAnalytics",
+      "alt_text": "News graphic reading that Alinea Analytics estimates GTA 6 sold 53 million copies in its launch week.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
+      "text_message_id": 773
     }
   },
   "queue": [],
@@ -3631,12 +3654,12 @@
     1795885755.6392784,
     1795892948.0890124,
     1795896561.2198036,
-    1795932578.2370205
+    1795932578.2370205,
+    1795936133.1291394
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Jason_Duval_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
@@ -3665,6 +3688,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg"
   ]
 }
