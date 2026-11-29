@@ -2,7 +2,7 @@
   "telegram_offset": 889593718,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795939711.5360317,
+  "last_scout": 1795943320.354787,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2696,7 +2696,12 @@
     "69e534e47ede3ec3": 1795939720.1161566,
     "ce1e4b637e3e520b": 1795939720.1161566,
     "e59346cd4790e311": 1795939720.1161566,
-    "add97551376e162a": 1795939720.1161566
+    "add97551376e162a": 1795939720.1161566,
+    "0c43124225c1599b": 1795943326.6369123,
+    "bbf4b3151fa18323": 1795943326.6369123,
+    "831dcac8150b2f5d": 1795943326.6369123,
+    "67d39960e20649fc": 1795943326.6369123,
+    "92a3b090e2143caf": 1795943326.6369123
   },
   "drafts": {
     "0363a0aa56": {
@@ -2989,6 +2994,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
       "text_message_id": 773
+    },
+    "401f1d321e": {
+      "id": "401f1d321e",
+      "created": 1795943342.8835871,
+      "headline": "GTA 6 Reportedly Hits a $3.79B Day",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYjdtOVBHb19CV0Z2WGxqR29ZaENoclUzQTVtcldXbE9MVXgtOVM5RWRvNzJwalE1aEV5cE8xV3VYT3Z1aWQzcnJoUHBleHNjazk4R1hoczFIX29ZYWtRdUFNRllVUHk2aWRiSGN5dnJoNm9LbkpZNzBqQUx2ZzVhenprY2NHMmhtQy1xd3BB?oc=5",
+      "source": "shattered.io",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795943342/gta-bot/401f1d321e-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795943342/gta-bot/401f1d321e-0.jpg"
+      ],
+      "full_caption": "A $3.79 billion day? That's the headline number being linked to GTA 6 right now. 💰\n\nShattered.io is running a piece on how that single-day figure stacks up against the biggest games of all time. We only have the headline so far, so the full breakdown and the ranking aren't confirmed here.\n\nWe'll update you if Rockstar or Take-Two share official numbers.\n\nWhere do you think GTA 6 lands among the all-time greats?\n\nSource: shattered.io\n\n#GTA6 #GTAVI #RockstarGames #Leonida #GTAOnline #GamingNews #VideoGameRecords #TakeTwo #ViceCity #GamingCommunity",
+      "alt_text": "News graphic with the text 'GTA 6 Reportedly Hits a $3.79B Day' for The Leonida Daily.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg",
+      "text_message_id": 775
     }
   },
   "queue": [],
@@ -3661,12 +3685,12 @@
     1795892948.0890124,
     1795896561.2198036,
     1795932578.2370205,
-    1795936133.1291394
+    1795936133.1291394,
+    1795943344.3589592
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
@@ -3695,6 +3719,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg"
   ]
 }
