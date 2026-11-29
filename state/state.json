@@ -2,7 +2,7 @@
   "telegram_offset": 889593718,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795896533.6092985,
+  "last_scout": 1795932547.8343146,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2648,7 +2648,44 @@
     "37c10ab0b5cc02a5": 1795896540.4297516,
     "c983f7a598a17ba0": 1795896540.4297516,
     "ffa6fee9508faa95": 1795896540.4297516,
-    "378bc08c263d20bd": 1795896540.4297516
+    "378bc08c263d20bd": 1795896540.4297516,
+    "ca691e801600008f": 1795932557.975614,
+    "03a73eda7bde6aea": 1795932557.975614,
+    "9075dbd96e438790": 1795932557.975614,
+    "7d93fd15b1586ac9": 1795932557.975614,
+    "269ba70cee32c3c0": 1795932557.975614,
+    "7969684226d87868": 1795932557.975614,
+    "0e6191e44a6137ca": 1795932557.975614,
+    "0b6a89314d5045a9": 1795932557.975614,
+    "d5bf3f1e6fbbe1e3": 1795932557.975614,
+    "b684bed3ff735e88": 1795932557.975614,
+    "be44e859fe3bb11a": 1795932557.975614,
+    "3c2f169612fabfa7": 1795932557.975614,
+    "4483cd372c4660a7": 1795932557.975614,
+    "6e00934657067ed5": 1795932557.975614,
+    "b25896fc1a2ffab2": 1795932557.975614,
+    "cc67feef638412c2": 1795932557.975614,
+    "d8a800f9db788875": 1795932557.975614,
+    "de770e1c668cb164": 1795932557.975614,
+    "e0c63b331e96f08a": 1795932557.975614,
+    "dbb65814ced657ee": 1795932557.975614,
+    "bbf135b16ad26d46": 1795932557.975614,
+    "93ef550dedcb1398": 1795932557.975614,
+    "f94ca2ba53dcf52b": 1795932557.975614,
+    "52853489653f8f5b": 1795932557.975614,
+    "f4bada24310aa631": 1795932557.975614,
+    "16e6cbdf74ee6cc7": 1795932557.975614,
+    "8b604a0e23710155": 1795932557.975614,
+    "fe552dd5b5611e32": 1795932557.975614,
+    "d67cfe8071dfb5af": 1795932557.975614,
+    "619295b1a9e22ae6": 1795932557.975614,
+    "e98d3f8331694fe9": 1795932557.975614,
+    "cb456a793d7ab8d1": 1795932557.975614,
+    "31aed9b4626a8b97": 1795932557.975614,
+    "dcd70ec5729e8da7": 1795932557.975614,
+    "ae320f562b5a6ac9": 1795932557.975614,
+    "3ecb068c65c2c8de": 1795932557.975614,
+    "a4277ba98dc0ca4a": 1795932557.975614
   },
   "drafts": {
     "0363a0aa56": {
@@ -2903,6 +2940,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
       "text_message_id": 769
+    },
+    "5c14ae4962": {
+      "id": "5c14ae4962",
+      "created": 1795932576.3570988,
+      "headline": "Rockstar Announces GTA VI Updates, Including a Weather Fix",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlBYYnRINkxBbkxaYkZXdHZvLU8yYnRweTM1Y0JIUHVUSng5b2pqckRDcGNJU2luSElfSmM0NVU5enozckZhblRadnBvQ1NlV2xWbUhRR2hEbm96TG1FSFNaaXU1Sm5NTTZpUHZlNG5kOGdvTXJHTl9HeVdaS0twYWNXWVBwcjFQUjVHaTliVTA?oc=5",
+      "source": "Yahoo Tech",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795932575/gta-bot/5c14ae4962-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795932575/gta-bot/5c14ae4962-0.jpg"
+      ],
+      "full_caption": "Rockstar has announced new updates for GTA VI, and one of them is a fix for a weather issue. 🌦️\n\nThe headline confirms the fix is part of the announced updates. We don't have the full details yet, so we're not guessing at what exactly was wrong or what else is included. We'll share more once the full details are out.\n\nHave you run into weather problems in Leonida? Tell us in the comments!\n\nSource: Yahoo Tech\n\n#GTAVI #GTA6 #RockstarGames #Leonida #GTANews #PatchNotes #GameUpdate #ViceCity #Gaming #GamingNews",
+      "alt_text": "News graphic reading 'Rockstar Announces GTA VI Updates, Including a Weather Fix' in the style of The Leonida Daily.",
+      "score": 9,
+      "reel_url": null,
+      "category": "PATCH NOTES",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
+      "text_message_id": 771
     }
   },
   "queue": [],
@@ -3552,8 +3608,6 @@
     }
   ],
   "drafts_sent": [
-    1795759773.769674,
-    1795759796.2218812,
     1795763343.93318,
     1795777782.371236,
     1795777792.2870758,
@@ -3576,12 +3630,12 @@
     1795885745.4303553,
     1795885755.6392784,
     1795892948.0890124,
-    1795896561.2198036
+    1795896561.2198036,
+    1795932578.2370205
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Jason_Duval_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
@@ -3610,6 +3664,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg"
   ]
 }
