@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 889593722,
+  "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
   "last_scout": 1795943320.354787,
@@ -2937,25 +2937,6 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
       "text_message_id": 769
-    },
-    "5c14ae4962": {
-      "id": "5c14ae4962",
-      "created": 1795932576.3570988,
-      "headline": "Rockstar Announces GTA VI Updates, Including a Weather Fix",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlBYYnRINkxBbkxaYkZXdHZvLU8yYnRweTM1Y0JIUHVUSng5b2pqckRDcGNJU2luSElfSmM0NVU5enozckZhblRadnBvQ1NlV2xWbUhRR2hEbm96TG1FSFNaaXU1Sm5NTTZpUHZlNG5kOGdvTXJHTl9HeVdaS0twYWNXWVBwcjFQUjVHaTliVTA?oc=5",
-      "source": "Yahoo Tech",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795932575/gta-bot/5c14ae4962-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795932575/gta-bot/5c14ae4962-0.jpg"
-      ],
-      "full_caption": "Rockstar has announced new updates for GTA VI, and one of them is a fix for a weather issue. 🌦️\n\nThe headline confirms the fix is part of the announced updates. We don't have the full details yet, so we're not guessing at what exactly was wrong or what else is included. We'll share more once the full details are out.\n\nHave you run into weather problems in Leonida? Tell us in the comments!\n\nSource: Yahoo Tech\n\n#GTAVI #GTA6 #RockstarGames #Leonida #GTANews #PatchNotes #GameUpdate #ViceCity #Gaming #GamingNews",
-      "alt_text": "News graphic reading 'Rockstar Announces GTA VI Updates, Including a Weather Fix' in the style of The Leonida Daily.",
-      "score": 9,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1795943910/gta-bot/5c14ae4962-reel.mp4",
-      "category": "PATCH NOTES",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
-      "text_message_id": 771
     }
   },
   "queue": [
@@ -2980,6 +2961,50 @@
       "kind": "carousel",
       "post_now": false,
       "approved_at": 1795943914.5191524
+    },
+    {
+      "id": "5c14ae4962",
+      "created": 1795932576.3570988,
+      "headline": "Rockstar Announces GTA VI Updates, Including a Weather Fix",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlBYYnRINkxBbkxaYkZXdHZvLU8yYnRweTM1Y0JIUHVUSng5b2pqckRDcGNJU2luSElfSmM0NVU5enozckZhblRadnBvQ1NlV2xWbUhRR2hEbm96TG1FSFNaaXU1Sm5NTTZpUHZlNG5kOGdvTXJHTl9HeVdaS0twYWNXWVBwcjFQUjVHaTliVTA?oc=5",
+      "source": "Yahoo Tech",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795932575/gta-bot/5c14ae4962-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795932575/gta-bot/5c14ae4962-0.jpg"
+      ],
+      "full_caption": "Rockstar has announced new updates for GTA VI, and one of them is a fix for a weather issue. 🌦️\n\nThe headline confirms the fix is part of the announced updates. We don't have the full details yet, so we're not guessing at what exactly was wrong or what else is included. We'll share more once the full details are out.\n\nHave you run into weather problems in Leonida? Tell us in the comments!\n\nSource: Yahoo Tech\n\n#GTAVI #GTA6 #RockstarGames #Leonida #GTANews #PatchNotes #GameUpdate #ViceCity #Gaming #GamingNews",
+      "alt_text": "News graphic reading 'Rockstar Announces GTA VI Updates, Including a Weather Fix' in the style of The Leonida Daily.",
+      "score": 9,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1795943910/gta-bot/5c14ae4962-reel.mp4",
+      "category": "PATCH NOTES",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
+      "text_message_id": 771,
+      "kind": "carousel",
+      "post_now": false,
+      "approved_at": 1795944188.5363321
+    },
+    {
+      "id": "5c14ae4962",
+      "created": 1795932576.3570988,
+      "headline": "Rockstar Announces GTA VI Updates, Including a Weather Fix",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSlBYYnRINkxBbkxaYkZXdHZvLU8yYnRweTM1Y0JIUHVUSng5b2pqckRDcGNJU2luSElfSmM0NVU5enozckZhblRadnBvQ1NlV2xWbUhRR2hEbm96TG1FSFNaaXU1Sm5NTTZpUHZlNG5kOGdvTXJHTl9HeVdaS0twYWNXWVBwcjFQUjVHaTliVTA?oc=5",
+      "source": "Yahoo Tech",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795932575/gta-bot/5c14ae4962-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795932575/gta-bot/5c14ae4962-0.jpg"
+      ],
+      "full_caption": "Rockstar has announced new updates for GTA VI, and one of them is a fix for a weather issue. 🌦️\n\nThe headline confirms the fix is part of the announced updates. We don't have the full details yet, so we're not guessing at what exactly was wrong or what else is included. We'll share more once the full details are out.\n\nHave you run into weather problems in Leonida? Tell us in the comments!\n\nSource: Yahoo Tech\n\n#GTAVI #GTA6 #RockstarGames #Leonida #GTANews #PatchNotes #GameUpdate #ViceCity #Gaming #GamingNews",
+      "alt_text": "News graphic reading 'Rockstar Announces GTA VI Updates, Including a Weather Fix' in the style of The Leonida Daily.",
+      "score": 9,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1795943910/gta-bot/5c14ae4962-reel.mp4",
+      "category": "PATCH NOTES",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
+      "text_message_id": 771,
+      "kind": "reel",
+      "post_now": false,
+      "approved_at": 1795944188.536334
     }
   ],
   "published": [
