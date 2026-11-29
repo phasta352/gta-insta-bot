@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795979314.062711,
+  "last_scout": 1795982909.6094034,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2799,7 +2799,16 @@
     "f2bae8b9bf8b27db": 1795979323.4886322,
     "27f7e4c7406a85c8": 1795979323.4886322,
     "591e8e2e827d771f": 1795979323.4886322,
-    "b70b9043cb2ed1bb": 1795979323.4886322
+    "b70b9043cb2ed1bb": 1795979323.4886322,
+    "99e6fe93ad912bbe": 1795982916.5800867,
+    "98720ff93a721574": 1795982916.5800867,
+    "e9b2c5ac1e6ca184": 1795982916.5800867,
+    "728691840382e07c": 1795982916.5800867,
+    "6dbe63bd5405d92b": 1795982916.5800867,
+    "40c76f7f12b7a33f": 1795982916.5800867,
+    "7d075c28c2be1309": 1795982916.5800867,
+    "a5dd7cf7b2704486": 1795982916.5800867,
+    "9f283a54b793428a": 1795982916.5800867
   },
   "drafts": {
     "4d04abb73d": {
@@ -2974,6 +2983,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
       "text_message_id": 798
+    },
+    "d0c10afa21": {
+      "id": "d0c10afa21",
+      "created": 1795982941.5483313,
+      "headline": "Catch Me if You Can: GTA 6 Trophy Guide Is Live",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMW5qM0QwaVREcklqZGM0YVFHaW55VGc4TkhGekZZVE1YSmxIZExTMXBXUHU3TlJjUmlya01Fc3FkV1NZaVo0YWVjSFI1aTFILVZxclJpOVI3bnV5N2QzdFJfWWhBalo4RF9oa0NLN3UtVW1LcW9iSERzNkJ1c3M0aTJHNkI?oc=5",
+      "source": "Push Square",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795982941/gta-bot/d0c10afa21-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795982941/gta-bot/d0c10afa21-0.jpg"
+      ],
+      "full_caption": "Trophy hunters, this one's for you. 🏆\n\nPush Square has published a walkthrough for the GTA 6 trophy \"Catch Me if You Can\". The guide also covers how to make an \"unscheduled departure\" at VCIA. If you're chasing the full trophy list, it's worth a look before you start.\n\nHave you picked up this trophy yet, or is it still on your to-do list?\n\nSource: Push Square\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Trophy #TrophyGuide #PlayStation #PS5 #ViceCity #Leonida #GamingNews",
+      "alt_text": "Graphic with the text 'Catch Me if You Can: GTA 6 Trophy Guide Is Live' for a Grand Theft Auto VI trophy walkthrough.",
+      "score": 5,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
+      "text_message_id": 800
     }
   },
   "queue": [],
@@ -3676,12 +3704,12 @@
     1795964937.489555,
     1795964954.3256228,
     1795972160.0616012,
-    1795979357.3778298
+    1795979357.3778298,
+    1795982942.9975915
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
@@ -3710,6 +3738,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg"
   ]
 }
