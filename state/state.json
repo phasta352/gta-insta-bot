@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795968530.0071073,
+  "last_scout": 1795972121.9556112,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2769,7 +2769,15 @@
     "60df86f061c2a548": 1795968537.8106906,
     "92870c035dd37296": 1795968537.8106906,
     "4ed14172b5c9d8d3": 1795968537.8106906,
-    "2468898ca707d443": 1795968537.8106906
+    "2468898ca707d443": 1795968537.8106906,
+    "bc0d06d918ccff79": 1795972130.5547197,
+    "c6858639dbc9f60a": 1795972130.5547197,
+    "da825dbd318373b3": 1795972130.5547197,
+    "a0ce31db489a5ba9": 1795972130.5547197,
+    "f3405d209a16d0e3": 1795972130.5547197,
+    "11fa0fa29f195828": 1795972130.5547197,
+    "fbcd7caca2c97cd0": 1795972130.5547197,
+    "71f3ba1c96f6af21": 1795972130.5547197
   },
   "drafts": {
     "3e8ed3ccbd": {
@@ -2963,6 +2971,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg",
       "text_message_id": 794
+    },
+    "204b37cad3": {
+      "id": "204b37cad3",
+      "created": 1795972158.317899,
+      "headline": "Take-Two CEO: GTA 6 Skipped Generative AI",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBmUmNSaTVmTDJYZVJKMndWYVphb3loX0R2NzR5Q1FDWFcxWXhNMWdXT2x2clB6WU1jSllrSlJWRFRyLWNwLUY0?oc=5",
+      "source": "Digg",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795972157/gta-bot/204b37cad3-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795972157/gta-bot/204b37cad3-0.jpg"
+      ],
+      "full_caption": "GTA 6 reportedly didn't use generative AI. 🤖\n\nAccording to a report citing charlieINTEL, Take-Two's CEO says Grand Theft Auto VI skipped generative AI. We only have the headline so far, so the context, wording and what exactly it covers are still unclear.\n\nAI in game development is a hot topic with fans, which is why a comment on the biggest game around gets attention. We'll update when fuller details are available.\n\nDoes it matter to you whether GTA 6 was made with or without generative AI? Tell us below.\n\nSource: Digg (via charlieINTEL)\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #TakeTwo #Leonida #GTANews #GamingNews #GenerativeAI #VideoGames",
+      "alt_text": "News graphic with the text 'Take-Two CEO: GTA 6 Skipped Generative AI' for The Leonida Daily.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
+      "text_message_id": 796
     }
   },
   "queue": [],
@@ -3644,7 +3671,6 @@
     }
   ],
   "drafts_sent": [
-    1795799334.5124712,
     1795799386.0007565,
     1795802944.3600543,
     1795806565.4269645,
@@ -3668,12 +3694,12 @@
     1795954149.67777,
     1795954160.794212,
     1795964937.489555,
-    1795964954.3256228
+    1795964954.3256228,
+    1795972160.0616012
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996704/Cal_Hampton_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
@@ -3702,6 +3728,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg"
   ]
 }
