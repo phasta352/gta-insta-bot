@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1795975714.6267715,
+  "last_scout": 1795979314.062711,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2791,7 +2791,15 @@
     "9e08211585a1f22a": 1795975723.1975546,
     "4c467c1e35298537": 1795975723.1975546,
     "b415e30e609ed73f": 1795975723.1975546,
-    "5582b671f5dbf404": 1795975723.1975546
+    "5582b671f5dbf404": 1795975723.1975546,
+    "15f08a58659b690e": 1795979323.4886322,
+    "afb455d05546085c": 1795979323.4886322,
+    "0dc8d798350f54eb": 1795979323.4886322,
+    "b17c429def827525": 1795979323.4886322,
+    "f2bae8b9bf8b27db": 1795979323.4886322,
+    "27f7e4c7406a85c8": 1795979323.4886322,
+    "591e8e2e827d771f": 1795979323.4886322,
+    "b70b9043cb2ed1bb": 1795979323.4886322
   },
   "drafts": {
     "dc22f7e635": {
@@ -2966,6 +2974,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
       "text_message_id": 796
+    },
+    "791814538b": {
+      "id": "791814538b",
+      "created": 1795979356.0923083,
+      "headline": "GTA VI Cracks YouTube's Top 100 Most Watched Music Artists",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaGU2dlpBNTVobjBNNWxxdEZDN2Z2NEVGYW9YUDFZTnNQaHpQU1BqMGROS2RNNUQtQWkwRElubDhKQ19jWFRGbXdaMnhqNThvN01IeU5hS1VQVXJQZnJQZ0xVQ1IwQmxIZUFZVWVwZ01VbENkaWF1X2NwSWs4WWZOMWpKSTZBT3NHclNvdVJLOG1JMDJsTHVZ?oc=5",
+      "source": "PPC Land",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795979355/gta-bot/791814538b-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795979355/gta-bot/791814538b-0.jpg"
+      ],
+      "full_caption": "GTA VI is now showing up in a music chart. 🎵\n\nPPC Land reports that Grand Theft Auto VI has become one of YouTube's 100 most watched music artists. It's an unusual spot for a game, and it shows how much attention the series is getting on the platform. The report doesn't give us exact figures, so we'll wait for more details.\n\nAre you surprised to see GTA VI in a music ranking?\n\nSource: PPC Land\n\n#GTAVI #GTA6 #GrandTheftAuto #GrandTheftAutoVI #RockstarGames #Leonida #YouTube #GTANews #GamingNews #ViceCity",
+      "alt_text": "News graphic with the headline that Grand Theft Auto VI has become one of YouTube's 100 most watched music artists.",
+      "score": 5,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
+      "text_message_id": 798
     }
   },
   "queue": [],
@@ -3669,12 +3696,12 @@
     1795954160.794212,
     1795964937.489555,
     1795964954.3256228,
-    1795972160.0616012
+    1795972160.0616012,
+    1795979357.3778298
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_05.jpg",
@@ -3703,6 +3730,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg"
   ]
 }
