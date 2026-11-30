@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796054917.46486,
+  "last_scout": 1796058521.0789783,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3050,7 +3050,32 @@
     "accf8dac997d4496": 1796054930.4522142,
     "3fae5672aecde869": 1796054930.4522142,
     "7df8d65878e8818c": 1796054930.4522142,
-    "0830167dd3cc353c": 1796054930.4522142
+    "0830167dd3cc353c": 1796054930.4522142,
+    "cd1b3d68570adb87": 1796058532.8469214,
+    "4e7f88a1f28f9d26": 1796058532.8469214,
+    "9d4ab16c52b56d94": 1796058532.8469214,
+    "e356a10c105350ad": 1796058532.8469214,
+    "bb44d4e3897ede80": 1796058532.8469214,
+    "46048e616539af12": 1796058532.8469214,
+    "03d223be13355549": 1796058532.8469214,
+    "4f4715b55f42de23": 1796058532.8469214,
+    "df34d49291c0c26f": 1796058532.8469214,
+    "7f5984347899945b": 1796058532.8469214,
+    "6841617d16f62770": 1796058532.8469214,
+    "f91bf2166078f1f0": 1796058532.8469214,
+    "9207bdf28b0c16b1": 1796058532.8469214,
+    "e6302119e43f4bd6": 1796058532.8469214,
+    "e125bd82a6c1f587": 1796058532.8469214,
+    "26c11977e87bc649": 1796058532.8469214,
+    "e60e300b8029ce39": 1796058532.8469214,
+    "e2b0d474e829f5a4": 1796058532.8469214,
+    "ee0ca4a62b8e4a20": 1796058532.8469214,
+    "d6962a8259ba1641": 1796058532.8469214,
+    "d162db1fb8989b57": 1796058532.8469214,
+    "22cadfb133bc1bf5": 1796058532.8469214,
+    "23c6457cd6695f1c": 1796058532.8469214,
+    "dc8de7df4ccf8384": 1796058532.8469214,
+    "0127a101bdda2123": 1796058532.8469214
   },
   "drafts": {
     "204b37cad3": {
@@ -3461,6 +3486,86 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
       "text_message_id": 848
+    },
+    "6006feb0fe": {
+      "id": "6006feb0fe",
+      "created": 1796058581.6704729,
+      "headline": "GTA 6 Kitty Litter Labs: How to Spot All 20 and Earn $40K",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-kitty-litter-labs/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058544/gta-bot/6006feb0fe-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058544/gta-bot/6006feb0fe-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058545/gta-bot/6006feb0fe-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058546/gta-bot/6006feb0fe-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058548/gta-bot/6006feb0fe-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058549/gta-bot/6006feb0fe-4.jpg"
+      ],
+      "full_caption": "Want an easy $40,000 in Vice City? Start torching Kitty Litter labs. 🔥\n\nThere are 20 of them across the city's districts, and each one you destroy pays $2,000. Pink smoke, orange vents and a Spin On This van outside are the giveaways. Swipe for the key tips.\n\nWhich district are you hitting first?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAuto6 #GTAVI #ViceCity #Leonida #GTA6Guide #GTA6Tips #RockstarGames #Gaming #GTA6Money",
+      "alt_text": "Graphic with the headline about finding all 20 Kitty Litter labs in GTA 6 and earning $40,000.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796058580/gta-bot/6006feb0fe-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "20 labs, $40,000 payout",
+          "text": "There are 20 Kitty Litter labs spread across Vice City's districts. Destroying each one earns $2,000, so wiping them all out adds up to $40,000."
+        },
+        {
+          "title": "How to spot a lab",
+          "text": "Look for pink smoke rising from a chimney, orange ventilation tubes and pink chemical bottles. Every lab has a Spin On This laundry van parked outside, and some are guarded."
+        },
+        {
+          "title": "Map and loot tips",
+          "text": "Labs are enterable buildings, so they look darker than their neighbours on the map. Many hide small cash or healing items in vents, under floorboards or on tables."
+        },
+        {
+          "title": "How to destroy a lab",
+          "text": "Shoot one of the pink beakers to start a fire. Some cooks aren't hostile and can be talked to. Playing non-lethally? Move any wounded NPCs out before the lab goes up."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
+      "text_message_id": 855
+    },
+    "7ac54c5634": {
+      "id": "7ac54c5634",
+      "created": 1796058612.3324482,
+      "headline": "All 31 Port Gellhorn standout vehicles in GTA 6",
+      "url": "https://www.polygon.com/gta-6-standout-vehicles-port-gellhorn-locations-list-grand-theft-auto/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058606/gta-bot/7ac54c5634-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058606/gta-bot/7ac54c5634-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058607/gta-bot/7ac54c5634-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058609/gta-bot/7ac54c5634-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058611/gta-bot/7ac54c5634-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796058611/gta-bot/7ac54c5634-4.jpg"
+      ],
+      "full_caption": "31 standout vehicles are waiting for you in Port Gellhorn 🚗 Polygon's guide says the list runs from a colorful mobility scooter and unique bicycles to some of the fastest cars in the game, thanks to the nearby racetrack. Scan each one with the WAiNK app to collect it. Some don't stay put, so revisit if a spot is empty. Which one are you hunting first?\nSource: Polygon\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #PortGellhorn #StandoutVehicles #GTA6Guide #GTA6Tips #RockstarGames #GamingNews",
+      "alt_text": "Graphic with the headline 'All 31 Port Gellhorn standout vehicles in GTA 6' for a Grand Theft Auto VI collectibles guide.",
+      "score": 6,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "31 vehicles to find",
+          "text": "Polygon counts 31 standout vehicles in GTA 6's Port Gellhorn region. They range from a colorful mobility scooter and several unique bicycles to some of the fastest cars in the game."
+        },
+        {
+          "title": "Why the fast cars?",
+          "text": "The nearby racetrack is the reason top-speed machines show up in the mix. The guide also covers Draper Island, Wild Hog Point and Gellhorn Raceway, plus a tiny slice of Frogswater."
+        },
+        {
+          "title": "How to collect them",
+          "text": "Open the WAiNK app in-game and scan each vehicle. That's all it takes to add it to your collection."
+        },
+        {
+          "title": "Not all are permanent",
+          "text": "In Polygon's testing, some vehicles aren't always at their spot. If one is missing, come back later and check again. The guide will be updated if more turn up."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996695/Real_Dimez_02.jpg",
+      "text_message_id": 861
     }
   },
   "queue": [],
@@ -4142,8 +4247,6 @@
     }
   ],
   "drafts_sent": [
-    1795885745.4303553,
-    1795885755.6392784,
     1795892948.0890124,
     1795896561.2198036,
     1795932578.2370205,
@@ -4169,13 +4272,13 @@
     1796047788.1676445,
     1796051340.3338847,
     1796054943.293764,
-    1796054999.072088
+    1796054999.072088,
+    1796058586.270139,
+    1796058615.0164819
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_10.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
@@ -4203,6 +4306,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996695/Real_Dimez_02.jpg"
   ]
 }
