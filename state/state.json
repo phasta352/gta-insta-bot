@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796044119.0783784,
+  "last_scout": 1796047743.0655963,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2975,7 +2975,42 @@
     "d1439a677c81c20c": 1796044132.2470927,
     "bfcaedeb16cb3109": 1796044132.2470927,
     "6f69b30377a2fac9": 1796044132.2470927,
-    "20a27b6f1ee388e5": 1796044132.2470927
+    "20a27b6f1ee388e5": 1796044132.2470927,
+    "c3ab050fd6b73de0": 1796047754.0839343,
+    "de34b1d2c6413fa9": 1796047754.0839343,
+    "9b30421c90809538": 1796047754.0839343,
+    "7fc6068f0be6b0d4": 1796047754.0839343,
+    "83e5e5ab29ec964e": 1796047754.0839343,
+    "7631549f11fc5698": 1796047754.0839343,
+    "892e90cab4db877e": 1796047754.0839343,
+    "f2d865d4ddce74c4": 1796047754.0839343,
+    "53e89358881769a3": 1796047754.0839343,
+    "4a45e9aa8ddae1f4": 1796047754.0839343,
+    "92600949c6817a05": 1796047754.0839343,
+    "f721f36fddf187b9": 1796047754.0839343,
+    "77d93d3034900793": 1796047754.0839343,
+    "92c04fc4ac3a6ef0": 1796047754.0839343,
+    "e6af53cb293d80e1": 1796047754.0839343,
+    "94fe8fdb79f036e8": 1796047754.0839343,
+    "60e579c648ad4bd4": 1796047754.0839343,
+    "967eea6ef780745c": 1796047754.0839343,
+    "2bfbb84e110221b7": 1796047754.0839343,
+    "5fc05a720bdfc667": 1796047754.0839343,
+    "cb4356814a4d9b29": 1796047754.0839343,
+    "d93da4291455a5f0": 1796047754.0839343,
+    "acaef148d2d10808": 1796047754.0839343,
+    "ef5fd10600550412": 1796047754.0839343,
+    "826dc884671af0f8": 1796047754.0839343,
+    "8c5614bc61873a84": 1796047754.0839343,
+    "476ce55207436330": 1796047754.0839343,
+    "9feda1782c5c6557": 1796047754.0839343,
+    "0851bc9ca8dfd089": 1796047754.0839343,
+    "b4ebeb5df470e813": 1796047754.0839343,
+    "219d605764688a4e": 1796047754.0839343,
+    "305d1bb6d9f25c9e": 1796047754.0839343,
+    "8a4ba8f3714c5056": 1796047754.0839343,
+    "4eb9bda1f9dd4706": 1796047754.0839343,
+    "e4669815c6ff3dfc": 1796047754.0839343
   },
   "drafts": {
     "552581d837": {
@@ -3285,6 +3320,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
       "text_message_id": 827
+    },
+    "2a8904c1f5": {
+      "id": "2a8904c1f5",
+      "created": 1796047785.5259848,
+      "headline": "First Player Hits 100% in GTA 6 Just Nine Days After Launch",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
+      "source": "Eurogamer",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796047780/gta-bot/2a8904c1f5-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796047780/gta-bot/2a8904c1f5-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796047781/gta-bot/2a8904c1f5-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796047782/gta-bot/2a8904c1f5-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796047783/gta-bot/2a8904c1f5-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796047785/gta-bot/2a8904c1f5-4.jpg"
+      ],
+      "full_caption": "Nine days. That's all it took for someone to 100% GTA 6. 🏆\n\nXbox player Dishy has unlocked all 55 achievements, including the Mythic Achievement \"A Long Road\". TrueAchievements, which has access to Xbox's backend, confirms they were first in the world. Four other Xbox players have since earned the Mythic too.\n\nWhat's the toughest part of the 100% run for you: collectibles, stunts or the open-world discoveries?\n\nSource: Eurogamer\n\n#GTA6 #GTAVI #GrandTheftAuto6 #Rockstar #Xbox #XboxSeriesX #Achievements #Mythic #TrueAchievements #LeonidaDaily",
+      "alt_text": "Graphic with the text 'First player hits 100% in GTA 6 just nine days after launch' announcing the first Mythic Achievement on Xbox.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [
+        {
+          "title": "Done in nine days",
+          "text": "GTA 6 launched on 19 November. Nine days later, Xbox player Dishy unlocked all 55 achievements and became the first to earn the Mythic Achievement, \"A Long Road\"."
+        },
+        {
+          "title": "What is a Mythic?",
+          "text": "It's Xbox's newly introduced answer to the PlayStation Platinum Trophy. Dishy shared a video of the moment it unlocked."
+        },
+        {
+          "title": "What 'A Long Road' demands",
+          "text": "You need every story mission, plus all Tasks, gang operations and bank jobs. The tougher part is the open-world discoveries and collectibles, like stunts and studying animals."
+        },
+        {
+          "title": "Verified, and not alone",
+          "text": "TrueAchievements confirms Dishy was first worldwide. Four more Xbox players have since earned the Mythic. No PS5 counterpart has shown up so far."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
+      "text_message_id": 833
     }
   },
   "queue": [],
@@ -3992,12 +4067,12 @@
     1796036980.2234955,
     1796037003.3933806,
     1796040551.3375273,
-    1796044158.3237104
+    1796044158.3237104,
+    1796047788.1676445
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996636/Vice_City_20.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
@@ -4026,6 +4101,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996655/Grassrivers_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996608/Mount_Kalaga_National_Park_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg"
   ]
 }
