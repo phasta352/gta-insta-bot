@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796029713.836224,
+  "last_scout": 1796033316.2565732,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2894,7 +2894,16 @@
     "1016761499821432": 1796029722.094423,
     "b91fa6df6847ef96": 1796029722.094423,
     "0f37c1d56ac81e4d": 1796029722.094423,
-    "0a2f08033da60c6e": 1796029722.094423
+    "0a2f08033da60c6e": 1796029722.094423,
+    "500f5c0cbe5259f0": 1796033326.268509,
+    "013e94c93e446f41": 1796033326.268509,
+    "b24215af023a0208": 1796033326.268509,
+    "626341789c5925ec": 1796033326.268509,
+    "b9e5d9628b4689cc": 1796033326.268509,
+    "b03c6afbbace036a": 1796033326.268509,
+    "55df7f1250c09c62": 1796033326.268509,
+    "cf09a47e401e7df2": 1796033326.268509,
+    "339572e7d5151a50": 1796033326.268509
   },
   "drafts": {
     "211c8db2eb": {
@@ -3145,6 +3154,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg",
       "text_message_id": 808
+    },
+    "f115607a4a": {
+      "id": "f115607a4a",
+      "created": 1796033340.8225484,
+      "headline": "Rockstar's GTA 6 Goal: Make Players Feel Connection",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxOY2FJTFp2XzRJb3c2b3huT21vckpCTGtvT0MyZy15OUoyMnBWclBkMmFwM2NtcGhqVy1WWFFtMW9LTjM2dnJxY3BPNlhGb2lIZEo3Mjh3UUgyRE55b3hpeExaVU5ucnpEUVdPSHZLOS0zQVVhY245ZnNfbzRDSEpFbGYzMWtDcjlmaUVkalJJbTZmbWFjNjlhN0o2dUswYzNwNzJqLVd0Smp3dXdlSXJPU1FwZTk1TGxOTFl1VUlfaUIweEUxZEJWQ2lkS19wZ0E2WWM0cFh1a1dnVmVXWUwtVWQtSHV4S0RzVXlWNUd6ek5FLV9zWGVKOHE4U0VicDNVVjRhQzhocnZIVmlWWkdIRWNqVUE3dmNBczdXTS1YWEJkQlpVSW9lMTRmS1lsTFBxUDk4WkRTREZSNmViSUsxdGFtaHB5OGRIOGc1b3JlN0c?oc=5",
+      "source": "TechRadar",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796033340/gta-bot/f115607a4a-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796033340/gta-bot/f115607a4a-0.jpg"
+      ],
+      "full_caption": "What does Rockstar want you to feel in GTA 6? Connection. 🤝\n\nAccording to TechRadar, GTA 6's vice president of narrative says the studio wants players to truly buy into Jason and Lucia's story and their relationship. The theme is also tied to the idea that people may be better off together than apart.\n\nIt's a small window into the thinking behind the game's two leads, and it points to a story built around its duo.\n\nAre you here for the crime spree, the characters, or both?\n\nSource: TechRadar\n\n#GTA6 #GrandTheftAutoVI #Rockstar #RockstarGames #JasonAndLucia #Leonida #ViceCity #GTA #GamingNews #TheLeonidaDaily",
+      "alt_text": "News graphic with the headline about Rockstar wanting GTA 6 players to feel connection through Jason and Lucia's story.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
+      "text_message_id": 810
     }
   },
   "queue": [],
@@ -3849,12 +3877,12 @@
     1796018945.3526084,
     1796022536.557709,
     1796026137.7694645,
-    1796026147.5213988
+    1796026147.5213988,
+    1796033342.195902
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996633/Vice_City_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996697/Jason_Duval_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996615/Mount_Kalaga_National_Park_04.jpg",
@@ -3883,6 +3911,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Jason_Duval_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg"
   ]
 }
