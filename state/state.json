@@ -2959,65 +2959,6 @@
     "c1fe42e8351d5669": 1796040537.9267929
   },
   "drafts": {
-    "e3b4bc0c26": {
-      "id": "e3b4bc0c26",
-      "created": 1795954147.206049,
-      "headline": "Rockstar rewrote GTA 6's vehicle simulation for every type",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-completely-rewrote-the-vehicle-simulation-for-every-vehicle-type-in-gta-6-all-to-make-things-even-more-realistic/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954143/gta-bot/e3b4bc0c26-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954143/gta-bot/e3b4bc0c26-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954144/gta-bot/e3b4bc0c26-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954144/gta-bot/e3b4bc0c26-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954145/gta-bot/e3b4bc0c26-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954146/gta-bot/e3b4bc0c26-4.jpg"
-      ],
-      "full_caption": "Every vehicle in GTA 6 has been rebuilt under the hood. 🚗 Rockstar technical director Ben Lyons says the vehicle simulation was completely rewritten for every vehicle type, adding more detail, realism and believability. Aircraft get especially deep treatment, with weather and part-by-part damage in play. ✈️ Which vehicle are you keenest to test first?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Rockstar #RockstarGames #Leonida #GTANews #VehiclePhysics #GTA #Gaming",
-      "alt_text": "Graphic with the headline that Rockstar completely rewrote the vehicle simulation for every vehicle type in GTA 6.",
-      "score": 7,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "A full vehicle rewrite",
-          "text": "Rockstar technical director Ben Lyons says the vehicle simulation was completely rewritten for every vehicle type. The goal: more detail, realism, authenticity and believability."
-        },
-        {
-          "title": "Aircraft get deep detail",
-          "text": "Aircraft simulate each individual airfoil, propeller and control surface, plus different engine types. Turbulence from clouds and varying weather conditions can affect them."
-        },
-        {
-          "title": "Damage hits part by part",
-          "text": "The extra fidelity lets the game model damage and breakage on each part of an aircraft in more variable ways. Players will have to fight those effects to avoid crashing."
-        },
-        {
-          "title": "How it feels on the ground",
-          "text": "GamesRadar+'s writer says sports cars, motorcycles and off-road trucks feel noticeably more grounded, if sometimes a bit more unwieldy. That's one writer's impression."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
-      "text_message_id": 787
-    },
-    "026bdeed87": {
-      "id": "026bdeed87",
-      "created": 1795954159.2522743,
-      "headline": "GTA 6 Player Hits 100% Just Nine Days After Launch",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYXI0RnVaZGxzZmpqdEQxaThab1E5R1E3YjBrZWlBRDdDRVYxNTFlUmVkNUZYNmZUMWZTUlRmTkg1cnoxYkJNU2MycXptR1JEVDQ0SkFDanE4OE5IVGNKZlBNb2RBNm9DSXhVckxYT25VWWlTUC00aG1kR2FyTUw4VXlISGNTQXFHektIM1lVaF8?oc=5",
-      "source": "GAMINGbible",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954158/gta-bot/026bdeed87-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1795954158/gta-bot/026bdeed87-0.jpg"
-      ],
-      "full_caption": "Nine days. That's all one player reportedly needed to hit 100% completion in GTA 6. 🏆\n\nAccording to GAMINGbible, the feat also unlocked a rare achievement. That's a huge milestone for a game this big, and it's sure to spark debate about how fast completionists can really go.\n\nWe'll share more details once they're confirmed.\n\nDo you plan to chase 100% right away, or take your time exploring Leonida?\n\nSource: GAMINGbible\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTANews #Gaming #100Percent #Achievements #GamingCommunity",
-      "alt_text": "News graphic with the headline 'GTA 6 Player Hits 100% Just Nine Days After Launch' in the style of The Leonida Daily.",
-      "score": 7,
-      "reel_url": null,
-      "category": "RECORDS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
-      "text_message_id": 789
-    },
     "552581d837": {
       "id": "552581d837",
       "created": 1795964935.7448158,
@@ -3966,7 +3907,6 @@
     }
   ],
   "drafts_sent": [
-    1795867769.4864771,
     1795878553.4995759,
     1795882137.245852,
     1795882153.531855,
