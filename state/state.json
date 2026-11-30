@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796036910.6408443,
+  "last_scout": 1796040525.6857696,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2924,7 +2924,39 @@
     "e04b494f7f624565": 1796036920.3010635,
     "258c97ffa7e844a6": 1796036920.3010635,
     "57ea5c1a2035d490": 1796036920.3010635,
-    "c6b14743fdb1f76d": 1796036920.3010635
+    "c6b14743fdb1f76d": 1796036920.3010635,
+    "7495808f0cd5a120": 1796040537.9267929,
+    "d8ecd73fd7cb849e": 1796040537.9267929,
+    "1d235814a2442afb": 1796040537.9267929,
+    "8c330294781f9910": 1796040537.9267929,
+    "b91026af3d4f5ff0": 1796040537.9267929,
+    "28391d2840484b03": 1796040537.9267929,
+    "b4675e864dfae6fb": 1796040537.9267929,
+    "80e40e97b27612e4": 1796040537.9267929,
+    "2c88bc9d4f4c7a26": 1796040537.9267929,
+    "a0f8ac32eaaa0e0a": 1796040537.9267929,
+    "5ecadb9879b1f1ab": 1796040537.9267929,
+    "13faf10947e8e750": 1796040537.9267929,
+    "822d9c7f055dbad5": 1796040537.9267929,
+    "475a5be942ad2413": 1796040537.9267929,
+    "5b3d82216a96b87d": 1796040537.9267929,
+    "455afeaebd8e167a": 1796040537.9267929,
+    "ff17fc5ab1bc677a": 1796040537.9267929,
+    "1ef3af68f5fdd134": 1796040537.9267929,
+    "048ffbbd313d3f71": 1796040537.9267929,
+    "f79fa53e8b497140": 1796040537.9267929,
+    "fcfa77157c9a157d": 1796040537.9267929,
+    "b1a0fe39450131d0": 1796040537.9267929,
+    "ff71a3d42b79dd2c": 1796040537.9267929,
+    "dee176de76b4b6f1": 1796040537.9267929,
+    "a2604390e0e7704a": 1796040537.9267929,
+    "f73de2120099f5b3": 1796040537.9267929,
+    "9dd562f75ed79801": 1796040537.9267929,
+    "e1808ff2f5ce8b8c": 1796040537.9267929,
+    "04d6261fda15d338": 1796040537.9267929,
+    "3de47e4064045856": 1796040537.9267929,
+    "fa579414bb7084f0": 1796040537.9267929,
+    "c1fe42e8351d5669": 1796040537.9267929
   },
   "drafts": {
     "e3b4bc0c26": {
@@ -3234,6 +3266,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996608/Mount_Kalaga_National_Park_02.jpg",
       "text_message_id": 819
+    },
+    "e002aa1135": {
+      "id": "e002aa1135",
+      "created": 1796040549.8142388,
+      "headline": "GTA 6 Patch 930.087.001 Notes Are Here",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeW9rSEtrUEF6TmNpMzlBRUI4UDdEeGJlOWZUVGcxOG92aEFCdUppUWpQSWlQc1VGZGxHcUFSaDJPeWxVWm5vUHZHRDFUNEI4LV9qd1YtYTJRMDZ1cTZXcHljamgteUtoSXZBRldRZUZQanhvY3gwNHlNTXg3MWhYZ3NIdXROMU0?oc=5",
+      "source": "IGN",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796040549/gta-bot/e002aa1135-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796040549/gta-bot/e002aa1135-0.jpg"
+      ],
+      "full_caption": "A new GTA 6 patch has landed on the radar. 🔧\n\nPatch notes for version 930.087.001, dated November 30, 2026, are now out. We'll keep this post short until the full list of changes is confirmed, so we don't guess at what's inside.\n\nIt's worth updating and reading the notes in full, since patches can change how the game plays.\n\nHave you installed 930.087.001 yet? Tell us what you notice in the comments.\n\nSource: IGN\n\n#GTA6 #GTAVI #GrandTheftAutoVI #PatchNotes #GTAUpdate #RockstarGames #Leonida #ViceCity #GTANews #Gaming",
+      "alt_text": "News graphic reading GTA 6 Patch 930.087.001 Notes Are Here, with a Patch Notes label.",
+      "score": 9,
+      "reel_url": null,
+      "category": "PATCH NOTES",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
+      "text_message_id": 821
     }
   },
   "queue": [],
@@ -3940,12 +3991,12 @@
     1796026147.5213988,
     1796033342.195902,
     1796036980.2234955,
-    1796037003.3933806
+    1796037003.3933806,
+    1796040551.3375273
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996615/Mount_Kalaga_National_Park_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996636/Vice_City_20.jpg",
@@ -3974,6 +4025,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996655/Grassrivers_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996608/Mount_Kalaga_National_Park_02.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996608/Mount_Kalaga_National_Park_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg"
   ]
 }
