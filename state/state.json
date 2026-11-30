@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796047743.0655963,
+  "last_scout": 1796051312.9567149,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3010,7 +3010,26 @@
     "305d1bb6d9f25c9e": 1796047754.0839343,
     "8a4ba8f3714c5056": 1796047754.0839343,
     "4eb9bda1f9dd4706": 1796047754.0839343,
-    "e4669815c6ff3dfc": 1796047754.0839343
+    "e4669815c6ff3dfc": 1796047754.0839343,
+    "d316acae1a08782c": 1796051325.9328449,
+    "e0684fadc1d8aa5a": 1796051325.9328449,
+    "228241acb6c6f3b2": 1796051325.9328449,
+    "0590460cd34af550": 1796051325.9328449,
+    "2c0ca898eb9eaccb": 1796051325.9328449,
+    "93c3a99fd9389714": 1796051325.9328449,
+    "b25b0d453701c89e": 1796051325.9328449,
+    "5f3c0fd3b2404b46": 1796051325.9328449,
+    "62fa5f242e7185e7": 1796051325.9328449,
+    "b0bf4bae4360b1c3": 1796051325.9328449,
+    "aab9ba43a4ce0ab3": 1796051325.9328449,
+    "78f52a31c4092f21": 1796051325.9328449,
+    "af520c713194ecf8": 1796051325.9328449,
+    "4eb0e5f309f07749": 1796051325.9328449,
+    "b72cae85312c0f53": 1796051325.9328449,
+    "de1485cbf19c63fd": 1796051325.9328449,
+    "5024ddd34cd41248": 1796051325.9328449,
+    "4c8fe2bd5a2a5de4": 1796051325.9328449,
+    "66d2f0f502089ac0": 1796051325.9328449
   },
   "drafts": {
     "552581d837": {
@@ -3360,6 +3379,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
       "text_message_id": 833
+    },
+    "80e3ad6256": {
+      "id": "80e3ad6256",
+      "created": 1796051338.2655637,
+      "headline": "Where to Find a Karin Contender in GTA 6",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-karin-contender/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796051334/gta-bot/80e3ad6256-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796051334/gta-bot/80e3ad6256-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796051334/gta-bot/80e3ad6256-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796051336/gta-bot/80e3ad6256-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796051336/gta-bot/80e3ad6256-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796051337/gta-bot/80e3ad6256-4.jpg"
+      ],
+      "full_caption": "Want a tough truck that can take a beating? Here's where to hunt down a Karin Contender in GTA 6.\n\nGamesRadar+ says the best bet is around off-road racing spots, especially the Thrillbilly Mud Club tracks in Frogswater, North Kelly County. It's one of the rarer trucks there, though. The writer found just one after checking two tracks. Once you've got it, get it registered at a Pay 'n' Spray and head to a Mod Shop for off-road upgrades.\n\nWhat's your go-to getaway truck? 🚙\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #KarinContender #GTA6Guide #GTA6Vehicles #RockstarGames #GTA6Tips #Gaming",
+      "alt_text": "A guide graphic showing the Karin Contender pickup truck and the Thrillbilly Mud Club area in GTA 6.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Why the Karin Contender?",
+          "text": "The Karin Contender is described as one of the more reliable and resilient trucks around. It can take heavy punishment when you're running from trouble, and it works for off-road racing when kitted out right."
+        },
+        {
+          "title": "Where to look",
+          "text": "Head to the off-road racing spots, specifically the Thrillbilly Mud Club locations. The guide points to Frogswater in North Kelly County, which has two neighboring Thrillbilly tracks."
+        },
+        {
+          "title": "Rare find, so be patient",
+          "text": "Plenty of pick-ups are parked around the tracks, but Vapids and Bravados show up more often. The writer checked both tracks and found only one Contender, in the center of the northern-most track."
+        },
+        {
+          "title": "After you grab it",
+          "text": "The truck will likely have a standard tracker fitted. Get it registered at a Pay 'n' Spray, then visit a Mod Shop for off-road essentials like a snorkel."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
+      "text_message_id": 839
     }
   },
   "queue": [],
@@ -4041,7 +4100,6 @@
     }
   ],
   "drafts_sent": [
-    1795878553.4995759,
     1795882137.245852,
     1795882153.531855,
     1795885745.4303553,
@@ -4068,12 +4126,12 @@
     1796037003.3933806,
     1796040551.3375273,
     1796044158.3237104,
-    1796047788.1676445
+    1796047788.1676445,
+    1796051340.3338847
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996636/Vice_City_20.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
@@ -4102,6 +4160,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996608/Mount_Kalaga_National_Park_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg"
   ]
 }
