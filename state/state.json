@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796018922.850632,
+  "last_scout": 1796022515.6366363,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2852,7 +2852,31 @@
     "066ce158cc75fada": 1796018933.9644835,
     "c35e215157d4c8d0": 1796018933.9644835,
     "362a497143dedca2": 1796018933.9644835,
-    "2dd29b5be3604fe4": 1796018933.9644835
+    "2dd29b5be3604fe4": 1796018933.9644835,
+    "6e95abd5031e6c6a": 1796022524.96059,
+    "76f0bf6e99c656a0": 1796022524.96059,
+    "a8780c9e5e28c541": 1796022524.96059,
+    "565cd83a4b46ba88": 1796022524.96059,
+    "b1c6cdfa49e413df": 1796022524.96059,
+    "c3c0fbdc0fbd33cd": 1796022524.96059,
+    "ad09ee508b633070": 1796022524.96059,
+    "2fee2e97c37bf2f4": 1796022524.96059,
+    "0dd83c7bb476290c": 1796022524.96059,
+    "c10532acf5b213a0": 1796022524.96059,
+    "eed99fd3df05449b": 1796022524.96059,
+    "f15914f7654c4c4b": 1796022524.96059,
+    "2370455aafdce85d": 1796022524.96059,
+    "dab572acd528357b": 1796022524.96059,
+    "10f6f763dcbb951d": 1796022524.96059,
+    "0889cdc61178d10e": 1796022524.96059,
+    "9536b24371dbb787": 1796022524.96059,
+    "a51952389df71942": 1796022524.96059,
+    "23d90f1da281b5d9": 1796022524.96059,
+    "f96be73e3a147b9f": 1796022524.96059,
+    "2542cba99971113f": 1796022524.96059,
+    "3918a5e2ca325a96": 1796022524.96059,
+    "ff1de4276f53af47": 1796022524.96059,
+    "6cc59730be02f070": 1796022524.96059
   },
   "drafts": {
     "211c8db2eb": {
@@ -3046,6 +3070,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
       "text_message_id": 802
+    },
+    "6704a7e5a2": {
+      "id": "6704a7e5a2",
+      "created": 1796022535.3322942,
+      "headline": "Sony Probes GTA 6 PS5 Error, Refund Offer Announced",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTExmSTR0SGtKNHF2RkNLbTBlR0JuTnp4OFRxczlPSGdMRnhTZzhTOVJVT1VSNkgwWTE0MmRLSlV0aXRQMnV4cTdqamxWQkhSUk9kbVBJN1R3WDBYM3dUUGw1eTBTaFp3alZ2b0pOZFZySmszRW5TZ0Z0MjJmazhXNlZRekIwYjQ4bVhsYjUwN2dpN2ZPdkFpaWNaMzM0TWV2cHJRU1pZcUxSZXFYazdvNEs0MHlDV09zcUpsal9TQkRLTW1Sbnc?oc=5",
+      "source": "TweakTown",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796022534/gta-bot/6704a7e5a2-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796022534/gta-bot/6704a7e5a2-0.jpg"
+      ],
+      "full_caption": "Sony is looking into a GTA 6 error on PS5 🚨\n\nAccording to TweakTown, Sony has confirmed it is investigating the problem. The report also says a refund offer is part of the response. Full details on what causes the error, who is affected and how to claim a refund weren't available when we wrote this, so we'll update you once more is confirmed.\n\nIf you're on PS5, keep an eye on official PlayStation channels for the latest guidance.\n\nHave you run into this error on your console?\n\nSource: TweakTown\n\n#GTA6 #GTAVI #GrandTheftAutoVI #PS5 #PlayStation #Sony #RockstarGames #LeonidaDaily #GamingNews #Refund",
+      "alt_text": "News graphic with the headline that Sony is investigating a GTA 6 error on PS5 and that a refund offer has been announced.",
+      "score": 9,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Jason_Duval_03.jpg",
+      "text_message_id": 804
     }
   },
   "queue": [],
@@ -3748,14 +3791,12 @@
     1795972160.0616012,
     1795979357.3778298,
     1795982942.9975915,
-    1796018945.3526084
+    1796018945.3526084,
+    1796022536.557709
   ],
-  "feed_errors": {
-    "Google News: GTA 6 update OR patch": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=GTA+6+update+OR+patch+when%3A1d&hl=en-US&gl=US&ceid=US:en"
-  },
+  "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996633/Vice_City_09.jpg",
@@ -3784,6 +3825,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Jason_Duval_03.jpg"
   ]
 }
