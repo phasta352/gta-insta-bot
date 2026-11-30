@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796022515.6366363,
+  "last_scout": 1796026118.524694,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -2876,7 +2876,14 @@
     "2542cba99971113f": 1796022524.96059,
     "3918a5e2ca325a96": 1796022524.96059,
     "ff1de4276f53af47": 1796022524.96059,
-    "6cc59730be02f070": 1796022524.96059
+    "6cc59730be02f070": 1796022524.96059,
+    "e7edd1b31cbee5ac": 1796026127.748147,
+    "43485056e343b1c8": 1796026127.748147,
+    "9dbe9a661f42bf77": 1796026127.748147,
+    "5aaddefcca75f7ac": 1796026127.748147,
+    "1a8c2b43213bfd50": 1796026127.748147,
+    "a920294a18810952": 1796026127.748147,
+    "1227fc8477939aba": 1796026127.748147
   },
   "drafts": {
     "211c8db2eb": {
@@ -3089,6 +3096,44 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Jason_Duval_03.jpg",
       "text_message_id": 804
+    },
+    "90c4800721": {
+      "id": "90c4800721",
+      "created": 1796026136.7706363,
+      "headline": "PS5 players claim a settings trick fixes GTA 6 visuals post-patch",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbnMtb0poNGxEeGdJSjZVTmpNX0VHU2c5M0thc3ZZTFJ5Tm5nd09FX0NteUpDbllSX1RSTFp1TEQ4SC10Y05zRDR3b0xjUnlRV0Q4YWc1OWFrMVNYaVBWRVFkeW9HMnkyY0NPWUZYYzRnVzVUeUJGNDlELS1DZzFOWEp2c2RaTkE3eS05TGN1alhWZlBWb1NNODdEUkRqSXF6OXR3YUl6YkJHX1ZhenBBM05iOWZqX2VDMWRFWVhwNjY0c3IzdnB3R1ROdTVHZG45UkZv?oc=5",
+      "source": "TweakTown",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796026136/gta-bot/90c4800721-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796026136/gta-bot/90c4800721-0.jpg"
+      ],
+      "full_caption": "PS5 players think they've found a visual fix after the first GTA 6 patch. 🎮\n\nAccording to a TweakTown report, players say a combination of HDR and 1080p settings restores the visuals after the update. It's a community claim, not an official fix, and we don't have the exact steps or any word from Rockstar. Results may vary, so treat it as something to test yourself rather than a guaranteed solution.\n\nHave you noticed a visual change since the patch, and did tweaking your display settings help?\n\nSource: TweakTown\n\n#GTA6 #GTAVI #GrandTheftAutoVI #PS5 #PlayStation5 #RockstarGames #LeonidaDaily #HDR #GamingNews #TipsAndTricks",
+      "alt_text": "Graphic with the headline about PS5 players claiming an HDR and 1080p settings trick restores GTA 6 visuals after the first patch.",
+      "score": 7,
+      "reel_url": null,
+      "category": "TIPS & TRICKS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
+      "text_message_id": 806
+    },
+    "b3b164aaec": {
+      "id": "b3b164aaec",
+      "created": 1796026146.5633144,
+      "headline": "GTA 6 Reportedly Drains DualSense Batteries Twice as Fast",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRy1rYzJPWTJYdmxnZlA1c0xKTkZEdEk1V2pZRHVEQm0zS3l5OGN5bnJBR0llX1BDN0llQjRabExEN1pKc2ctel9nTWV5d0RJTHdESnBKM0lsM3Z6RDU0dV9RTTlEdnJhWF9ySGQzcGZxU0gzRkpRRXY1SGc0VHNXMHdQQWRPcXlXM2hRbnRUNTNWbXhwVFoyZFpuNVo1Qng4dF9BRm1VOURzYVZ5YUVzYnJRckNUbm53THB0WC02YVExeEVIZEw5YTMxMThuY0l5LUxVOG96eUNlb0lDR2phX2RkMA?oc=5",
+      "source": "Notebookcheck",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796026146/gta-bot/b3b164aaec-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796026146/gta-bot/b3b164aaec-0.jpg"
+      ],
+      "full_caption": "Keep that charging cable close. 🎮\n\nAccording to testing reported by Notebookcheck, GTA 6 drains PS5 DualSense controller batteries almost twice as fast as other games. That's a third-party test, not an official statement from Rockstar or Sony, so treat it as a report for now.\n\nIf it holds up, long sessions in Leonida could mean more frequent controller top-ups. We'll keep an eye out for more details or any official response.\n\nHave you noticed your DualSense dying faster in GTA 6?\n\nSource: Notebookcheck\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #RockstarGames #PS5 #DualSense #PlayStation5 #GamingNews #ControllerTips",
+      "alt_text": "News graphic with the headline 'GTA 6 Reportedly Drains DualSense Batteries Twice as Fast' for The Leonida Daily.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg",
+      "text_message_id": 808
     }
   },
   "queue": [],
@@ -3792,13 +3837,13 @@
     1795979357.3778298,
     1795982942.9975915,
     1796018945.3526084,
-    1796022536.557709
+    1796022536.557709,
+    1796026137.7694645,
+    1796026147.5213988
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996633/Vice_City_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996697/Jason_Duval_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_04.jpg",
@@ -3826,6 +3871,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Jason_Duval_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Jason_Duval_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg"
   ]
 }
