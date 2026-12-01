@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796119717.1805785,
+  "last_scout": 1796123311.8798113,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3167,7 +3167,19 @@
     "0a087c718c67e46f": 1796119725.5371413,
     "a3e8b64f20c0347c": 1796119725.5371413,
     "0727fe916f839c1e": 1796119725.5371413,
-    "3f10934dc389c5ef": 1796119725.5371413
+    "3f10934dc389c5ef": 1796119725.5371413,
+    "28a7bc0cf01e5fb4": 1796123323.2881546,
+    "100639badcc60f03": 1796123323.2881546,
+    "a013b095ec20d282": 1796123323.2881546,
+    "f58ef1ebd7ed1b81": 1796123323.2881546,
+    "fb467bebfc8c900c": 1796123323.2881546,
+    "7cc684bac20890f0": 1796123323.2881546,
+    "75768dd45c012d3a": 1796123323.2881546,
+    "ab38f04120119e2d": 1796123323.2881546,
+    "000b2caca565a99f": 1796123323.2881546,
+    "dbec20c4a9a77ef8": 1796123323.2881546,
+    "2bbebed9365fb026": 1796123323.2881546,
+    "61ec5998fa4a6a76": 1796123323.2881546
   },
   "drafts": {
     "c9c74d00ba": {
@@ -3645,6 +3657,81 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
       "text_message_id": 884
+    },
+    "337c7e7be7": {
+      "id": "337c7e7be7",
+      "created": 1796123354.745086,
+      "headline": "Rockstar: GTA 6's Leonida map was built for the long term",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-map-is-built-for-the-long-term-with-areas-that-give-us-options-in-the-future-rockstar-teases/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123334/gta-bot/337c7e7be7-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123334/gta-bot/337c7e7be7-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123335/gta-bot/337c7e7be7-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123335/gta-bot/337c7e7be7-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123336/gta-bot/337c7e7be7-3.jpg"
+      ],
+      "full_caption": "Leonida may not be done growing. 🌴\n\nRockstar's VP of design Stephen Donkin says the map was built for the long term. A few areas give the studio options later if there's a gameplay or narrative need. He didn't give details, so any expansion is just speculation for now.\n\nWhat would you most like Rockstar to open up in Leonida?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #Leonida #RockstarGames #GTANews #GTA #Gaming #GamingNews #OpenWorld #ViceCity",
+      "alt_text": "Graphic with the headline saying Rockstar built the GTA 6 Leonida map for the long term, with a NEWS label.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796123353/gta-bot/337c7e7be7-reel.mp4",
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "What Rockstar said",
+          "text": "Stephen Donkin, Rockstar's VP of design, told Kotaku the map was built with the long term in mind. A few areas give the studio future options if it has a gameplay or narrative need."
+        },
+        {
+          "title": "Why some places are closed",
+          "text": "Some spots, like the casinos, can't be entered. Donkin said gambling didn't feel right for Jason and Lucia's story, partly because of the careful balance of the game's economy."
+        },
+        {
+          "title": "What comes next?",
+          "text": "Donkin didn't say more. GamesRadar+ floats post-launch DLC as one theory, but Rockstar hasn't announced any plans, so treat it as speculation for now."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
+      "text_message_id": 890
+    },
+    "ebf99c8088": {
+      "id": "ebf99c8088",
+      "created": 1796123374.988859,
+      "headline": "GTA 6: How to Get a Permanent Stamina Boost via The Final Flush",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123371/gta-bot/ebf99c8088-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123371/gta-bot/ebf99c8088-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123372/gta-bot/ebf99c8088-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123373/gta-bot/ebf99c8088-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123374/gta-bot/ebf99c8088-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123374/gta-bot/ebf99c8088-4.jpg"
+      ],
+      "full_caption": "Want more stamina in Vice City? This Strangers and Freaks mission has you covered. 🚽\n\nThe Final Flush, part of the No Flushers storyline, rewards a permanent max stamina increase. The reward is character-specific, so pick Jason or Lucia before you start. Swipe for how to kick things off. We're keeping the mission itself spoiler-free.\n\nWhich protagonist are you boosting first?\n\nSource: VGC\n\n#GTA6 #GrandTheftAuto6 #GTAVI #ViceCity #Leonida #GTA6Guide #StrangersAndFreaks #RockstarGames #GTA6Tips #Gaming",
+      "alt_text": "Graphic with the headline about earning a permanent stamina upgrade in GTA 6 through The Final Flush mission.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Find a No Flushers poster",
+          "text": "Look for posters reading 'STOP! DON'T FLUSH!' with a QR code. One easy spot is the public toilet block on Corsair Key, north-east of Key Lento. Another is the campground east of Watson Bay."
+        },
+        {
+          "title": "Scan it and reply",
+          "text": "Open your phone as Jason or Lucia, launch the WAiNK app and scan the QR code. When the text arrives, reply TRUTH. You'll get a code and directions to Frank's Waffles in Tequesta."
+        },
+        {
+          "title": "Meet Dr Merle",
+          "text": "At Frank's Waffles, find the man in a booth near the toilets. When he asks for the secret code, enter 00-00-02. He's the leader of the No Flushers movement."
+        },
+        {
+          "title": "The reward",
+          "text": "Finishing The Final Flush gives a permanent max stamina increase. It only applies to one character, so choose Jason or Lucia before you start the mission."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
+      "text_message_id": 896
     }
   },
   "queue": [],
@@ -4326,7 +4413,6 @@
     }
   ],
   "drafts_sent": [
-    1795950537.3923204,
     1795954149.67777,
     1795954160.794212,
     1795964937.489555,
@@ -4352,13 +4438,13 @@
     1796105366.283329,
     1796105413.8583798,
     1796108981.0953212,
-    1796108991.973332
+    1796108991.973332,
+    1796123358.5297832,
+    1796123377.2491724
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
@@ -4386,6 +4472,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg"
   ]
 }
