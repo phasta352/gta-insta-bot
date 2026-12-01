@@ -2,7 +2,7 @@
   "telegram_offset": 889593726,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796130553.0534186,
+  "last_scout": 1796134115.0813448,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3206,7 +3206,23 @@
     "60309aa31a64a5ba": 1796130564.7553837,
     "65ab46fe93f611a8": 1796130564.7553837,
     "db45526865ad7151": 1796130564.7553837,
-    "c88a65cfcb97919b": 1796130564.7553837
+    "c88a65cfcb97919b": 1796130564.7553837,
+    "1f8d67f3808fe4ae": 1796134124.4887962,
+    "098aa0ebec4ca05f": 1796134124.4887962,
+    "7c60f59aed0c7db6": 1796134124.4887962,
+    "c96d170498f3c10a": 1796134124.4887962,
+    "74c3cfec7892d617": 1796134124.4887962,
+    "34d620c5a0702ebc": 1796134124.4887962,
+    "008d09cee184eec1": 1796134124.4887962,
+    "f529187f591c1ad6": 1796134124.4887962,
+    "84c6b56694a0ef7f": 1796134124.4887962,
+    "ad9b6bce235c1c14": 1796134124.4887962,
+    "d02e654ef045dcda": 1796134124.4887962,
+    "49e43e6afc8e4ea5": 1796134124.4887962,
+    "cfc634628688b498": 1796134124.4887962,
+    "f7e14ef8e01eae5f": 1796134124.4887962,
+    "39d2abd38d6c7884": 1796134124.4887962,
+    "a43e8786e897b49c": 1796134124.4887962
   },
   "drafts": {
     "2a8904c1f5": {
@@ -3580,6 +3596,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
       "text_message_id": 906
+    },
+    "4e57a40916": {
+      "id": "4e57a40916",
+      "created": 1796134148.0931304,
+      "headline": "GTA 6 reportedly took 40% of all console playtime at launch",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+      "source": "Eurogamer",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796134144/gta-bot/4e57a40916-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796134144/gta-bot/4e57a40916-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796134145/gta-bot/4e57a40916-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796134146/gta-bot/4e57a40916-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796134146/gta-bot/4e57a40916-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796134147/gta-bot/4e57a40916-4.jpg"
+      ],
+      "full_caption": "40% of all playtime. One game. 🔥\n\nAccording to Circana analyst Mat Piscatella, GTA 6 made up over 40% of gaming hours on PS5 in the US and on Xbox Series X/S worldwide during launch week. No other game passed 7%, and most big hits land at 10-15%. It also helped push GTA 5 Enhanced up the charts.\n\nDid GTA 6 take over your whole week too?\n\nSource: Eurogamer\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #Leonida #PS5 #XboxSeriesX #GamingNews #VideoGameRecords",
+      "alt_text": "News graphic with the headline that GTA 6 reportedly captured 40 percent of all playtime on PS5 and Xbox Series X/S during its launch week.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [
+        {
+          "title": "40% of all playtime",
+          "text": "Circana analyst Mat Piscatella says GTA 6 made up over 40% of all game time on PS5 in the US and Xbox Series X/S worldwide in the week ending 21st November."
+        },
+        {
+          "title": "Nobody else came close",
+          "text": "No other game passed 7% that week. Top titles usually get 10-15%, and NBA 2K27 hit 20%, which Piscatella called the high end of what you can expect."
+        },
+        {
+          "title": "Players and hours",
+          "text": "58% of tracked US PS5 players and 53% of Xbox players worldwide played GTA 6 at launch. Average playtime was 21.1 hours on PS5 and 23.5 hours on Xbox."
+        },
+        {
+          "title": "A GTA 5 Enhanced bounce",
+          "text": "GTA 5 Enhanced jumped to No. 15, up from 41st the week before. The first 100% completion came on Xbox, nine days after launch."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
+      "text_message_id": 913
     }
   },
   "queue": [
@@ -4477,12 +4533,12 @@
     1796123358.5297832,
     1796123377.2491724,
     1796130577.2478313,
-    1796130630.3451886
+    1796130630.3451886,
+    1796134149.812974
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg",
@@ -4511,6 +4567,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg"
   ]
 }
