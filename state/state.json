@@ -2,7 +2,7 @@
   "telegram_offset": 889593726,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796137738.1781976,
+  "last_scout": 1796141397.3804848,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3235,7 +3235,23 @@
     "8beafab5a5d12e4c": 1796137747.1389527,
     "100712ef3ddbd7de": 1796137747.1389527,
     "fb3ecb5467137c45": 1796137747.1389527,
-    "c2ae7c34d16572a9": 1796137747.1389527
+    "c2ae7c34d16572a9": 1796137747.1389527,
+    "584365323dedede8": 1796141407.8719907,
+    "9e8388a06902d70e": 1796141407.8719907,
+    "27397b0832bf9add": 1796141407.8719907,
+    "33a452d26d7df652": 1796141407.8719907,
+    "7beaf1fcc1f113c3": 1796141407.8719907,
+    "2cad48d48ff1b29c": 1796141407.8719907,
+    "d4dc85e59d98b20f": 1796141407.8719907,
+    "d18ade75916acd97": 1796141407.8719907,
+    "bdb5950d9667a1e6": 1796141407.8719907,
+    "888bd6d7e7b0bb83": 1796141407.8719907,
+    "661ff42937dc3069": 1796141407.8719907,
+    "d88d8c36d0ee05d8": 1796141407.8719907,
+    "002802b6386275f9": 1796141407.8719907,
+    "f26d99cd0190cd86": 1796141407.8719907,
+    "8f4ef4ceb83c52e7": 1796141407.8719907,
+    "ab6835837f85900e": 1796141407.8719907
   },
   "drafts": {
     "ebddf8c63b": {
@@ -3569,52 +3585,28 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
       "text_message_id": 913
+    },
+    "bb2b4a2768": {
+      "id": "bb2b4a2768",
+      "created": 1796141438.5611637,
+      "headline": "GTA 6's Lucia Actor Once Dealt Blackjack in GTA Online",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXFOeVVsako3YUpyMjgwQTdvWUgybnB2WDQ3SUJFYUV2MWNBNjFvemVSV1RYbThuZFZrcURfNEVkZTRLWkxHNTEyOXlSZno3c3I2VnZ5SkNYdmxpNkRLWEc1OHlONGQ3WUR5WEVUdjY5RGlhYnFqTXUwMW11WjJxVUhVdDdnTjNqTjdBWnkzZWR5cWpqN1VsdXg5RG5sRjJjbnh3?oc=5",
+      "source": "eGamers.io",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796141438/gta-bot/bb2b4a2768-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796141438/gta-bot/bb2b4a2768-0.jpg"
+      ],
+      "full_caption": "From the casino floor to the leading role. 🎰\n\nEGamers.io reports that the actor playing Lucia in GTA 6 once dealt blackjack in GTA Online's casino, before landing her starring part. It's a fun bit of Rockstar trivia that links the current game to the next one.\n\nThe report doesn't give more detail, so we'll wait for more info before reading too much into it.\n\nNext time you sit at the Diamond Casino blackjack table, will you be looking at the dealer differently?\n\nSource: eGamers.io\n\n#GTA6 #GTAVI #GTAOnline #Lucia #RockstarGames #DiamondCasino #Blackjack #GTANews #LeonidaDaily #Gaming",
+      "alt_text": "News graphic with the headline saying GTA 6's Lucia actor once dealt blackjack in GTA Online's casino.",
+      "score": 5,
+      "reel_url": null,
+      "category": "GTA ONLINE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
+      "text_message_id": 917
     }
   },
   "queue": [
-    {
-      "id": "9eb629b992",
-      "created": 1796105410.4521513,
-      "headline": "How to Beat the Saw-Style Trap Easter Egg in GTA 6",
-      "url": "https://www.polygon.com/gta-6-saw-trap-easter-egg-how-to-escape/",
-      "source": "Polygon",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105378/gta-bot/9eb629b992-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105378/gta-bot/9eb629b992-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105379/gta-bot/9eb629b992-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105380/gta-bot/9eb629b992-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105380/gta-bot/9eb629b992-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105381/gta-bot/9eb629b992-4.jpg"
-      ],
-      "full_caption": "Stuck in a crate with no gear and a hunter on your trail? 🪤\n\nThis hidden Easter egg in Leonida drops Jason or Lucia into a survival scenario where the only way out is taking down the pursuer. Swipe for where to trigger it, how to win and what you get for surviving.\n\nHave you made it out alive yet?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #GTA6Guide #GTA6EasterEggs #RockstarGames #LucíaAndJason #LummoxCounty #GamingTips",
-      "alt_text": "Graphic with the headline about escaping the Saw-style trap Easter egg in GTA 6, in The Leonida Daily's guide style.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796105409/gta-bot/9eb629b992-reel.mp4",
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "Where to trigger it",
-          "text": "Look for a woman struggling to load a couch into her truck. Polygon found her near the Jack of Hearts club in La Perle, though others saw her elsewhere in the district. Hyde Island also triggers it automatically."
-        },
-        {
-          "title": "The setup",
-          "text": "You wake in a shipping crate with your gear gone. A hunter with a rifle and his dog Caesar are after you, and there's no map. Leaving the island isn't an option, so the hunter has to die."
-        },
-        {
-          "title": "How to win",
-          "text": "Grab the shotgun and ammo from the lit platform in the middle of the island. Ambush the hunter near the crates and use focus mode. Polygon needed four shotgun headshots. Keep firing until he's down."
-        },
-        {
-          "title": "What you get",
-          "text": "Killing the hunter lets you take his Island Poacher FF-50 sniper rifle. Head to the boathouse, collect your things and leave with $20,000. Killing Caesar also earns you a vial of adrenaline."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
-      "text_message_id": 875,
-      "kind": "reel",
-      "post_now": false,
-      "approved_at": 1796127396.9931457
-    },
     {
       "id": "64c84ca240",
       "created": 1796108977.2756112,
@@ -4401,6 +4393,14 @@
       "url": "https://www.polygon.com/gta-6-saw-trap-easter-egg-how-to-escape/",
       "at": 1796136067.2814069,
       "media_id": "18119964953334363"
+    },
+    {
+      "id": "9eb629b992",
+      "headline": "How to Beat the Saw-Style Trap Easter Egg in GTA 6",
+      "kind": "reel",
+      "url": "https://www.polygon.com/gta-6-saw-trap-easter-egg-how-to-escape/",
+      "at": 1796141394.9099605,
+      "media_id": "17995028438859167"
     }
   ],
   "drafts_sent": [
@@ -4430,12 +4430,12 @@
     1796123377.2491724,
     1796130577.2478313,
     1796130630.3451886,
-    1796134149.812974
+    1796134149.812974,
+    1796141440.4573498
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
@@ -4464,6 +4464,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg"
   ]
 }
