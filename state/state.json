@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796105310.1595838,
+  "last_scout": 1796108923.426501,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3135,7 +3135,24 @@
     "82b8f443065a8f66": 1796105320.6124408,
     "2cebff376a6f1690": 1796105320.6124408,
     "447b24c656d67344": 1796105320.6124408,
-    "cfb1c6aaa5e2cade": 1796105320.6124408
+    "cfb1c6aaa5e2cade": 1796105320.6124408,
+    "286ee3a2954ea8c4": 1796108934.1041517,
+    "5bccf62d27d7dd78": 1796108934.1041517,
+    "c7de5f51c8cbbfb2": 1796108934.1041517,
+    "16cfc01988bc6a5d": 1796108934.1041517,
+    "1743519b7f36d7ee": 1796108934.1041517,
+    "ca46383a5cc2074a": 1796108934.1041517,
+    "78aec40662937a11": 1796108934.1041517,
+    "fbfd50d4b0ceddef": 1796108934.1041517,
+    "1663266786be1833": 1796108934.1041517,
+    "188a4131efa4ae83": 1796108934.1041517,
+    "1c4b7ddc0d73a86e": 1796108934.1041517,
+    "b911a0422e256b7a": 1796108934.1041517,
+    "ebd1948f3714a562": 1796108934.1041517,
+    "dd3cc230c2f644fb": 1796108934.1041517,
+    "9b1fbf865044e144": 1796108934.1041517,
+    "231f99bb706dd913": 1796108934.1041517,
+    "b697b1f08b190a7c": 1796108934.1041517
   },
   "drafts": {
     "6704a7e5a2": {
@@ -3630,6 +3647,65 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
       "text_message_id": 875
+    },
+    "64c84ca240": {
+      "id": "64c84ca240",
+      "created": 1796108977.2756112,
+      "headline": "The 3 Fastest Bikes in GTA 6 and Where to Find Them",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fastest-bikes/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108946/gta-bot/64c84ca240-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108946/gta-bot/64c84ca240-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108947/gta-bot/64c84ca240-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108948/gta-bot/64c84ca240-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108949/gta-bot/64c84ca240-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108950/gta-bot/64c84ca240-4.jpg"
+      ],
+      "full_caption": "Want to out-run Leonida traffic? These three bikes top the speed charts 🏍️\n\nAccording to GamesRadar+, the Principe Burnished Alvino is the fastest, ahead of the Principe Emilio's Lectro and the Nagasaki KD's SFB 1000. All three can be upgraded at mod shops. Swipe for where to find the top two and what they cost to register. Watch the crash physics, because you can be launched over the handlebars.\n\nWhich bike are you riding around Leonida?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAuto6 #Leonida #RockstarGames #GTA6Guide #GTA6Tips #GTA6Vehicles #GTA6Bikes #Gaming",
+      "alt_text": "Graphic with the title 'The 3 Fastest Bikes in GTA 6 and Where to Find Them' for The Leonida Daily guide post.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796108976/gta-bot/64c84ca240-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "The Top 3 Fastest Bikes",
+          "text": "In speed-rating order: Principe Burnished Alvino, Principe Emilio's Lectro and Nagasaki KD's SFB 1000. Mod shop upgrades can make each one even quicker."
+        },
+        {
+          "title": "#1: Principe Burnished Alvino",
+          "text": "Speed rating 7.6. Head to Starfish Island and look for the M-shaped entrance and garages on the south side. Private security guards the island, so approach carefully. Registering it at Pay 'N' Spray costs $9,150."
+        },
+        {
+          "title": "#2: Principe Emilio's Lectro",
+          "text": "Speed rating 7.4. Find it at Emilio's Auto Center in Rockridge, in the double garage doors beside the main shop. Registration costs $5,400 and the base resale value is $1,450."
+        },
+        {
+          "title": "#3 and a Garage Warning",
+          "text": "The SFB 1000 has a 7.1 rating, but no reliable spawn spot is known for a generic one. Also, bikes take up as much garage space as cars."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
+      "text_message_id": 882
+    },
+    "8c9f3892ab": {
+      "id": "8c9f3892ab",
+      "created": 1796108990.65267,
+      "headline": "GTA 6 Fans Build a Website to Show Off Their Outfits",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTlZULV9XZXhDMmtPcWtYakRfdVFKM2YzU0dScmtVTzNMZlhDbkJTdEhfT0FIOUx5WW9ZZ21YUERUeksxTHV3YWlzb0NoSVVDU0tmY2drajA4akNxbTBXUGc2Q0N1YW9CVFgxcWk4UXplQVhILUo2MDdLa3BHM3hSSmoyZGkwVHA2YS1fd0dISVNyc1FWeHA0UkZEbE5jMGVOcVZSbDZsbndPSEs3Rllv?oc=5",
+      "source": "IGN",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108990/gta-bot/8c9f3892ab-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108990/gta-bot/8c9f3892ab-0.jpg"
+      ],
+      "full_caption": "The GTA 6 community is getting creative. 👗\n\nAccording to IGN, fans have built an entire website where players can show off their outfits. It's a community project, not an official Rockstar feature. It still shows how much style and self-expression matter to Leonida fans. Full details on how the site works are in IGN's report.\n\nWould you use a site like this to share your looks, or do you keep your style to yourself?\n\nSource: IGN\n\n#GTA6 #GTAVI #Leonida #RockstarGames #GTAOnline #GTACommunity #GTAFashion #GamingNews #Outfits #ViceCity",
+      "alt_text": "News graphic with the headline about GTA 6 fans creating a website where players can show off their outfits.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
+      "text_message_id": 884
     }
   },
   "queue": [],
@@ -4311,7 +4387,6 @@
     }
   ],
   "drafts_sent": [
-    1795936133.1291394,
     1795943344.3589592,
     1795950537.3923204,
     1795954149.67777,
@@ -4337,13 +4412,13 @@
     1796058586.270139,
     1796058615.0164819,
     1796105366.283329,
-    1796105413.8583798
+    1796105413.8583798,
+    1796108981.0953212,
+    1796108991.973332
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg",
@@ -4371,6 +4446,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996695/Real_Dimez_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg"
   ]
 }
