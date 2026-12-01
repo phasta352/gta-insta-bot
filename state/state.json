@@ -2,7 +2,7 @@
   "telegram_offset": 889593726,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796126916.8023312,
+  "last_scout": 1796130553.0534186,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3191,7 +3191,22 @@
     "fa0c14fb102533d4": 1796126928.6034958,
     "77ea65ac927092e1": 1796126928.6034958,
     "9da9bb3db9835c55": 1796126928.6034958,
-    "b44a76187a1126a7": 1796126928.6034958
+    "b44a76187a1126a7": 1796126928.6034958,
+    "afc9f178035fbc3c": 1796130564.7553837,
+    "4c00587896420dc0": 1796130564.7553837,
+    "a18d6c49ce15578d": 1796130564.7553837,
+    "64aa7a3eeb58dd6f": 1796130564.7553837,
+    "228a14790e4fdcef": 1796130564.7553837,
+    "e1db99695a6046c9": 1796130564.7553837,
+    "2566ddcd1b3530c8": 1796130564.7553837,
+    "607c0f5b8054776d": 1796130564.7553837,
+    "21af7e4d5bdffa36": 1796130564.7553837,
+    "f44ee751c9f978b7": 1796130564.7553837,
+    "0afe3f100ec78da0": 1796130564.7553837,
+    "60309aa31a64a5ba": 1796130564.7553837,
+    "65ab46fe93f611a8": 1796130564.7553837,
+    "db45526865ad7151": 1796130564.7553837,
+    "c88a65cfcb97919b": 1796130564.7553837
   },
   "drafts": {
     "ce85c12969": {
@@ -3546,6 +3561,65 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
       "text_message_id": 896
+    },
+    "e16f9474a6": {
+      "id": "e16f9474a6",
+      "created": 1796130575.5361767,
+      "headline": "GTA 6 soundtrack reportedly hits No. 1 on the Billboard 200",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRVNhTkRlTW1SNTZZRTE5T29Td1NyNzMzMXZJMWpmNlNNbzN1ZXBfa1BoNE1sWDRKcVlQYmVlblY5Z2F6U3RGN1BENVVwOTYxZGZab0hxeVN3bGlUUlFLQ0ozVzNJc3FzbnRpYWJRdE5fdlBNT2Y2aDVlWGdpV1NqYy1Kb1FHbmNjTWNQcllibjF1N2lmM3d1eUJtNllBQnhQbU52OWFjMWtHSGI4ajlF?oc=5",
+      "source": "eGamers.io",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796130575/gta-bot/e16f9474a6-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796130575/gta-bot/e16f9474a6-0.jpg"
+      ],
+      "full_caption": "A video game just topped the Billboard 200. 🎶\n\nAccording to eGamers.io, the GTA 6 soundtrack has become the first video game album ever to reach number one on the US chart. If that holds up, it's a landmark moment for game music, and it shows how big the cultural pull of Leonida already is.\n\nWe only have the headline so far, so details like release info and chart week aren't confirmed here. We'll update when more comes in.\n\nWhich artist or track do you most want to hear driving around Leonida? 🚗\n\nSource: eGamers.io\n\n#GTAVI #GTA6 #Leonida #RockstarGames #Billboard200 #GTASoundtrack #VideoGameMusic #GamingNews #MusicNews #GTAOnline",
+      "alt_text": "News graphic with the headline that the GTA 6 soundtrack reportedly reached number one on the Billboard 200, a first for a video game album.",
+      "score": 8,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
+      "text_message_id": 899
+    },
+    "459ebb435b": {
+      "id": "459ebb435b",
+      "created": 1796130625.130907,
+      "headline": "15 Car Tricks GTA 6 Never Tells You About",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-car-tips-tricks-secrets/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796130590/gta-bot/459ebb435b-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796130590/gta-bot/459ebb435b-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796130591/gta-bot/459ebb435b-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796130592/gta-bot/459ebb435b-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796130593/gta-bot/459ebb435b-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796130594/gta-bot/459ebb435b-4.jpg"
+      ],
+      "full_caption": "Your GTA 6 driving is about to get a lot smoother. 🚗\n\nGamesRadar+ has rounded up 15 car tricks the game doesn't explain. They include ducking out of sight of the cops, leaving the engine running for a quick getaway, and sliding over the hood with style. Swipe for the best ones.\n\nWhich of these did you already know about?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAuto #GTA6Tips #GTA6Tricks #RockstarGames #Leonida #GTAOnline #GamingTips #PS5 #XboxSeriesX",
+      "alt_text": "Graphic with the headline '15 Car Tricks GTA 6 Never Tells You About' and a TIPS & TRICKS label for a GTA 6 news page.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796130623/gta-bot/459ebb435b-reel.mp4",
+      "category": "TIPS & TRICKS",
+      "slides": [
+        {
+          "title": "Hide and make a getaway",
+          "text": "Hold Circle/B in a parked car to duck out of sight of passing cops. They'll still spot you if your vehicle has Heat. Double-tap Triangle/Y to exit with the engine running for a faster escape."
+        },
+        {
+          "title": "Hidden driving controls",
+          "text": "Hold D-pad Left for radio settings, then push up on the right stick for windows, roof and hazards. Tap D-pad Left or Right to signal, which makes other drivers more likely to give way."
+        },
+        {
+          "title": "Style moves",
+          "text": "Run at the hood and hit Cross/A to slide over it. Hold R1/RB while driving unarmed to flip off NPCs. Square/X slams your door into others, and on a bike it becomes a side kick."
+        },
+        {
+          "title": "Passengers, boats and bodies",
+          "text": "Hold Triangle/Y by the rear doors to hop in the back. Double-tap it on a boat to leave the helm and keep your course. You can load unconscious people into the trunk, but not into safehouses."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
+      "text_message_id": 906
     }
   },
   "queue": [
@@ -4476,13 +4550,13 @@
     1796108981.0953212,
     1796108991.973332,
     1796123358.5297832,
-    1796123377.2491724
+    1796123377.2491724,
+    1796130577.2478313,
+    1796130630.3451886
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
@@ -4510,6 +4584,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg"
   ]
 }
