@@ -2,7 +2,7 @@
   "telegram_offset": 889593726,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796148740.5066664,
+  "last_scout": 1796152117.1325,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3281,7 +3281,19 @@
     "a27defc914da1208": 1796148750.449373,
     "f4363b16d818b85f": 1796148750.449373,
     "84990da23a393a8a": 1796148750.449373,
-    "1fd5d105264cad6a": 1796148750.449373
+    "1fd5d105264cad6a": 1796148750.449373,
+    "039713c620acae92": 1796152125.8063507,
+    "68d4b98a75560039": 1796152125.8063507,
+    "614bb5ac13800161": 1796152125.8063507,
+    "24d4e1dd8fe9e3fe": 1796152125.8063507,
+    "830732c0c3ca7ad5": 1796152125.8063507,
+    "72342e610fdeaac1": 1796152125.8063507,
+    "0fe3e48171f556b9": 1796152125.8063507,
+    "0649310c5660bc1e": 1796152125.8063507,
+    "f6a181d90eacf084": 1796152125.8063507,
+    "84b326c73969af05": 1796152125.8063507,
+    "68a08c69834ae3fe": 1796152125.8063507,
+    "7e9d1e87aa1aed7a": 1796152125.8063507
   },
   "drafts": {
     "8c9f3892ab": {
@@ -3613,6 +3625,25 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
       "text_message_id": 935
+    },
+    "747d73c378": {
+      "id": "747d73c378",
+      "created": 1796152151.4715428,
+      "headline": "Rockstar Hid Silly Secrets in GTA 6 Phone Numbers and QR Codes",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnZCR193aEVUTzlxTFZrT0dwbnZNQk1Qc21nclZuMVpqbkpFUmRwTXFudG9WTlo4OEEwSkFBQVFOODFmaXBDYUVYY1owNjZpX3RHOVNNVTVBZlZGNDhhdkpqRzByb19kSzQ4QlZ2enpyTXpLek5TdlVNTTg3Zm0tYlBQdG5MUjdVY24yODNxWQ?oc=5",
+      "source": "Kotaku",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796152150/gta-bot/747d73c378-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796152150/gta-bot/747d73c378-0.jpg"
+      ],
+      "full_caption": "Rockstar loves a hidden joke, and GTA 6 seems to be no exception. 🕵️\n\nAccording to Kotaku, the studio tucked some silly secrets into GTA 6's phone numbers and QR codes. Details are still thin on our end, so we're not going to guess what the codes say or where they appear. If you're hunting for Easter eggs, though, these small background details are clearly worth a closer look.\n\nHave you spotted any hidden jokes yourself? Tell us in the comments!\n\nSource: Kotaku\n\n#GTA6 #GTAVI #RockstarGames #Leonida #ViceCity #EasterEggs #GamingNews #GTAOnline #HiddenSecrets #TheLeonidaDaily",
+      "alt_text": "News graphic reading 'Rockstar Hid Silly Secrets in GTA 6 Phone Numbers and QR Codes' with the Leonida Daily branding.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
+      "text_message_id": 938
     }
   },
   "queue": [],
@@ -4372,12 +4403,12 @@
     1796145272.4004607,
     1796145293.306751,
     1796148761.7523935,
-    1796148803.2540019
+    1796148803.2540019,
+    1796152156.4422045
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Jason_Duval_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
@@ -4406,6 +4437,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996707/Raul_Bautista_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996698/Real_Dimez_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg"
   ]
 }
