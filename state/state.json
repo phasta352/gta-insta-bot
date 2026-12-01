@@ -3615,51 +3615,7 @@
       "text_message_id": 935
     }
   },
-  "queue": [
-    {
-      "id": "64c84ca240",
-      "created": 1796108977.2756112,
-      "headline": "The 3 Fastest Bikes in GTA 6 and Where to Find Them",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fastest-bikes/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108946/gta-bot/64c84ca240-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108946/gta-bot/64c84ca240-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108947/gta-bot/64c84ca240-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108948/gta-bot/64c84ca240-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108949/gta-bot/64c84ca240-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796108950/gta-bot/64c84ca240-4.jpg"
-      ],
-      "full_caption": "Want to out-run Leonida traffic? These three bikes top the speed charts 🏍️\n\nAccording to GamesRadar+, the Principe Burnished Alvino is the fastest, ahead of the Principe Emilio's Lectro and the Nagasaki KD's SFB 1000. All three can be upgraded at mod shops. Swipe for where to find the top two and what they cost to register. Watch the crash physics, because you can be launched over the handlebars.\n\nWhich bike are you riding around Leonida?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAuto6 #Leonida #RockstarGames #GTA6Guide #GTA6Tips #GTA6Vehicles #GTA6Bikes #Gaming",
-      "alt_text": "Graphic with the title 'The 3 Fastest Bikes in GTA 6 and Where to Find Them' for The Leonida Daily guide post.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796108976/gta-bot/64c84ca240-reel.mp4",
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "The Top 3 Fastest Bikes",
-          "text": "In speed-rating order: Principe Burnished Alvino, Principe Emilio's Lectro and Nagasaki KD's SFB 1000. Mod shop upgrades can make each one even quicker."
-        },
-        {
-          "title": "#1: Principe Burnished Alvino",
-          "text": "Speed rating 7.6. Head to Starfish Island and look for the M-shaped entrance and garages on the south side. Private security guards the island, so approach carefully. Registering it at Pay 'N' Spray costs $9,150."
-        },
-        {
-          "title": "#2: Principe Emilio's Lectro",
-          "text": "Speed rating 7.4. Find it at Emilio's Auto Center in Rockridge, in the double garage doors beside the main shop. Registration costs $5,400 and the base resale value is $1,450."
-        },
-        {
-          "title": "#3 and a Garage Warning",
-          "text": "The SFB 1000 has a 7.1 rating, but no reliable spawn spot is known for a generic one. Also, bikes take up as much garage space as cars."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
-      "text_message_id": 882,
-      "kind": "reel",
-      "post_now": false,
-      "approved_at": 1796127397.8417354
-    }
-  ],
+  "queue": [],
   "published": [
     {
       "id": "cbc32ce4fc",
@@ -4375,6 +4331,14 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fastest-bikes/",
       "at": 1796145237.9773943,
       "media_id": "18006014801796717"
+    },
+    {
+      "id": "64c84ca240",
+      "headline": "The 3 Fastest Bikes in GTA 6 and Where to Find Them",
+      "kind": "reel",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fastest-bikes/",
+      "at": 1796150651.1063626,
+      "media_id": "18199808143395451"
     }
   ],
   "drafts_sent": [
