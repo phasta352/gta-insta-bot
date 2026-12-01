@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796112537.3359537,
+  "last_scout": 1796116113.0241263,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3158,7 +3158,10 @@
     "a195ede2f873e143": 1796112544.447616,
     "9b60850d654bd5f3": 1796112544.447616,
     "7959efd568bd786d": 1796112544.447616,
-    "cdd73c4549d24c4c": 1796112544.447616
+    "cdd73c4549d24c4c": 1796112544.447616,
+    "7aa9d0b2579c3a7d": 1796116119.379784,
+    "4e06222f582e9235": 1796116119.379784,
+    "5af152383f32ac6c": 1796116119.379784
   },
   "drafts": {
     "f115607a4a": {
@@ -4365,9 +4368,7 @@
     1796108981.0953212,
     1796108991.973332
   ],
-  "feed_errors": {
-    "Google News: Grand Theft Auto VI": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Grand+Theft+Auto+VI+when%3A1d&hl=en-US&gl=US&ceid=US:en"
-  },
+  "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
