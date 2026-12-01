@@ -2,7 +2,7 @@
   "telegram_offset": 889593723,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796058521.0789783,
+  "last_scout": 1796105310.1595838,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3075,7 +3075,67 @@
     "22cadfb133bc1bf5": 1796058532.8469214,
     "23c6457cd6695f1c": 1796058532.8469214,
     "dc8de7df4ccf8384": 1796058532.8469214,
-    "0127a101bdda2123": 1796058532.8469214
+    "0127a101bdda2123": 1796058532.8469214,
+    "03c5d81b24737220": 1796105320.6124408,
+    "a7de8b1693b54913": 1796105320.6124408,
+    "45b2ea77377bbe7b": 1796105320.6124408,
+    "c82679c5f5721fd8": 1796105320.6124408,
+    "edccb8b86a0b2769": 1796105320.6124408,
+    "f87a185b3de561a9": 1796105320.6124408,
+    "28c6c0074c893905": 1796105320.6124408,
+    "ea2610ac52647465": 1796105320.6124408,
+    "c36a961234f2d75d": 1796105320.6124408,
+    "5f170df3b839f7eb": 1796105320.6124408,
+    "ceb34173c398b05d": 1796105320.6124408,
+    "e7ccbda780aff696": 1796105320.6124408,
+    "17dad6036d2b3152": 1796105320.6124408,
+    "c381711ac6322483": 1796105320.6124408,
+    "af5f1bf54da2ac24": 1796105320.6124408,
+    "9012399dbbcb2a1b": 1796105320.6124408,
+    "e0a775a61be97639": 1796105320.6124408,
+    "f2c97e2506c6dd89": 1796105320.6124408,
+    "615280933dbed66b": 1796105320.6124408,
+    "051851baed4bf103": 1796105320.6124408,
+    "ca108830a5d148fa": 1796105320.6124408,
+    "d372763c4ebebe58": 1796105320.6124408,
+    "ff09450ba603cf29": 1796105320.6124408,
+    "ba98dc11cde5a70b": 1796105320.6124408,
+    "c9256baa43de3a2c": 1796105320.6124408,
+    "03591f28f031ff3d": 1796105320.6124408,
+    "307b016caf902563": 1796105320.6124408,
+    "f7a8a8ecd877abf5": 1796105320.6124408,
+    "9ea319d9081025b5": 1796105320.6124408,
+    "9a14f680c4fb76cf": 1796105320.6124408,
+    "6551a9854590f888": 1796105320.6124408,
+    "e64e421645175e5d": 1796105320.6124408,
+    "5ec13c16df28d149": 1796105320.6124408,
+    "508e749a5e6b61da": 1796105320.6124408,
+    "47b6ad15b049cc8b": 1796105320.6124408,
+    "4ea0c18b62c2faf0": 1796105320.6124408,
+    "6d587da7cff2e0fa": 1796105320.6124408,
+    "c7b6e91e7986f7ad": 1796105320.6124408,
+    "9dd97a6498f4f03d": 1796105320.6124408,
+    "f10ad9d35852e5e4": 1796105320.6124408,
+    "0ca81be2327c3963": 1796105320.6124408,
+    "2e5ae90188072d1f": 1796105320.6124408,
+    "8d6d654eec71c1d3": 1796105320.6124408,
+    "1cbdabe6630148cc": 1796105320.6124408,
+    "4497200fae5227c6": 1796105320.6124408,
+    "869bf108204d50c3": 1796105320.6124408,
+    "883ee5fb12bc56b7": 1796105320.6124408,
+    "f92ef251d28cccaf": 1796105320.6124408,
+    "83bfa90302d4d2f7": 1796105320.6124408,
+    "40c2db3be757504f": 1796105320.6124408,
+    "3095b06c516c5ecd": 1796105320.6124408,
+    "c4b694b1471e29ef": 1796105320.6124408,
+    "406539f7041ec533": 1796105320.6124408,
+    "a50c2d2bdaba0de8": 1796105320.6124408,
+    "d745bd5646406b2e": 1796105320.6124408,
+    "bdb8f87822d68af9": 1796105320.6124408,
+    "82b8f443065a8f66": 1796105320.6124408,
+    "2cebff376a6f1690": 1796105320.6124408,
+    "447b24c656d67344": 1796105320.6124408,
+    "cfb1c6aaa5e2cade": 1796105320.6124408
   },
   "drafts": {
     "9eacddacd7": {
@@ -3509,6 +3569,86 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996695/Real_Dimez_02.jpg",
       "text_message_id": 861
+    },
+    "c6977b644d": {
+      "id": "c6977b644d",
+      "created": 1796105363.0146508,
+      "headline": "Rockstar reportedly eyeing 'sideways expansion' for GTA 6",
+      "url": "https://www.polygon.com/gta-6-dlc-sideways-expansion-rockstar-games/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105333/gta-bot/c6977b644d-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105333/gta-bot/c6977b644d-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105333/gta-bot/c6977b644d-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105334/gta-bot/c6977b644d-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105335/gta-bot/c6977b644d-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105336/gta-bot/c6977b644d-4.jpg"
+      ],
+      "full_caption": "Rockstar's next move after GTA 6 may be more GTA 6. 🚨\n\nAccording to Bloomberg's Jason Schreier, senior Rockstar staff told him there are no plans to start an entirely new game at this stage. Instead, the team reportedly wants to build on GTA 6 with \"sideways expansion\" and an online version. This is a report, not an official announcement.\n\nWhat would you most want to see added to Leonida first?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAuto6 #GTAVI #RockstarGames #GTAOnline #GTA #Leonida #ViceCity #GamingNews #DLC",
+      "alt_text": "News graphic with the headline about Rockstar reportedly planning 'sideways expansion' content for GTA 6 after launch.",
+      "score": 9,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796105361/gta-bot/c6977b644d-reel.mp4",
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "What's being reported",
+          "text": "On the podcast Pablo Torre Finds Out, Bloomberg's Jason Schreier said senior Rockstar staff told him they have no plans to move on to an entirely new game at this stage."
+        },
+        {
+          "title": "Sideways expansion + online",
+          "text": "Instead, the team reportedly plans to build on GTA 6 through various kinds of \"sideways expansion\", alongside plans for an online version of the game."
+        },
+        {
+          "title": "The GTA 3 playbook",
+          "text": "Rockstar reportedly compared its plans to the GTA 3 rollout in 2001. That game's tools and specialized team let later games and expansions come together much faster."
+        },
+        {
+          "title": "Why it matters",
+          "text": "Vice City began as a GTA 3 expansion, and GTA 4 got two single-player expansions. With staff nearly doubled since RDR2, GTA 6 could get story expansions and an evolving online mode."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
+      "text_message_id": 868
+    },
+    "9eb629b992": {
+      "id": "9eb629b992",
+      "created": 1796105410.4521513,
+      "headline": "How to Beat the Saw-Style Trap Easter Egg in GTA 6",
+      "url": "https://www.polygon.com/gta-6-saw-trap-easter-egg-how-to-escape/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105378/gta-bot/9eb629b992-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105378/gta-bot/9eb629b992-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105379/gta-bot/9eb629b992-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105380/gta-bot/9eb629b992-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105380/gta-bot/9eb629b992-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796105381/gta-bot/9eb629b992-4.jpg"
+      ],
+      "full_caption": "Stuck in a crate with no gear and a hunter on your trail? 🪤\n\nThis hidden Easter egg in Leonida drops Jason or Lucia into a survival scenario where the only way out is taking down the pursuer. Swipe for where to trigger it, how to win and what you get for surviving.\n\nHave you made it out alive yet?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #GTA6Guide #GTA6EasterEggs #RockstarGames #LucíaAndJason #LummoxCounty #GamingTips",
+      "alt_text": "Graphic with the headline about escaping the Saw-style trap Easter egg in GTA 6, in The Leonida Daily's guide style.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796105409/gta-bot/9eb629b992-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Where to trigger it",
+          "text": "Look for a woman struggling to load a couch into her truck. Polygon found her near the Jack of Hearts club in La Perle, though others saw her elsewhere in the district. Hyde Island also triggers it automatically."
+        },
+        {
+          "title": "The setup",
+          "text": "You wake in a shipping crate with your gear gone. A hunter with a rifle and his dog Caesar are after you, and there's no map. Leaving the island isn't an option, so the hunter has to die."
+        },
+        {
+          "title": "How to win",
+          "text": "Grab the shotgun and ammo from the lit platform in the middle of the island. Ambush the hunter near the crates and use focus mode. Polygon needed four shotgun headshots. Keep firing until he's down."
+        },
+        {
+          "title": "What you get",
+          "text": "Killing the hunter lets you take his Island Poacher FF-50 sniper rifle. Head to the boathouse, collect your things and leave with $20,000. Killing Caesar also earns you a vial of adrenaline."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
+      "text_message_id": 875
     }
   },
   "queue": [],
@@ -4190,7 +4330,6 @@
     }
   ],
   "drafts_sent": [
-    1795932578.2370205,
     1795936133.1291394,
     1795943344.3589592,
     1795950537.3923204,
@@ -4215,13 +4354,13 @@
     1796054943.293764,
     1796054999.072088,
     1796058586.270139,
-    1796058615.0164819
+    1796058615.0164819,
+    1796105366.283329,
+    1796105413.8583798
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
@@ -4249,6 +4388,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996695/Real_Dimez_02.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996695/Real_Dimez_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg"
   ]
 }
