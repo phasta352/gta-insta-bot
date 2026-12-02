@@ -1,8 +1,8 @@
 {
-  "telegram_offset": 889593726,
+  "telegram_offset": 889593729,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796220521.4331717,
+  "last_scout": 1796223889.196222,
   "seen": {
     "ff954ce5a18c8c2d": 1795014571.4242618,
     "4fd199fbc8085ee5": 1795014571.4242618,
@@ -3223,7 +3223,21 @@
     "9677ac7ae9ece676": 1796220529.836204,
     "8e9764e400e047ec": 1796220529.836204,
     "95d0813818385ac9": 1796220529.836204,
-    "ca679c79fbe82150": 1796220529.836204
+    "ca679c79fbe82150": 1796220529.836204,
+    "b06538ff88112472": 1796223900.12115,
+    "cf2e2135fd066be5": 1796223900.12115,
+    "864972d6fb40478e": 1796223900.12115,
+    "f6f3aed933a057e0": 1796223900.12115,
+    "7051804b23d40903": 1796223900.12115,
+    "074ff6585765c689": 1796223900.12115,
+    "2eab9df0f309cdb1": 1796223900.12115,
+    "234fb4fe98363e18": 1796223900.12115,
+    "5a8da6d174e2e099": 1796223900.12115,
+    "4ce647e65daf4e29": 1796223900.12115,
+    "86d1355ebd2ae5fc": 1796223900.12115,
+    "49ba91e1ee5e7796": 1796223900.12115,
+    "c076d1de228f22da": 1796223900.12115,
+    "23a0160756464012": 1796223900.12115
   },
   "drafts": {
     "bb2b4a2768": {
@@ -3382,46 +3396,6 @@
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
       "text_message_id": 938
     },
-    "a2fc813b27": {
-      "id": "a2fc813b27",
-      "created": 1796191771.678176,
-      "headline": "First Nonlethal GTA 6 Run Is Done: Story Finished, Zero Kills",
-      "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
-      "source": "Polygon",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191746/gta-bot/a2fc813b27-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191746/gta-bot/a2fc813b27-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191747/gta-bot/a2fc813b27-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191748/gta-bot/a2fc813b27-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191749/gta-bot/a2fc813b27-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191750/gta-bot/a2fc813b27-4.jpg"
-      ],
-      "full_caption": "Zero kills, full story. 🎯 Player Gabriel Harry has reportedly finished GTA 6's story with no kills in his stats, in what appears to be the first nonlethal run. It came less than two weeks after release. Harry says he did it with just a few save scums. Rockstar built tools for this style of play, and swipe to see how it works. Would you ever try a no-kill run?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Leonida #RockstarGames #NonlethalRun #GTA6Challenge #GamingNews #Gaming #Challenge",
-      "alt_text": "Graphic announcing that a GTA 6 player has completed what appears to be the first nonlethal playthrough of the game.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796191770/gta-bot/a2fc813b27-reel.mp4",
-      "category": "RECORDS",
-      "slides": [
-        {
-          "title": "The run is complete",
-          "text": "Gabriel Harry finished GTA 6's story with no kills in his stats. Polygon says it appears to be the first nonlethal playthrough, less than two weeks after release. He used just a few save scums."
-        },
-        {
-          "title": "Harder than it sounds",
-          "text": "Harry had to watch the menu kill counter, because incapacitated enemies can still die. One example is an enemy who is knocked out in water and drowns."
-        },
-        {
-          "title": "A little help from the cops",
-          "text": "One tricky water mission was passed when police showed up and took out the enemy for him. Harry also praised the unscripted moments that make Leonida feel alive."
-        },
-        {
-          "title": "Rockstar built in the option",
-          "text": "Focus mode highlights nonlethal takedown spots in yellow and lethal ones in red. Hit indicators flash white, yellow or red to show if an enemy keeps fighting, is down, or is dead."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
-      "text_message_id": 945
-    },
     "f149ad8a7e": {
       "id": "f149ad8a7e",
       "created": 1796191786.1643083,
@@ -3478,46 +3452,6 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
       "text_message_id": 951
-    },
-    "76a06d0ffb": {
-      "id": "76a06d0ffb",
-      "created": 1796206167.5861375,
-      "headline": "GTA 6 secret: how to beat the Capri warehouse ritual",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
-      "source": "VGC",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206136/gta-bot/76a06d0ffb-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206136/gta-bot/76a06d0ffb-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206137/gta-bot/76a06d0ffb-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206138/gta-bot/76a06d0ffb-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206139/gta-bot/76a06d0ffb-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206139/gta-bot/76a06d0ffb-4.jpg"
-      ],
-      "full_caption": "Spooky secret alert: there's a hidden ritual event in a Capri warehouse. 🔥\n\nIt's unmarked, and the pentagram won't do anything until you give it what it wants. Bullets won't work on the demons either, so you'll need to bring the right tools. Swipe for the full walkthrough.\n\nHeads up: VGC saw no rewards for it, so this one is purely for the thrill. Have you tried it yet?\n\nSource: VGC\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Rockstar #RockstarGames #Leonida #GTA6Guide #EasterEgg #HiddenSecrets #Gaming",
-      "alt_text": "Graphic with the headline about the hidden GTA 6 satanic ritual event in a Capri warehouse and how to defeat the demons.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796206165/gta-bot/76a06d0ffb-reel.mp4",
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "Find the warehouse",
-          "text": "Head to an abandoned industrial warehouse in Capri, on the northwest bank of Tortoise Lake. Inside is a dark room with a blood pentagram, candles and a small altar table."
-        },
-        {
-          "title": "Start the ritual",
-          "text": "Walking up to the pentagram isn't enough. You need a human sacrifice. Outside, to the left, a vagrant sits by a sledgehammer. Knock them out, carry them in and drop them on the circle."
-        },
-        {
-          "title": "Rescue your partner",
-          "text": "Your other character calls for help upstairs. Go to the purple glowing office and hit the on-screen button prompts quickly to break free. Fail, and a demon appears and you must repeat it."
-        },
-        {
-          "title": "Burn the demons",
-          "text": "Back at the pentagram, bullets do nothing. Fire is the answer: use a molotov or the jerrycan on the table. The demons explode and the event ends. VGC found no rewards."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
-      "text_message_id": 958
     },
     "f98ad01068": {
       "id": "f98ad01068",
@@ -3578,7 +3512,197 @@
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg",
       "text_message_id": 967
     },
-    "99ece40e46": {
+    "113102a16b": {
+      "id": "113102a16b",
+      "created": 1796223939.772932,
+      "headline": "How to Unlock the 1010 Cheetah and a Free Garage in GTA 6",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-1010-murals/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796223911/gta-bot/113102a16b-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796223911/gta-bot/113102a16b-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796223912/gta-bot/113102a16b-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796223913/gta-bot/113102a16b-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796223914/gta-bot/113102a16b-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796223915/gta-bot/113102a16b-4.jpg"
+      ],
+      "full_caption": "Want a one-of-a-kind supercar and a free garage? 🏎️\n\nA Snapmatic side mission sends you to photograph five murals by the artist 1010. Finish it and you get a unique '95 Grotti Cheetah, plus a garage to keep it in. Some murals need rooftop climbs, and one needs a lot of patience.\n\nSwipe for the full route. Which mural was the toughest for you?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAuto6 #GTAVI #ViceCity #Leonida #GTA6Guide #GrottiCheetah #Snapmatic #RockstarGames #Gaming",
+      "alt_text": "Graphic showing a purple-pink Grotti Cheetah supercar with text about the GTA 6 1010 Murals guide.",
+      "score": 9,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796223938/gta-bot/113102a16b-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "How to start the mission",
+          "text": "Scroll the Snapmatic discovery feed (eye icon tab) until you see the 1010xGrotti collaboration post. It adds the task to your tracker with five murals to photograph using the Camera app."
+        },
+        {
+          "title": "Four murals, four rooftops-ish",
+          "text": "Loophole Architecture: Parlor Apartments roof, Rockridge. Compliance Theater: Piker Financial Center radio tower. Extraction Service: New Quay Plaza roof, Downtown. Privatized Pains Socialized Gains: the Downtown parking garage."
+        },
+        {
+          "title": "The tricky one: Crosstown",
+          "text": "For You Signed the Terms & Conditions, stand at the marker by the Crosstown railway bridge and wait for the colorful train to arrive. A photo of the plain bridge won't count, and trains can overshoot the station."
+        },
+        {
+          "title": "Claim your reward",
+          "text": "Head to the small garage on the east side of Vice City International Airport and enter 1010 on the keypad. You get the unique '95 Grotti Cheetah, free registration when you drive out, and the Southside Storage garage."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
+      "text_message_id": 981
+    },
+    "23f07fe5fc": {
+      "id": "23f07fe5fc",
+      "created": 1796223953.2425017,
+      "headline": "GTA VI soundtrack makes Billboard 200 history at No. 1",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONy1qQkdWWmhmWUFTbUMzNDBYTFN5ZzRSS1lqYVVVdEdWR3VVNkJHUUdaWXFqcXlMX3BkeGJNbXoxVkh5VzliWi1qOU05Nmlfb29aRTZPLUNJWFMxUXNRcEVVLVlPeW5oV2lxSXd5bUVtenZsNV9ac2RSRnpzSVYwcjU0SHdQSjdpOVUwNjR0dEpsRTQ4RFdIcERXQ0t2dEp0SDFWZk9FSGdFUnM?oc=5",
+      "source": "Yahoo",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796223952/gta-bot/23f07fe5fc-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796223952/gta-bot/23f07fe5fc-0.jpg"
+      ],
+      "full_caption": "Chart history in Leonida! 🎶\n\nThe Grand Theft Auto VI soundtrack has reached No. 1 on the Billboard 200, according to Yahoo. The report says it is the first game album ever to do so. That's a big moment for video game music and a sign of how much attention the game's sound is getting.\n\nWhich track would you put on your Leonida road trip playlist?\n\nSource: Yahoo\n\n#GTAVI #GTA6 #GrandTheftAutoVI #Leonida #RockstarGames #Billboard200 #GTASoundtrack #VideoGameMusic #GamingNews #ViceCity",
+      "alt_text": "News graphic announcing that the Grand Theft Auto VI soundtrack has hit No. 1 on the Billboard 200 chart.",
+      "score": 8,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996622/Vice_City_03.jpg",
+      "text_message_id": 983
+    }
+  },
+  "queue": [
+    {
+      "id": "a2fc813b27",
+      "created": 1796191771.678176,
+      "headline": "First Nonlethal GTA 6 Run Is Done: Story Finished, Zero Kills",
+      "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191746/gta-bot/a2fc813b27-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191746/gta-bot/a2fc813b27-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191747/gta-bot/a2fc813b27-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191748/gta-bot/a2fc813b27-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191749/gta-bot/a2fc813b27-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191750/gta-bot/a2fc813b27-4.jpg"
+      ],
+      "full_caption": "Zero kills, full story. 🎯 Player Gabriel Harry has reportedly finished GTA 6's story with no kills in his stats, in what appears to be the first nonlethal run. It came less than two weeks after release. Harry says he did it with just a few save scums. Rockstar built tools for this style of play, and swipe to see how it works. Would you ever try a no-kill run?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Leonida #RockstarGames #NonlethalRun #GTA6Challenge #GamingNews #Gaming #Challenge",
+      "alt_text": "Graphic announcing that a GTA 6 player has completed what appears to be the first nonlethal playthrough of the game.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796191770/gta-bot/a2fc813b27-reel.mp4",
+      "category": "RECORDS",
+      "slides": [
+        {
+          "title": "The run is complete",
+          "text": "Gabriel Harry finished GTA 6's story with no kills in his stats. Polygon says it appears to be the first nonlethal playthrough, less than two weeks after release. He used just a few save scums."
+        },
+        {
+          "title": "Harder than it sounds",
+          "text": "Harry had to watch the menu kill counter, because incapacitated enemies can still die. One example is an enemy who is knocked out in water and drowns."
+        },
+        {
+          "title": "A little help from the cops",
+          "text": "One tricky water mission was passed when police showed up and took out the enemy for him. Harry also praised the unscripted moments that make Leonida feel alive."
+        },
+        {
+          "title": "Rockstar built in the option",
+          "text": "Focus mode highlights nonlethal takedown spots in yellow and lethal ones in red. Hit indicators flash white, yellow or red to show if an enemy keeps fighting, is down, or is dead."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
+      "text_message_id": 945,
+      "kind": "reel",
+      "post_now": false,
+      "approved_at": 1796223826.2934873
+    },
+    {
+      "id": "76a06d0ffb",
+      "created": 1796206167.5861375,
+      "headline": "GTA 6 secret: how to beat the Capri warehouse ritual",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206136/gta-bot/76a06d0ffb-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206136/gta-bot/76a06d0ffb-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206137/gta-bot/76a06d0ffb-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206138/gta-bot/76a06d0ffb-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206139/gta-bot/76a06d0ffb-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206139/gta-bot/76a06d0ffb-4.jpg"
+      ],
+      "full_caption": "Spooky secret alert: there's a hidden ritual event in a Capri warehouse. 🔥\n\nIt's unmarked, and the pentagram won't do anything until you give it what it wants. Bullets won't work on the demons either, so you'll need to bring the right tools. Swipe for the full walkthrough.\n\nHeads up: VGC saw no rewards for it, so this one is purely for the thrill. Have you tried it yet?\n\nSource: VGC\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Rockstar #RockstarGames #Leonida #GTA6Guide #EasterEgg #HiddenSecrets #Gaming",
+      "alt_text": "Graphic with the headline about the hidden GTA 6 satanic ritual event in a Capri warehouse and how to defeat the demons.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796206165/gta-bot/76a06d0ffb-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Find the warehouse",
+          "text": "Head to an abandoned industrial warehouse in Capri, on the northwest bank of Tortoise Lake. Inside is a dark room with a blood pentagram, candles and a small altar table."
+        },
+        {
+          "title": "Start the ritual",
+          "text": "Walking up to the pentagram isn't enough. You need a human sacrifice. Outside, to the left, a vagrant sits by a sledgehammer. Knock them out, carry them in and drop them on the circle."
+        },
+        {
+          "title": "Rescue your partner",
+          "text": "Your other character calls for help upstairs. Go to the purple glowing office and hit the on-screen button prompts quickly to break free. Fail, and a demon appears and you must repeat it."
+        },
+        {
+          "title": "Burn the demons",
+          "text": "Back at the pentagram, bullets do nothing. Fire is the answer: use a molotov or the jerrycan on the table. The demons explode and the event ends. VGC found no rewards."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
+      "text_message_id": 958,
+      "kind": "carousel",
+      "post_now": false,
+      "approved_at": 1796223827.2906754
+    },
+    {
+      "id": "76a06d0ffb",
+      "created": 1796206167.5861375,
+      "headline": "GTA 6 secret: how to beat the Capri warehouse ritual",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206136/gta-bot/76a06d0ffb-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206136/gta-bot/76a06d0ffb-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206137/gta-bot/76a06d0ffb-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206138/gta-bot/76a06d0ffb-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206139/gta-bot/76a06d0ffb-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206139/gta-bot/76a06d0ffb-4.jpg"
+      ],
+      "full_caption": "Spooky secret alert: there's a hidden ritual event in a Capri warehouse. 🔥\n\nIt's unmarked, and the pentagram won't do anything until you give it what it wants. Bullets won't work on the demons either, so you'll need to bring the right tools. Swipe for the full walkthrough.\n\nHeads up: VGC saw no rewards for it, so this one is purely for the thrill. Have you tried it yet?\n\nSource: VGC\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Rockstar #RockstarGames #Leonida #GTA6Guide #EasterEgg #HiddenSecrets #Gaming",
+      "alt_text": "Graphic with the headline about the hidden GTA 6 satanic ritual event in a Capri warehouse and how to defeat the demons.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796206165/gta-bot/76a06d0ffb-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Find the warehouse",
+          "text": "Head to an abandoned industrial warehouse in Capri, on the northwest bank of Tortoise Lake. Inside is a dark room with a blood pentagram, candles and a small altar table."
+        },
+        {
+          "title": "Start the ritual",
+          "text": "Walking up to the pentagram isn't enough. You need a human sacrifice. Outside, to the left, a vagrant sits by a sledgehammer. Knock them out, carry them in and drop them on the circle."
+        },
+        {
+          "title": "Rescue your partner",
+          "text": "Your other character calls for help upstairs. Go to the purple glowing office and hit the on-screen button prompts quickly to break free. Fail, and a demon appears and you must repeat it."
+        },
+        {
+          "title": "Burn the demons",
+          "text": "Back at the pentagram, bullets do nothing. Fire is the answer: use a molotov or the jerrycan on the table. The demons explode and the event ends. VGC found no rewards."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
+      "text_message_id": 958,
+      "kind": "reel",
+      "post_now": false,
+      "approved_at": 1796223827.2906783
+    },
+    {
       "id": "99ece40e46",
       "created": 1796216963.3427944,
       "headline": "Take-Two's GTA 6 takedowns hint at an official PC release",
@@ -3616,10 +3740,12 @@
         }
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
-      "text_message_id": 973
+      "text_message_id": 973,
+      "kind": "carousel",
+      "post_now": false,
+      "approved_at": 1796223828.3322437
     }
-  },
-  "queue": [],
+  ],
   "published": [
     {
       "id": "cbc32ce4fc",
@@ -4343,6 +4469,14 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-fastest-bikes/",
       "at": 1796150651.1063626,
       "media_id": "18199808143395451"
+    },
+    {
+      "id": "a2fc813b27",
+      "headline": "First Nonlethal GTA 6 Run Is Done: Story Finished, Zero Kills",
+      "kind": "carousel",
+      "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
+      "at": 1796223887.4080768,
+      "media_id": "18139687726679799"
     }
   ],
   "drafts_sent": [
@@ -4373,13 +4507,13 @@
     1796206171.2720613,
     1796211592.7532341,
     1796211616.8472044,
-    1796216965.3565822
+    1796216965.3565822,
+    1796223944.6163428,
+    1796223954.9343967
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
@@ -4407,6 +4541,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996622/Vice_City_03.jpg"
   ]
 }
