@@ -2,65 +2,8 @@
   "telegram_offset": 889593726,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796206115.8787081,
+  "last_scout": 1796211526.8721037,
   "seen": {
-    "de8718c3852290ff": 1795001886.2277713,
-    "2dab85f8b8703739": 1795001886.2277713,
-    "e87db263cd92943b": 1795001886.2277713,
-    "1f088fde2d25c629": 1795001886.2277713,
-    "962f02aa7e1777fb": 1795001886.2277713,
-    "11ed899c2d8dc621": 1795001886.2277713,
-    "ef009887e19ea73f": 1795001886.2277713,
-    "fb6758a26392b6b3": 1795001886.2277713,
-    "ad81142fbedab82e": 1795001886.2277713,
-    "09ad644abb38bd5e": 1795001886.2277713,
-    "7f88b97c100dab49": 1795001886.2277713,
-    "37df998073e001dd": 1795001886.2277713,
-    "a8df5c6b1eeafe06": 1795001886.2277713,
-    "dd1719175f4e565f": 1795001886.2277713,
-    "242f4def5a72bcf8": 1795001886.2277713,
-    "1c21a8b25bbb8683": 1795001886.2277713,
-    "d55cb9a89f1b3cc3": 1795001886.2277713,
-    "0d14c41481d73194": 1795001886.2277713,
-    "2f779c3dbf495f06": 1795001886.2277713,
-    "32a7f64028e71d73": 1795001886.2277713,
-    "c538c939cbed0487": 1795001886.2277713,
-    "2ed99c392b874555": 1795001886.2277713,
-    "403f9e27de782fce": 1795001886.2277713,
-    "3af62c8979bd227f": 1795001886.2277713,
-    "10ec41e29de448d8": 1795001886.2277713,
-    "af5964ad5ce430bf": 1795001886.2277713,
-    "e5b9405b36245967": 1795001886.2277713,
-    "41f13052845b8621": 1795001886.2277713,
-    "23cffe874d9a57b7": 1795001886.2277713,
-    "5d0220e8442e18db": 1795001886.2277713,
-    "7a987f5a61f479ce": 1795001886.2277713,
-    "3964c9663ee82edf": 1795001886.2277713,
-    "a8c78e2e0a25e98d": 1795001886.2277713,
-    "ccf38539fabbf57f": 1795001886.2277713,
-    "deaff663349b8592": 1795001886.2277713,
-    "32a488f4fa469ca2": 1795001886.2277713,
-    "1544d5ddb94b3377": 1795001886.2277713,
-    "8bbc26291642efb2": 1795001886.2277713,
-    "8cd5891462245b48": 1795001886.2277713,
-    "ce0d8c66ab9493af": 1795001886.2277713,
-    "1da9b2279981f3c4": 1795001886.2277713,
-    "1ada292c0ee4a983": 1795001886.2277713,
-    "d49f80cd054cdc7c": 1795001886.2277713,
-    "dd83d51ccdfa93ba": 1795001886.2277713,
-    "9343c9fe80ca775f": 1795001886.2277713,
-    "d1a8621ed7a71fa9": 1795001886.2277713,
-    "d57a78778e6ad22e": 1795001886.2277713,
-    "0ac580527e6a51cc": 1795001886.2277713,
-    "ab4abbd2958c2cd6": 1795001886.2277713,
-    "31575e5b5eb240af": 1795001886.2277713,
-    "e8ebee8b234bd59a": 1795001886.2277713,
-    "566013e719c84c05": 1795001886.2277713,
-    "5ae653eb4a6bc971": 1795001886.2277713,
-    "c0d83b11fdf14455": 1795001886.2277713,
-    "7e0c51f60905038f": 1795001886.2277713,
-    "c55f4f808fcf4332": 1795001886.2277713,
-    "3ea114e2b85ad573": 1795001886.2277713,
     "cca1bdc0489dec76": 1795002445.1736488,
     "7fef7f1820c3015b": 1795002445.1736488,
     "7c5bc6e777447552": 1795002445.1736488,
@@ -3379,84 +3322,28 @@
     "3aad0ba5a81a6e49": 1796206123.148632,
     "bd8c5501646b4c49": 1796206123.148632,
     "e2b2cdd4ed71921b": 1796206123.148632,
-    "848be98291329075": 1796206123.148632
+    "848be98291329075": 1796206123.148632,
+    "55d592b714da8069": 1796211537.4405105,
+    "80d3f6ebc90dcae8": 1796211537.4405105,
+    "bdd3d83d058e8994": 1796211537.4405105,
+    "83f1637d792e9f21": 1796211537.4405105,
+    "f1c46737e9bb6299": 1796211537.4405105,
+    "20125f46f92c598b": 1796211537.4405105,
+    "62af8f7fa3519e01": 1796211537.4405105,
+    "54704c79d5675b33": 1796211537.4405105,
+    "6e6773e41c3c7c63": 1796211537.4405105,
+    "f3b2db311df3c6fa": 1796211537.4405105,
+    "84808e430b540b8d": 1796211537.4405105,
+    "29c32b6a296626f6": 1796211537.4405105,
+    "476f3090f1b08b5f": 1796211537.4405105,
+    "bf05804295f0ea1c": 1796211537.4405105,
+    "f949371b2d5819bf": 1796211537.4405105,
+    "bf005b6530be2f65": 1796211537.4405105,
+    "8402ecc5b2506e52": 1796211537.4405105,
+    "51d29babdb60bfb3": 1796211537.4405105,
+    "5050e1b8b4c54e32": 1796211537.4405105
   },
   "drafts": {
-    "337c7e7be7": {
-      "id": "337c7e7be7",
-      "created": 1796123354.745086,
-      "headline": "Rockstar: GTA 6's Leonida map was built for the long term",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-map-is-built-for-the-long-term-with-areas-that-give-us-options-in-the-future-rockstar-teases/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123334/gta-bot/337c7e7be7-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123334/gta-bot/337c7e7be7-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123335/gta-bot/337c7e7be7-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123335/gta-bot/337c7e7be7-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123336/gta-bot/337c7e7be7-3.jpg"
-      ],
-      "full_caption": "Leonida may not be done growing. 🌴\n\nRockstar's VP of design Stephen Donkin says the map was built for the long term. A few areas give the studio options later if there's a gameplay or narrative need. He didn't give details, so any expansion is just speculation for now.\n\nWhat would you most like Rockstar to open up in Leonida?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #Leonida #RockstarGames #GTANews #GTA #Gaming #GamingNews #OpenWorld #ViceCity",
-      "alt_text": "Graphic with the headline saying Rockstar built the GTA 6 Leonida map for the long term, with a NEWS label.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796123353/gta-bot/337c7e7be7-reel.mp4",
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "What Rockstar said",
-          "text": "Stephen Donkin, Rockstar's VP of design, told Kotaku the map was built with the long term in mind. A few areas give the studio future options if it has a gameplay or narrative need."
-        },
-        {
-          "title": "Why some places are closed",
-          "text": "Some spots, like the casinos, can't be entered. Donkin said gambling didn't feel right for Jason and Lucia's story, partly because of the careful balance of the game's economy."
-        },
-        {
-          "title": "What comes next?",
-          "text": "Donkin didn't say more. GamesRadar+ floats post-launch DLC as one theory, but Rockstar hasn't announced any plans, so treat it as speculation for now."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
-      "text_message_id": 890
-    },
-    "ebf99c8088": {
-      "id": "ebf99c8088",
-      "created": 1796123374.988859,
-      "headline": "GTA 6: How to Get a Permanent Stamina Boost via The Final Flush",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
-      "source": "VGC",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123371/gta-bot/ebf99c8088-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123371/gta-bot/ebf99c8088-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123372/gta-bot/ebf99c8088-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123373/gta-bot/ebf99c8088-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123374/gta-bot/ebf99c8088-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796123374/gta-bot/ebf99c8088-4.jpg"
-      ],
-      "full_caption": "Want more stamina in Vice City? This Strangers and Freaks mission has you covered. 🚽\n\nThe Final Flush, part of the No Flushers storyline, rewards a permanent max stamina increase. The reward is character-specific, so pick Jason or Lucia before you start. Swipe for how to kick things off. We're keeping the mission itself spoiler-free.\n\nWhich protagonist are you boosting first?\n\nSource: VGC\n\n#GTA6 #GrandTheftAuto6 #GTAVI #ViceCity #Leonida #GTA6Guide #StrangersAndFreaks #RockstarGames #GTA6Tips #Gaming",
-      "alt_text": "Graphic with the headline about earning a permanent stamina upgrade in GTA 6 through The Final Flush mission.",
-      "score": 7,
-      "reel_url": null,
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "Find a No Flushers poster",
-          "text": "Look for posters reading 'STOP! DON'T FLUSH!' with a QR code. One easy spot is the public toilet block on Corsair Key, north-east of Key Lento. Another is the campground east of Watson Bay."
-        },
-        {
-          "title": "Scan it and reply",
-          "text": "Open your phone as Jason or Lucia, launch the WAiNK app and scan the QR code. When the text arrives, reply TRUTH. You'll get a code and directions to Frank's Waffles in Tequesta."
-        },
-        {
-          "title": "Meet Dr Merle",
-          "text": "At Frank's Waffles, find the man in a booth near the toilets. When he asks for the secret code, enter 00-00-02. He's the leader of the No Flushers movement."
-        },
-        {
-          "title": "The reward",
-          "text": "Finishing The Final Flush gives a permanent max stamina increase. It only applies to one character, so choose Jason or Lucia before you start the mission."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
-      "text_message_id": 896
-    },
     "e16f9474a6": {
       "id": "e16f9474a6",
       "created": 1796130575.5361767,
@@ -3848,6 +3735,65 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
       "text_message_id": 958
+    },
+    "f98ad01068": {
+      "id": "f98ad01068",
+      "created": 1796211586.2565117,
+      "headline": "GTA 6 Radio Ad Appears to Nod to Thanksgiving",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
+      "source": "Eurogamer",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211547/gta-bot/f98ad01068-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211547/gta-bot/f98ad01068-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211548/gta-bot/f98ad01068-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211549/gta-bot/f98ad01068-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211550/gta-bot/f98ad01068-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211551/gta-bot/f98ad01068-4.jpg"
+      ],
+      "full_caption": "Did GTA 6 just get into the holiday spirit? 🦃\n\nPlayers spotted a Thanksgiving-style ad for Uncle Jack's Liquor on WKTT radio around the real US holiday. The game never shows the time of year, so this looks like its first nod to a real-world holiday. Rockstar hasn't said anything officially, so treat it as a player-spotted oddity for now.\n\nWould you like seasonal events in GTA 6, like snow and festive outfits?\n\nSource: Eurogamer\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTAOnline #Thanksgiving #GamingNews #EasterEgg #GTACommunity",
+      "alt_text": "News graphic about a Thanksgiving-themed Uncle Jack's Liquor radio ad that players spotted in GTA 6.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796211585/gta-bot/f98ad01068-reel.mp4",
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "A Thanksgiving ad on the radio",
+          "text": "Around the real American holiday last week, players heard an ad on WKTT radio for Uncle Jack's Liquor, a fictional in-game chain. A family prays and gives thanks for the store's seasonal discounts."
+        },
+        {
+          "title": "Why it stands out",
+          "text": "GTA 6 never says what time of year it is. It gives no dates, months or days of the week, and it has never referenced a holiday before. This looks like the first nod to a real-world one."
+        },
+        {
+          "title": "Hidden event or quiet patch?",
+          "text": "Eurogamer says Rockstar may have added content in a recent patch. It may also have hidden time-specific events that are only now unlocking. Nothing has been confirmed."
+        },
+        {
+          "title": "Echoes of GTA Online snow",
+          "text": "GTA Online first covered its map in snow in December 2013, and the event has returned regularly since. A snow event in GTA 6 is only speculation, so keep an ear out for Christmas ads."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
+      "text_message_id": 965
+    },
+    "06250a8b32": {
+      "id": "06250a8b32",
+      "created": 1796211613.7988238,
+      "headline": "GTA 6 downgrade claims hit back by new side-by-side comparison",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOTMxQVB0U3U0OTUzYTJnMmVpb1RMWHFqMVpBdVBOUFEyWEVZQUNLWGdzRTNrdXJMel9DUVNYNHJtZGhDSjdnWE8tOXhBR2xUbGkwU1JQb1A5a1laTmFOdzV2RWN0bVZGSWJsbm1nQ2oxXzAxYmwzUl94SFNNNUlLUm85STh5X3k3Q1VuSjk3T0tEek1keVdIOEVKcVlOUjFaNmpDN1R3dkFSelpnX0FScFQ5NFVZelZPRjFSVXdYU1Z2TTlMUEt3?oc=5",
+      "source": "PC Guide",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211613/gta-bot/06250a8b32-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211613/gta-bot/06250a8b32-0.jpg"
+      ],
+      "full_caption": "Did GTA 6 really get a graphics downgrade? A new comparison says no. 👀\n\nPC Guide reports that a fresh side-by-side look has dismissed the downgrade claims, with the takeaway being that there's \"no difference\" between what was compared. The details of the comparison aren't spelled out in the headline, so treat this as a report on a fan-facing debate, not an official statement from Rockstar.\n\nGraphics expectations are sky-high for the Leonida trip, so every visual comparison gets picked apart. We'll keep you posted if anything official lands.\n\nSpotted any visual differences yourself, or do you think the downgrade talk is overblown?\n\nSource: PC Guide\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #Leonida #ViceCity #GTA #GTA6Graphics #GamingNews",
+      "alt_text": "News graphic reading that GTA 6 graphics downgrade reports have been dismissed by a new side-by-side comparison.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg",
+      "text_message_id": 967
     }
   },
   "queue": [],
@@ -4577,8 +4523,6 @@
     }
   ],
   "drafts_sent": [
-    1796036980.2234955,
-    1796037003.3933806,
     1796040551.3375273,
     1796044158.3237104,
     1796047788.1676445,
@@ -4606,13 +4550,13 @@
     1796191787.7653077,
     1796202535.3876574,
     1796202545.0131586,
-    1796206171.2720613
+    1796206171.2720613,
+    1796211592.7532341,
+    1796211616.8472044
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996655/Grassrivers_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996608/Mount_Kalaga_National_Park_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
@@ -4640,6 +4584,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg"
   ]
 }
