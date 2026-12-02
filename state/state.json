@@ -2,54 +2,8 @@
   "telegram_offset": 889593726,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796211526.8721037,
+  "last_scout": 1796216919.2068481,
   "seen": {
-    "4570ebf964b000e3": 1795006155.9546916,
-    "56fbfe54aaaa406c": 1795006155.9546916,
-    "2c7906bae6d36868": 1795006155.9546916,
-    "2dbfed9c23af5bea": 1795006155.9546916,
-    "33dff81cda8c155b": 1795006155.9546916,
-    "134c5d42b765762f": 1795006155.9546916,
-    "c79e6c93c38cfaf5": 1795006155.9546916,
-    "d459851efe04a0e2": 1795006155.9546916,
-    "197e94a10379bfae": 1795006155.9546916,
-    "73b062eef071249e": 1795006155.9546916,
-    "a0d2b133fdecaa55": 1795006155.9546916,
-    "45c0606e6814095d": 1795006155.9546916,
-    "68d4846b48f4541b": 1795006155.9546916,
-    "f33385beabb2957c": 1795006155.9546916,
-    "2b0814bae9cce44d": 1795006155.9546916,
-    "89e57bd11fbed33b": 1795006155.9546916,
-    "61d400e355dd5199": 1795006155.9546916,
-    "94e947b8fd37c1ff": 1795006155.9546916,
-    "9443f42ba740e5bb": 1795006155.9546916,
-    "2e1218c755d5b34d": 1795006155.9546916,
-    "7ed70dd6c627ff9b": 1795006155.9546916,
-    "58c6b04a46a3d727": 1795006155.9546916,
-    "46cfaa5b64e9d7ff": 1795006155.9546916,
-    "7092c39c605e9733": 1795006155.9546916,
-    "37043d94839d2283": 1795006155.9546916,
-    "b8206327cd02e691": 1795006155.9546916,
-    "a7c7a94db1a2ceae": 1795006155.9546916,
-    "daabc9b7ae648365": 1795006155.9546916,
-    "f130f1d0ac5173aa": 1795006155.9546916,
-    "e96d6fcf1f644ef1": 1795006155.9546916,
-    "c5c4641eda6dedcf": 1795006155.9546916,
-    "06f5e4bc8982a1b0": 1795006155.9546916,
-    "a3ab8462bd5da111": 1795006155.9546916,
-    "ba6aae6939905fa7": 1795006155.9546916,
-    "aea66de237a9cc18": 1795006155.9546916,
-    "120f6b4914929d0b": 1795006155.9546916,
-    "2220ce68fe8e2735": 1795006155.9546916,
-    "88edc5f109242405": 1795006155.9546916,
-    "369caf8652fc405b": 1795006155.9546916,
-    "bc722f7f0cb62427": 1795006155.9546916,
-    "b9dd8ef5b1f014e3": 1795006155.9546916,
-    "fca7e81729e01085": 1795006155.9546916,
-    "42fd32b3bae03c5e": 1795006155.9546916,
-    "dc0317e1da7c017b": 1795006155.9546916,
-    "c243fecab8edb6cf": 1795006155.9546916,
-    "fb288516e40168a0": 1795006155.9546916,
     "64d6d3ae17f075ba": 1795010923.5886714,
     "bda9013c44629bbd": 1795010923.5886714,
     "c9865f4b66da2694": 1795010923.5886714,
@@ -3281,7 +3235,23 @@
     "bf005b6530be2f65": 1796211537.4405105,
     "8402ecc5b2506e52": 1796211537.4405105,
     "51d29babdb60bfb3": 1796211537.4405105,
-    "5050e1b8b4c54e32": 1796211537.4405105
+    "5050e1b8b4c54e32": 1796211537.4405105,
+    "9002a33fc9f7db4a": 1796216927.5494308,
+    "c30dca7d6381aeb2": 1796216927.5494308,
+    "7dd3bba5d382fe49": 1796216927.5494308,
+    "685a2718d8757473": 1796216927.5494308,
+    "dde791e23139fd37": 1796216927.5494308,
+    "4361c9beea743b92": 1796216927.5494308,
+    "0dcffedebb609374": 1796216927.5494308,
+    "360aadb08a23f50d": 1796216927.5494308,
+    "0ced28d1374ec226": 1796216927.5494308,
+    "5cdbc9ded2bcc61b": 1796216927.5494308,
+    "aaaec8fadd9709a1": 1796216927.5494308,
+    "1e220e903141816b": 1796216927.5494308,
+    "3056b8ece215a387": 1796216927.5494308,
+    "f8e6d3f6fbd8a069": 1796216927.5494308,
+    "4398b49f083e0c4d": 1796216927.5494308,
+    "ad2150afe0e250bf": 1796216927.5494308
   },
   "drafts": {
     "e16f9474a6": {
@@ -3734,6 +3704,46 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg",
       "text_message_id": 967
+    },
+    "99ece40e46": {
+      "id": "99ece40e46",
+      "created": 1796216963.3427944,
+      "headline": "Take-Two's GTA 6 takedowns hint at an official PC release",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216959/gta-bot/99ece40e46-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216959/gta-bot/99ece40e46-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216960/gta-bot/99ece40e46-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216961/gta-bot/99ece40e46-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216962/gta-bot/99ece40e46-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216963/gta-bot/99ece40e46-4.jpg"
+      ],
+      "full_caption": "Take-Two just swung the DMCA hammer at unofficial GTA 6 PC ports, and may have hinted at a PC release of its own. 🚨\n\nOn December 1, Take-Two filed takedowns on GitHub that hit over 7,855 repositories, forks included. The notices mention its own \"commercial release\", the first time a PC version has been acknowledged this directly. There's still no date or formal announcement.\n\nDo you think the PC wait will be as long as it was for GTA 5?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #TakeTwo #GTA6PC #PCGaming #GamingNews #Leonida #GTA",
+      "alt_text": "News graphic about Take-Two filing takedowns against unofficial GTA 6 PC port projects while referring to its own commercial release.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "Take-Two files takedowns",
+          "text": "On December 1, Take-Two filed 11 DMCA takedowns on GitHub. Ten targeted unofficial GTA 6 PC port projects, affecting over 7,855 repositories once forks are counted."
+        },
+        {
+          "title": "The wording that stands out",
+          "text": "The notices refer to unauthorised PC builds appearing before Take-Two's \"commercial release\". It's the first time an official PC release has been acknowledged this directly."
+        },
+        {
+          "title": "Why nobody is shocked",
+          "text": "In September, CEO Strauss Zelnick said Take-Two launches on platforms with a meaningful audience and that PC is growing in importance. GTA 5 hit PC 19 months after consoles."
+        },
+        {
+          "title": "What we still don't know",
+          "text": "There's no PC date or formal announcement yet. GamesRadar+ has asked Rockstar for comment, and the takedowns haven't removed every unofficial project."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
+      "text_message_id": 973
     }
   },
   "queue": [],
@@ -4463,7 +4473,6 @@
     }
   ],
   "drafts_sent": [
-    1796044158.3237104,
     1796047788.1676445,
     1796051340.3338847,
     1796054943.293764,
@@ -4491,12 +4500,14 @@
     1796202545.0131586,
     1796206171.2720613,
     1796211592.7532341,
-    1796211616.8472044
+    1796211616.8472044,
+    1796216965.3565822
   ],
-  "feed_errors": {},
+  "feed_errors": {
+    "Polygon": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
@@ -4525,6 +4536,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg"
   ]
 }
