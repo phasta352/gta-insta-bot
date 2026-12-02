@@ -2,7 +2,7 @@
   "telegram_offset": 889593726,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796152117.1325,
+  "last_scout": 1796191721.883628,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3293,7 +3293,67 @@
     "f6a181d90eacf084": 1796152125.8063507,
     "84b326c73969af05": 1796152125.8063507,
     "68a08c69834ae3fe": 1796152125.8063507,
-    "7e9d1e87aa1aed7a": 1796152125.8063507
+    "7e9d1e87aa1aed7a": 1796152125.8063507,
+    "3b20485f49dbf8b9": 1796191733.8882947,
+    "708fdcb3c356c374": 1796191733.8882947,
+    "f69fa7dde2a01bde": 1796191733.8882947,
+    "b0f0ae42c3dc4531": 1796191733.8882947,
+    "4c954b2e1b00360e": 1796191733.8882947,
+    "5e27171fbb84160f": 1796191733.8882947,
+    "3a3f082acf3d255f": 1796191733.8882947,
+    "88757d79f6061476": 1796191733.8882947,
+    "3455a1719423b7f4": 1796191733.8882947,
+    "cacb795df61c1cad": 1796191733.8882947,
+    "82d6907eb281a247": 1796191733.8882947,
+    "170053484a59998d": 1796191733.8882947,
+    "d349bd8ac591cb61": 1796191733.8882947,
+    "24fe66bc7c5e0601": 1796191733.8882947,
+    "9ca6abbf19d28b38": 1796191733.8882947,
+    "0dc90d0b259a50cf": 1796191733.8882947,
+    "b26e5348facec4d0": 1796191733.8882947,
+    "14070b1acabd0367": 1796191733.8882947,
+    "64b32f1f969448e7": 1796191733.8882947,
+    "cc524f8158c5d72a": 1796191733.8882947,
+    "1f68cbb4001d8916": 1796191733.8882947,
+    "1b9fa98e4920134e": 1796191733.8882947,
+    "1d7aca55a6c33a87": 1796191733.8882947,
+    "b474bc4c70889530": 1796191733.8882947,
+    "908591f3193ed8ed": 1796191733.8882947,
+    "11d9504f8c161778": 1796191733.8882947,
+    "6209811d7c886e1d": 1796191733.8882947,
+    "734f1a3a38cea263": 1796191733.8882947,
+    "c48be0aac38a8ff5": 1796191733.8882947,
+    "20faff18574bff6e": 1796191733.8882947,
+    "a2c4430ef6dc028d": 1796191733.8882947,
+    "3e3899edd9524e50": 1796191733.8882947,
+    "ad8ea4bceb4f6d8c": 1796191733.8882947,
+    "3cf0911a6b66dee3": 1796191733.8882947,
+    "2ed613607100d53c": 1796191733.8882947,
+    "7adb6cedd523f09a": 1796191733.8882947,
+    "45e6dde16a72dd54": 1796191733.8882947,
+    "8acdeaffa5575adc": 1796191733.8882947,
+    "a9628d41ece6db8d": 1796191733.8882947,
+    "2e9bda0d94e6435a": 1796191733.8882947,
+    "42af1279e3f8a1f2": 1796191733.8882947,
+    "3b9bcf62409add54": 1796191733.8882947,
+    "3cc2511fb8eb3c6c": 1796191733.8882947,
+    "76b4bb702cef3eb3": 1796191733.8882947,
+    "b49e9410293f9100": 1796191733.8882947,
+    "24674a48f647631f": 1796191733.8882947,
+    "bdff05f775c43d68": 1796191733.8882947,
+    "623dc06447c045a9": 1796191733.8882947,
+    "d4d7afa9ecc2e1ab": 1796191733.8882947,
+    "c10f626f0faf3204": 1796191733.8882947,
+    "3d768331593a1268": 1796191733.8882947,
+    "602df689a25163d5": 1796191733.8882947,
+    "ed6035102cdf7a1d": 1796191733.8882947,
+    "394f318a8dbc0d27": 1796191733.8882947,
+    "6e72697a1c0a04ca": 1796191733.8882947,
+    "fa97d6b86c14e117": 1796191733.8882947,
+    "0bc6868d4c8cd5f5": 1796191733.8882947,
+    "c0db3ae256499312": 1796191733.8882947,
+    "31019948d664fc6c": 1796191733.8882947,
+    "d72380cd149ef8fa": 1796191733.8882947
   },
   "drafts": {
     "8c9f3892ab": {
@@ -3644,6 +3704,65 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
       "text_message_id": 938
+    },
+    "a2fc813b27": {
+      "id": "a2fc813b27",
+      "created": 1796191771.678176,
+      "headline": "First Nonlethal GTA 6 Run Is Done: Story Finished, Zero Kills",
+      "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191746/gta-bot/a2fc813b27-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191746/gta-bot/a2fc813b27-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191747/gta-bot/a2fc813b27-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191748/gta-bot/a2fc813b27-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191749/gta-bot/a2fc813b27-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191750/gta-bot/a2fc813b27-4.jpg"
+      ],
+      "full_caption": "Zero kills, full story. 🎯 Player Gabriel Harry has reportedly finished GTA 6's story with no kills in his stats, in what appears to be the first nonlethal run. It came less than two weeks after release. Harry says he did it with just a few save scums. Rockstar built tools for this style of play, and swipe to see how it works. Would you ever try a no-kill run?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Leonida #RockstarGames #NonlethalRun #GTA6Challenge #GamingNews #Gaming #Challenge",
+      "alt_text": "Graphic announcing that a GTA 6 player has completed what appears to be the first nonlethal playthrough of the game.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796191770/gta-bot/a2fc813b27-reel.mp4",
+      "category": "RECORDS",
+      "slides": [
+        {
+          "title": "The run is complete",
+          "text": "Gabriel Harry finished GTA 6's story with no kills in his stats. Polygon says it appears to be the first nonlethal playthrough, less than two weeks after release. He used just a few save scums."
+        },
+        {
+          "title": "Harder than it sounds",
+          "text": "Harry had to watch the menu kill counter, because incapacitated enemies can still die. One example is an enemy who is knocked out in water and drowns."
+        },
+        {
+          "title": "A little help from the cops",
+          "text": "One tricky water mission was passed when police showed up and took out the enemy for him. Harry also praised the unscripted moments that make Leonida feel alive."
+        },
+        {
+          "title": "Rockstar built in the option",
+          "text": "Focus mode highlights nonlethal takedown spots in yellow and lethal ones in red. Hit indicators flash white, yellow or red to show if an enemy keeps fighting, is down, or is dead."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
+      "text_message_id": 945
+    },
+    "f149ad8a7e": {
+      "id": "f149ad8a7e",
+      "created": 1796191786.1643083,
+      "headline": "Turtle Beach Offers $25K for Finding a Logo-Shaped GTA 6 Palm",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcnBPeEMwZG56VXMyZFRmbmhLb1NYX3FwRTdoeW9DUEY2anV5SF9uUHktV2NxMVpzUXkwNWQwMW54Vlh4UWNBajl3VlhSR0pkcjVsMklVc3FPM3pZTVoyUXdqUm84ZFp4NnQtaXNfVlduSFVpd19rRUtFZWVmUGxMYXBwdnJfOF9sSlFjVkVWVDVHVVRmei1xcnNqU1hHNWtNM3ZqbmZ6WUJ5NUtIWGVzZkducW5iWmRVSmpOTllsZUdvc25tbzNRZHFnQmVXUzl6WU5abzZsckl1TmxLRE5YM0IwUUkyMHVhS1VRRzN0MA?oc=5",
+      "source": "TweakTown",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191785/gta-bot/f149ad8a7e-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191785/gta-bot/f149ad8a7e-0.jpg"
+      ],
+      "full_caption": "A $25,000 treasure hunt is heading to Leonida 🌴\n\nTurtle Beach has launched the Palm Hunt. One GTA 6 player will win $25,000 USD in cash for finding a tree that resembles the brand's logo. It's a headset-brand promotion, not a Rockstar event. Still, it could turn a casual look at the scenery into a real hunt. We'll share entry details once they're confirmed.\n\nWould you spend hours scouring the map for a shot at $25K?\n\nSource: TweakTown\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #TurtleBeach #PalmHunt #GTANews #Giveaway #Gaming",
+      "alt_text": "Graphic with a palm tree and the text announcing Turtle Beach's Palm Hunt, offering $25,000 USD to one GTA 6 player.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
+      "text_message_id": 947
     }
   },
   "queue": [],
@@ -4373,7 +4492,6 @@
     }
   ],
   "drafts_sent": [
-    1796018945.3526084,
     1796022536.557709,
     1796026137.7694645,
     1796026147.5213988,
@@ -4402,13 +4520,13 @@
     1796145293.306751,
     1796148761.7523935,
     1796148803.2540019,
-    1796152156.4422045
+    1796152156.4422045,
+    1796191776.0217695,
+    1796191787.7653077
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Jason_Duval_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
@@ -4436,6 +4554,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996698/Real_Dimez_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg"
   ]
 }
