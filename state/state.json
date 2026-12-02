@@ -3610,49 +3610,6 @@
   },
   "queue": [
     {
-      "id": "76a06d0ffb",
-      "created": 1796206167.5861375,
-      "headline": "GTA 6 secret: how to beat the Capri warehouse ritual",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
-      "source": "VGC",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206136/gta-bot/76a06d0ffb-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206136/gta-bot/76a06d0ffb-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206137/gta-bot/76a06d0ffb-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206138/gta-bot/76a06d0ffb-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206139/gta-bot/76a06d0ffb-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206139/gta-bot/76a06d0ffb-4.jpg"
-      ],
-      "full_caption": "Spooky secret alert: there's a hidden ritual event in a Capri warehouse. 🔥\n\nIt's unmarked, and the pentagram won't do anything until you give it what it wants. Bullets won't work on the demons either, so you'll need to bring the right tools. Swipe for the full walkthrough.\n\nHeads up: VGC saw no rewards for it, so this one is purely for the thrill. Have you tried it yet?\n\nSource: VGC\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Rockstar #RockstarGames #Leonida #GTA6Guide #EasterEgg #HiddenSecrets #Gaming",
-      "alt_text": "Graphic with the headline about the hidden GTA 6 satanic ritual event in a Capri warehouse and how to defeat the demons.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796206165/gta-bot/76a06d0ffb-reel.mp4",
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "Find the warehouse",
-          "text": "Head to an abandoned industrial warehouse in Capri, on the northwest bank of Tortoise Lake. Inside is a dark room with a blood pentagram, candles and a small altar table."
-        },
-        {
-          "title": "Start the ritual",
-          "text": "Walking up to the pentagram isn't enough. You need a human sacrifice. Outside, to the left, a vagrant sits by a sledgehammer. Knock them out, carry them in and drop them on the circle."
-        },
-        {
-          "title": "Rescue your partner",
-          "text": "Your other character calls for help upstairs. Go to the purple glowing office and hit the on-screen button prompts quickly to break free. Fail, and a demon appears and you must repeat it."
-        },
-        {
-          "title": "Burn the demons",
-          "text": "Back at the pentagram, bullets do nothing. Fire is the answer: use a molotov or the jerrycan on the table. The demons explode and the event ends. VGC found no rewards."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
-      "text_message_id": 958,
-      "kind": "reel",
-      "post_now": false,
-      "approved_at": 1796223827.2906783
-    },
-    {
       "id": "99ece40e46",
       "created": 1796216963.3427944,
       "headline": "Take-Two's GTA 6 takedowns hint at an official PC release",
@@ -4443,6 +4400,14 @@
       "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
       "at": 1796233222.3846812,
       "media_id": "18130130173671724"
+    },
+    {
+      "id": "76a06d0ffb",
+      "headline": "GTA 6 secret: how to beat the Capri warehouse ritual",
+      "kind": "reel",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
+      "at": 1796238552.7260396,
+      "media_id": "18178687357495536"
     }
   ],
   "drafts_sent": [
