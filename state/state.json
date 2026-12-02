@@ -2,7 +2,7 @@
   "telegram_offset": 889593729,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796236719.1915274,
+  "last_scout": 1796240315.304502,
   "seen": {
     "2a4a91ef43e5197e": 1795068569.1218996,
     "f6e757bb001bc42e": 1795068569.1218996,
@@ -3271,28 +3271,23 @@
     "2b8465a1937f1bd4": 1796236727.8791835,
     "ed55a1d5dcc3391a": 1796236727.8791835,
     "00e6a7d68c467157": 1796236727.8791835,
-    "cf156532bd75ebb8": 1796236727.8791835
+    "cf156532bd75ebb8": 1796236727.8791835,
+    "e3adae00b1777a5e": 1796240323.764149,
+    "96a16c6e782b6250": 1796240323.764149,
+    "a2c4e181b5da0b50": 1796240323.764149,
+    "7f245e58b8d5c38a": 1796240323.764149,
+    "03664e976a5a3326": 1796240323.764149,
+    "d1a42493af3d3115": 1796240323.764149,
+    "2a89ec02ae85bea7": 1796240323.764149,
+    "86fe1d28fdaae57d": 1796240323.764149,
+    "6b08ef6bc8fd6f0d": 1796240323.764149,
+    "dc6a38e4450c6cc6": 1796240323.764149,
+    "10f72e4a18a5efd8": 1796240323.764149,
+    "cfb0d70fe4351b3b": 1796240323.764149,
+    "9aebc5f4260bf34f": 1796240323.764149,
+    "2c7565789089fdb7": 1796240323.764149
   },
   "drafts": {
-    "747d73c378": {
-      "id": "747d73c378",
-      "created": 1796152151.4715428,
-      "headline": "Rockstar Hid Silly Secrets in GTA 6 Phone Numbers and QR Codes",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNnZCR193aEVUTzlxTFZrT0dwbnZNQk1Qc21nclZuMVpqbkpFUmRwTXFudG9WTlo4OEEwSkFBQVFOODFmaXBDYUVYY1owNjZpX3RHOVNNVTVBZlZGNDhhdkpqRzByb19kSzQ4QlZ2enpyTXpLek5TdlVNTTg3Zm0tYlBQdG5MUjdVY24yODNxWQ?oc=5",
-      "source": "Kotaku",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796152150/gta-bot/747d73c378-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796152150/gta-bot/747d73c378-0.jpg"
-      ],
-      "full_caption": "Rockstar loves a hidden joke, and GTA 6 seems to be no exception. 🕵️\n\nAccording to Kotaku, the studio tucked some silly secrets into GTA 6's phone numbers and QR codes. Details are still thin on our end, so we're not going to guess what the codes say or where they appear. If you're hunting for Easter eggs, though, these small background details are clearly worth a closer look.\n\nHave you spotted any hidden jokes yourself? Tell us in the comments!\n\nSource: Kotaku\n\n#GTA6 #GTAVI #RockstarGames #Leonida #ViceCity #EasterEggs #GamingNews #GTAOnline #HiddenSecrets #TheLeonidaDaily",
-      "alt_text": "News graphic reading 'Rockstar Hid Silly Secrets in GTA 6 Phone Numbers and QR Codes' with the Leonida Daily branding.",
-      "score": 7,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
-      "text_message_id": 938
-    },
     "f149ad8a7e": {
       "id": "f149ad8a7e",
       "created": 1796191786.1643083,
@@ -3606,6 +3601,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996670/Leonida_Keys_02.jpg",
       "text_message_id": 1006
+    },
+    "45bd51fd05": {
+      "id": "45bd51fd05",
+      "created": 1796240354.5636466,
+      "headline": "GTA 6 Has Become a Birdwatcher's Paradise",
+      "url": "https://www.polygon.com/gta-6-birdwatchers-birding/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240350/gta-bot/45bd51fd05-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240350/gta-bot/45bd51fd05-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240351/gta-bot/45bd51fd05-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240352/gta-bot/45bd51fd05-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240353/gta-bot/45bd51fd05-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240354/gta-bot/45bd51fd05-4.jpg"
+      ],
+      "full_caption": "Binoculars out, guns away. 🦩 Some GTA 6 players are spending their hours birdwatching instead of causing chaos. The game features 60 bird species among more than 170 animal types, and real birders are praising how well the wildlife matches its habitats. Audubon writer Nicholas Lund even set out to find all 60, though he notes it isn't perfectly accurate. Have you spotted any birds in Leonida yet?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAutoVI #Leonida #RockstarGames #GTA #Birdwatching #Birding #GamingCommunity #Audubon #VideoGames",
+      "alt_text": "Graphic with the headline 'GTA 6 Has Become a Birdwatcher's Paradise', about players spending time birdwatching in Grand Theft Auto VI.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "60 birds, 170+ animals",
+          "text": "GTA 6 includes 60 bird species among more than 170 types of animals. That wildlife has drawn in birdwatchers, including people who rarely play games."
+        },
+        {
+          "title": "A birder takes the challenge",
+          "text": "Nicholas Lund wrote for Audubon about finding all 60 birds in the game. He rated it extremely highly as a picture of modern birding on screen."
+        },
+        {
+          "title": "Habitats ring true",
+          "text": "Lund says herons and gulls sit in the south, while Red-bellied Woodpecker, Wood Stork and American Robin appear farther north. Exotics like Red Junglefowl are in the game too."
+        },
+        {
+          "title": "Not perfect, still hooked",
+          "text": "Lund notes rare species can show up in big numbers, and some birds from far outside Florida appear. Creator Rikkithebirdguy bought a PS5 just to birdwatch and has drawn millions of views."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
+      "text_message_id": 1013
     }
   },
   "queue": [
@@ -4439,12 +4474,12 @@
     1796229583.8478575,
     1796229634.6925144,
     1796233171.915057,
-    1796236760.1851652
+    1796236760.1851652,
+    1796240356.436509
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996695/Real_Dimez_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
@@ -4473,6 +4508,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_10.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996670/Leonida_Keys_02.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996670/Leonida_Keys_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg"
   ]
 }
