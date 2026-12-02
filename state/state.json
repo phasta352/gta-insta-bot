@@ -2,38 +2,8 @@
   "telegram_offset": 889593729,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796223889.196222,
+  "last_scout": 1796229561.2609696,
   "seen": {
-    "ff954ce5a18c8c2d": 1795014571.4242618,
-    "4fd199fbc8085ee5": 1795014571.4242618,
-    "4c7c3461f4a321cc": 1795014571.4242618,
-    "06e12ebd5ddea935": 1795014571.4242618,
-    "854496b207226b99": 1795014571.4242618,
-    "afa8d5f1e7fc8b8a": 1795014571.4242618,
-    "7a844d042a00cb3b": 1795014571.4242618,
-    "8d6ff8e1ae489e51": 1795014571.4242618,
-    "3b903677e87d6226": 1795014571.4242618,
-    "e30c32d8c73e57ce": 1795014571.4242618,
-    "e01dff9da6c3cf83": 1795014571.4242618,
-    "9c146d836e5b33b2": 1795014571.4242618,
-    "f2973a76ac4680af": 1795014571.4242618,
-    "d03857e373dbd1cd": 1795014571.4242618,
-    "1c31dacf1259296c": 1795014571.4242618,
-    "8ad55f7d20761df9": 1795014571.4242618,
-    "1fffb78b270efe24": 1795014571.4242618,
-    "7ffc3b4baff764dc": 1795014571.4242618,
-    "6ddad1160674a1f8": 1795014571.4242618,
-    "bbb2a7dbe45f9b64": 1795014571.4242618,
-    "b58e93bb008228e5": 1795014571.4242618,
-    "5b1c90f840a75819": 1795014571.4242618,
-    "5c19849abb2d3ad7": 1795014571.4242618,
-    "004e7c31f0e8f183": 1795014571.4242618,
-    "5189de8175c91181": 1795014571.4242618,
-    "05c4050ae9b77583": 1795014571.4242618,
-    "1dcbcf0ea8241fab": 1795014571.4242618,
-    "231c0e5bcc612bdf": 1795014571.4242618,
-    "4ad5eb670b481923": 1795014571.4242618,
-    "63bcb531ec1bfcab": 1795014571.4242618,
     "2a4a91ef43e5197e": 1795068569.1218996,
     "f6e757bb001bc42e": 1795068569.1218996,
     "0fb11acbf72f0c45": 1795068569.1218996,
@@ -3237,28 +3207,36 @@
     "86d1355ebd2ae5fc": 1796223900.12115,
     "49ba91e1ee5e7796": 1796223900.12115,
     "c076d1de228f22da": 1796223900.12115,
-    "23a0160756464012": 1796223900.12115
+    "23a0160756464012": 1796223900.12115,
+    "fc6359ef6b1c3b8a": 1796229571.579002,
+    "1cf94f37f55bf917": 1796229571.579002,
+    "5f05e41258a3785a": 1796229571.579002,
+    "0c4cfbd7b769d628": 1796229571.579002,
+    "5e58847a8cdec6da": 1796229571.579002,
+    "f5026638e75d2076": 1796229571.579002,
+    "d389921180490409": 1796229571.579002,
+    "3c36a80fa07aca8e": 1796229571.579002,
+    "24483b69f65df424": 1796229571.579002,
+    "4fdc340fbe947bc9": 1796229571.579002,
+    "f07f53f8d68186b1": 1796229571.579002,
+    "15ce0b741e6962ce": 1796229571.579002,
+    "3e74efa853888907": 1796229571.579002,
+    "d6abe09baa912dd5": 1796229571.579002,
+    "2866dadff62efdd6": 1796229571.579002,
+    "247804c3ce62aede": 1796229571.579002,
+    "c0b76201bd50256c": 1796229571.579002,
+    "7c4035162891d8e1": 1796229571.579002,
+    "2deec4358ef27ead": 1796229571.579002,
+    "505a3917db0dbf6c": 1796229571.579002,
+    "1dde00b106b48e22": 1796229571.579002,
+    "fcfc63e23bc4acf6": 1796229571.579002,
+    "dfbc03dbc4480d02": 1796229571.579002,
+    "981d8f9f53db5847": 1796229571.579002,
+    "ec9961ce912c7a6b": 1796229571.579002,
+    "37c318c517bf919c": 1796229571.579002,
+    "dbc5cec562174c93": 1796229571.579002
   },
   "drafts": {
-    "bb2b4a2768": {
-      "id": "bb2b4a2768",
-      "created": 1796141438.5611637,
-      "headline": "GTA 6's Lucia Actor Once Dealt Blackjack in GTA Online",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXFOeVVsako3YUpyMjgwQTdvWUgybnB2WDQ3SUJFYUV2MWNBNjFvemVSV1RYbThuZFZrcURfNEVkZTRLWkxHNTEyOXlSZno3c3I2VnZ5SkNYdmxpNkRLWEc1OHlONGQ3WUR5WEVUdjY5RGlhYnFqTXUwMW11WjJxVUhVdDdnTjNqTjdBWnkzZWR5cWpqN1VsdXg5RG5sRjJjbnh3?oc=5",
-      "source": "eGamers.io",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796141438/gta-bot/bb2b4a2768-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796141438/gta-bot/bb2b4a2768-0.jpg"
-      ],
-      "full_caption": "From the casino floor to the leading role. 🎰\n\nEGamers.io reports that the actor playing Lucia in GTA 6 once dealt blackjack in GTA Online's casino, before landing her starring part. It's a fun bit of Rockstar trivia that links the current game to the next one.\n\nThe report doesn't give more detail, so we'll wait for more info before reading too much into it.\n\nNext time you sit at the Diamond Casino blackjack table, will you be looking at the dealer differently?\n\nSource: eGamers.io\n\n#GTA6 #GTAVI #GTAOnline #Lucia #RockstarGames #DiamondCasino #Blackjack #GTANews #LeonidaDaily #Gaming",
-      "alt_text": "News graphic with the headline saying GTA 6's Lucia actor once dealt blackjack in GTA Online's casino.",
-      "score": 5,
-      "reel_url": null,
-      "category": "GTA ONLINE",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
-      "text_message_id": 917
-    },
     "64ce1f59d3": {
       "id": "64ce1f59d3",
       "created": 1796145270.955265,
@@ -3570,52 +3548,68 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996622/Vice_City_03.jpg",
       "text_message_id": 983
+    },
+    "5c18df9218": {
+      "id": "5c18df9218",
+      "created": 1796229582.456888,
+      "headline": "GTA 6 Code-in-Box Tops 2026 US Physical Releases",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaVhuTTlBak03TjZuRUpnMWlZM2xjQUlBejA2MkZUYjVOTk5Qd05KUzhnWmRLdnAwdXlTdGVpbE1RekpFN0pSaHpCQlNraVZyM2ltSHRRYmZlNUdVc0NfYmZUSkZ3MFh6NnZHSTlwSmNDU3U0UHRubFFCRnpCbHYtWTVDTHNHMkhMTGdZZDBhTFh1U3BjUFhHd3lZeUNiZ3R2WF9lSEZIRXVIT1Ayb0VFUXgwTnZqM2hIZDl5Ym9lbw?oc=5",
+      "source": "Push Square",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229582/gta-bot/5c18df9218-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229582/gta-bot/5c18df9218-0.jpg"
+      ],
+      "full_caption": "GTA 6 is already making noise at retail. 📦\n\nAccording to Push Square, the code-in-box edition of GTA 6 is already the biggest physical release of 2026 in the USA. That's a strong sign that boxed copies still matter to a lot of players, even in a code-in-box format.\n\nThe report doesn't give us sales figures here, so we'll wait for more detail before putting numbers on it.\n\nDo you prefer a physical box on the shelf or a straight digital download?\n\nSource: Push Square\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #LeonidaDaily #ViceCity #Gaming #GamingNews #PhysicalGames #VideoGameSales",
+      "alt_text": "News graphic reading that the GTA 6 code-in-box edition is the biggest physical release of 2026 in the USA so far.",
+      "score": 8,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
+      "text_message_id": 986
+    },
+    "583fa448d7": {
+      "id": "583fa448d7",
+      "created": 1796229630.7218587,
+      "headline": "How to crack bank vaults in GTA 6 and score big",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229600/gta-bot/583fa448d7-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229601/gta-bot/583fa448d7-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229602/gta-bot/583fa448d7-4.jpg"
+      ],
+      "full_caption": "Want into a GTA 6 bank vault? You don't crack it, you trick it. 🏦\n\nOutside of story missions, you tail a Gruppe armored truck to a bank and slip in behind the driver when the vault opens. Be quick, because the door closes, and getting caught inside means an instant four-star Wanted Level. Payouts start at $60,000 in Marked Bills.\n\nWould you go for the vault or the quick truck blast?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #GTA #RockstarGames #ViceCity #Leonida #GTA6Tips #GTA6Guide #BankHeist #Gaming",
+      "alt_text": "Graphic with the headline 'How to crack bank vaults in GTA 6 and score big' for a guide on robbing bank vaults.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796229629/gta-bot/583fa448d7-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Find and tail the truck",
+          "text": "Look for Gruppe armored trucks and follow them to a bank. Stay far enough back that you don't frighten or alert the drivers. You may spot them randomly around the cities."
+        },
+        {
+          "title": "Slip in behind the driver",
+          "text": "The vault opens when the driver gets out to move cash, so follow them in. Take too long and the door closes. Get caught inside and you get a four-star Wanted Level, so plan your escape."
+        },
+        {
+          "title": "Buy a tip-off, or blast the truck",
+          "text": "Yasmani sells tips on truck locations for $10,000, but they're time sensitive. For a quicker, safer option, sticky bombs open the truck's back for a smaller street payout."
+        },
+        {
+          "title": "What's in it for you",
+          "text": "Expect at least $60,000 in Marked Bills, possibly more than double. Check the bank's map details for hints. Deposit boxes in the walls can be shot open for cash or jewellery."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_02.jpg",
+      "text_message_id": 993
     }
   },
   "queue": [
-    {
-      "id": "a2fc813b27",
-      "created": 1796191771.678176,
-      "headline": "First Nonlethal GTA 6 Run Is Done: Story Finished, Zero Kills",
-      "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
-      "source": "Polygon",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191746/gta-bot/a2fc813b27-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191746/gta-bot/a2fc813b27-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191747/gta-bot/a2fc813b27-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191748/gta-bot/a2fc813b27-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191749/gta-bot/a2fc813b27-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796191750/gta-bot/a2fc813b27-4.jpg"
-      ],
-      "full_caption": "Zero kills, full story. 🎯 Player Gabriel Harry has reportedly finished GTA 6's story with no kills in his stats, in what appears to be the first nonlethal run. It came less than two weeks after release. Harry says he did it with just a few save scums. Rockstar built tools for this style of play, and swipe to see how it works. Would you ever try a no-kill run?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Leonida #RockstarGames #NonlethalRun #GTA6Challenge #GamingNews #Gaming #Challenge",
-      "alt_text": "Graphic announcing that a GTA 6 player has completed what appears to be the first nonlethal playthrough of the game.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796191770/gta-bot/a2fc813b27-reel.mp4",
-      "category": "RECORDS",
-      "slides": [
-        {
-          "title": "The run is complete",
-          "text": "Gabriel Harry finished GTA 6's story with no kills in his stats. Polygon says it appears to be the first nonlethal playthrough, less than two weeks after release. He used just a few save scums."
-        },
-        {
-          "title": "Harder than it sounds",
-          "text": "Harry had to watch the menu kill counter, because incapacitated enemies can still die. One example is an enemy who is knocked out in water and drowns."
-        },
-        {
-          "title": "A little help from the cops",
-          "text": "One tricky water mission was passed when police showed up and took out the enemy for him. Harry also praised the unscripted moments that make Leonida feel alive."
-        },
-        {
-          "title": "Rockstar built in the option",
-          "text": "Focus mode highlights nonlethal takedown spots in yellow and lethal ones in red. Hit indicators flash white, yellow or red to show if an enemy keeps fighting, is down, or is dead."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
-      "text_message_id": 945,
-      "kind": "reel",
-      "post_now": false,
-      "approved_at": 1796223826.2934873
-    },
     {
       "id": "76a06d0ffb",
       "created": 1796206167.5861375,
@@ -4477,12 +4471,17 @@
       "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
       "at": 1796223887.4080768,
       "media_id": "18139687726679799"
+    },
+    {
+      "id": "a2fc813b27",
+      "headline": "First Nonlethal GTA 6 Run Is Done: Story Finished, Zero Kills",
+      "kind": "reel",
+      "url": "https://www.polygon.com/gta-6-nonlethal-playthrough-interview/",
+      "at": 1796229559.587249,
+      "media_id": "17993562417090029"
     }
   ],
   "drafts_sent": [
-    1796051340.3338847,
-    1796054943.293764,
-    1796054999.072088,
     1796058586.270139,
     1796058615.0164819,
     1796105366.283329,
@@ -4509,13 +4508,13 @@
     1796211616.8472044,
     1796216965.3565822,
     1796223944.6163428,
-    1796223954.9343967
+    1796223954.9343967,
+    1796229583.8478575,
+    1796229634.6925144
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996695/Real_Dimez_02.jpg",
@@ -4543,6 +4542,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996622/Vice_City_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996622/Vice_City_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_02.jpg"
   ]
 }
