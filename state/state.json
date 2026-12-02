@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 889593729,
+  "telegram_offset": 889593730,
   "paused": false,
   "force_scout": false,
   "last_scout": 1796240315.304502,
@@ -3482,46 +3482,6 @@
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
       "text_message_id": 986
     },
-    "583fa448d7": {
-      "id": "583fa448d7",
-      "created": 1796229630.7218587,
-      "headline": "How to crack bank vaults in GTA 6 and score big",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229600/gta-bot/583fa448d7-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229601/gta-bot/583fa448d7-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229602/gta-bot/583fa448d7-4.jpg"
-      ],
-      "full_caption": "Want into a GTA 6 bank vault? You don't crack it, you trick it. 🏦\n\nOutside of story missions, you tail a Gruppe armored truck to a bank and slip in behind the driver when the vault opens. Be quick, because the door closes, and getting caught inside means an instant four-star Wanted Level. Payouts start at $60,000 in Marked Bills.\n\nWould you go for the vault or the quick truck blast?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #GTA #RockstarGames #ViceCity #Leonida #GTA6Tips #GTA6Guide #BankHeist #Gaming",
-      "alt_text": "Graphic with the headline 'How to crack bank vaults in GTA 6 and score big' for a guide on robbing bank vaults.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796229629/gta-bot/583fa448d7-reel.mp4",
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "Find and tail the truck",
-          "text": "Look for Gruppe armored trucks and follow them to a bank. Stay far enough back that you don't frighten or alert the drivers. You may spot them randomly around the cities."
-        },
-        {
-          "title": "Slip in behind the driver",
-          "text": "The vault opens when the driver gets out to move cash, so follow them in. Take too long and the door closes. Get caught inside and you get a four-star Wanted Level, so plan your escape."
-        },
-        {
-          "title": "Buy a tip-off, or blast the truck",
-          "text": "Yasmani sells tips on truck locations for $10,000, but they're time sensitive. For a quicker, safer option, sticky bombs open the truck's back for a smaller street payout."
-        },
-        {
-          "title": "What's in it for you",
-          "text": "Expect at least $60,000 in Marked Bills, possibly more than double. Check the bank's map details for hints. Deposit boxes in the walls can be shot open for cash or jewellery."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_02.jpg",
-      "text_message_id": 993
-    },
     "584c6e72a5": {
       "id": "584c6e72a5",
       "created": 1796233169.810872,
@@ -3643,7 +3603,94 @@
       "text_message_id": 1013
     }
   },
-  "queue": [],
+  "queue": [
+    {
+      "id": "583fa448d7",
+      "created": 1796229630.7218587,
+      "headline": "How to crack bank vaults in GTA 6 and score big",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229600/gta-bot/583fa448d7-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229601/gta-bot/583fa448d7-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229602/gta-bot/583fa448d7-4.jpg"
+      ],
+      "full_caption": "Want into a GTA 6 bank vault? You don't crack it, you trick it. 🏦\n\nOutside of story missions, you tail a Gruppe armored truck to a bank and slip in behind the driver when the vault opens. Be quick, because the door closes, and getting caught inside means an instant four-star Wanted Level. Payouts start at $60,000 in Marked Bills.\n\nWould you go for the vault or the quick truck blast?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #GTA #RockstarGames #ViceCity #Leonida #GTA6Tips #GTA6Guide #BankHeist #Gaming",
+      "alt_text": "Graphic with the headline 'How to crack bank vaults in GTA 6 and score big' for a guide on robbing bank vaults.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796229629/gta-bot/583fa448d7-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Find and tail the truck",
+          "text": "Look for Gruppe armored trucks and follow them to a bank. Stay far enough back that you don't frighten or alert the drivers. You may spot them randomly around the cities."
+        },
+        {
+          "title": "Slip in behind the driver",
+          "text": "The vault opens when the driver gets out to move cash, so follow them in. Take too long and the door closes. Get caught inside and you get a four-star Wanted Level, so plan your escape."
+        },
+        {
+          "title": "Buy a tip-off, or blast the truck",
+          "text": "Yasmani sells tips on truck locations for $10,000, but they're time sensitive. For a quicker, safer option, sticky bombs open the truck's back for a smaller street payout."
+        },
+        {
+          "title": "What's in it for you",
+          "text": "Expect at least $60,000 in Marked Bills, possibly more than double. Check the bank's map details for hints. Deposit boxes in the walls can be shot open for cash or jewellery."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_02.jpg",
+      "text_message_id": 993,
+      "kind": "carousel",
+      "post_now": false,
+      "approved_at": 1796251228.2124012
+    },
+    {
+      "id": "583fa448d7",
+      "created": 1796229630.7218587,
+      "headline": "How to crack bank vaults in GTA 6 and score big",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229600/gta-bot/583fa448d7-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229601/gta-bot/583fa448d7-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229602/gta-bot/583fa448d7-4.jpg"
+      ],
+      "full_caption": "Want into a GTA 6 bank vault? You don't crack it, you trick it. 🏦\n\nOutside of story missions, you tail a Gruppe armored truck to a bank and slip in behind the driver when the vault opens. Be quick, because the door closes, and getting caught inside means an instant four-star Wanted Level. Payouts start at $60,000 in Marked Bills.\n\nWould you go for the vault or the quick truck blast?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #GTA #RockstarGames #ViceCity #Leonida #GTA6Tips #GTA6Guide #BankHeist #Gaming",
+      "alt_text": "Graphic with the headline 'How to crack bank vaults in GTA 6 and score big' for a guide on robbing bank vaults.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796229629/gta-bot/583fa448d7-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Find and tail the truck",
+          "text": "Look for Gruppe armored trucks and follow them to a bank. Stay far enough back that you don't frighten or alert the drivers. You may spot them randomly around the cities."
+        },
+        {
+          "title": "Slip in behind the driver",
+          "text": "The vault opens when the driver gets out to move cash, so follow them in. Take too long and the door closes. Get caught inside and you get a four-star Wanted Level, so plan your escape."
+        },
+        {
+          "title": "Buy a tip-off, or blast the truck",
+          "text": "Yasmani sells tips on truck locations for $10,000, but they're time sensitive. For a quicker, safer option, sticky bombs open the truck's back for a smaller street payout."
+        },
+        {
+          "title": "What's in it for you",
+          "text": "Expect at least $60,000 in Marked Bills, possibly more than double. Check the bank's map details for hints. Deposit boxes in the walls can be shot open for cash or jewellery."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_02.jpg",
+      "text_message_id": 993,
+      "kind": "reel",
+      "post_now": false,
+      "approved_at": 1796251228.2124033
+    }
+  ],
   "published": [
     {
       "id": "cbc32ce4fc",
