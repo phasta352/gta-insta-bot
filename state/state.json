@@ -2,7 +2,7 @@
   "telegram_offset": 889593726,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796195326.0381489,
+  "last_scout": 1796198917.7064934,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3359,7 +3359,10 @@
     "254d05c09c59152f": 1796195333.841397,
     "4d720f7e30393a57": 1796195333.841397,
     "66641c5289d74b54": 1796195333.841397,
-    "2b5406404d795704": 1796195333.841397
+    "2b5406404d795704": 1796195333.841397,
+    "e1f2ea0628a56446": 1796198922.8265626,
+    "a2baad50e7a619d8": 1796198922.8265626,
+    "bfb19db08062b054": 1796198922.8265626
   },
   "drafts": {
     "337c7e7be7": {
@@ -4510,7 +4513,9 @@
     1796191776.0217695,
     1796191787.7653077
   ],
-  "feed_errors": {},
+  "feed_errors": {
+    "Polygon": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+  },
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
