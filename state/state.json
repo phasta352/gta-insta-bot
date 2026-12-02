@@ -2,7 +2,7 @@
   "telegram_offset": 889593726,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796198917.7064934,
+  "last_scout": 1796202515.7832162,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3362,7 +3362,13 @@
     "2b5406404d795704": 1796195333.841397,
     "e1f2ea0628a56446": 1796198922.8265626,
     "a2baad50e7a619d8": 1796198922.8265626,
-    "bfb19db08062b054": 1796198922.8265626
+    "bfb19db08062b054": 1796198922.8265626,
+    "09eb8fb4770f45ec": 1796202523.0073118,
+    "5c0fbe3941f1dcf1": 1796202523.0073118,
+    "614f77685518397c": 1796202523.0073118,
+    "f8b4cb2ab598adb8": 1796202523.0073118,
+    "627d64d116cf38fb": 1796202523.0073118,
+    "a3819d32b85ff595": 1796202523.0073118
   },
   "drafts": {
     "337c7e7be7": {
@@ -3753,6 +3759,44 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
       "text_message_id": 947
+    },
+    "e879fa3c3e": {
+      "id": "e879fa3c3e",
+      "created": 1796202533.926027,
+      "headline": "GTA 6 Player Counts Enterable Buildings, and It's a Lot",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMEVLbXdUYzhFSExIbklOYV9QUGxGSHh4QUN3dzQzeUhURnh5VG5ic0JzRmRITVU2dGFkSWhRcmtoTEFnU1d1ZHhEUkt2Y2phbERsOVBoY0pHWEpVYUsyOFFPVHhrWHFmNDN2Y3J5OU9xbzl3bzlDTHc2ZWpTcHJ2MmNvMkwtY2JTTHR2MjFyZHhyQnhGdlpjZA?oc=5",
+      "source": "GAMINGbible",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796202533/gta-bot/e879fa3c3e-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796202533/gta-bot/e879fa3c3e-0.jpg"
+      ],
+      "full_caption": "One GTA 6 fan has been counting doors. 🚪\n\nAccording to GamingBible, a player tallied up the enterable buildings in GTA 6 and found far more than in GTA 5. The report's headline calls the gap staggering. This is a community count, not an official figure from Rockstar.\n\nMore places to walk into could mean more to explore in Leonida, but we'll wait for official details before reading too much into it.\n\nWould you rather have more enterable buildings or bigger, more detailed ones?\n\nSource: GAMINGbible\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTA5 #GTAcommunity #GamingNews #OpenWorld #ViceCity",
+      "alt_text": "Graphic with the headline 'GTA 6 Player Counts Enterable Buildings, and It's a Lot' for a Grand Theft Auto VI news post.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
+      "text_message_id": 949
+    },
+    "bb9f9a95dd": {
+      "id": "bb9f9a95dd",
+      "created": 1796202543.5870695,
+      "headline": "GTA 6's realism is impressing real-world experts",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNHpERHFtZzhjMXJjYzJxZXotWjFnTUdFVnE2R1VtRl9Wb055ZWkzeXVNQmc2WHVEUFU0eVB4TlBrSmI4MkNkRzVxRGozMlduNTVwaGVBTjFXLUpuRmVTV1BncHFqLVF3d215YUhaUzNVLXdDQUx4Tzhub2FJc1JTbXFWVTdQdEF4RUJYQkhmZEhBWlVCWFAtWmlwNEJ2Q2RxTWdBMjlzSkE4N1ZsMXphbElJZWFGTzF3YjU0SW9jOUJJbXF3SThaLTBNSlk5MnBxanozWDlMZVduZ0U?oc=5",
+      "source": "IGN",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796202543/gta-bot/bb9f9a95dd-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796202543/gta-bot/bb9f9a95dd-0.jpg"
+      ],
+      "full_caption": "Leonida is getting a nod from the people who know the real thing. 📡\n\nAccording to IGN, real-life experts are in awe of how realistic GTA 6 is, with details like radio towers and rock formations singled out. It's a sign of how much attention players and specialists are paying to the world's fine print.\n\nThe report is about reactions to what has been shown, not an official announcement from Rockstar. We'll keep an eye out for more details.\n\nWhich small detail in Leonida are you most keen to explore up close?\n\nSource: IGN\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTAOnline #GamingNews #OpenWorld #VideoGames",
+      "alt_text": "News graphic with the headline that GTA 6's realism is impressing real-world experts, under a NEWS label.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
+      "text_message_id": 951
     }
   },
   "queue": [],
@@ -4509,15 +4553,13 @@
     1796148803.2540019,
     1796152156.4422045,
     1796191776.0217695,
-    1796191787.7653077
+    1796191787.7653077,
+    1796202535.3876574,
+    1796202545.0131586
   ],
-  "feed_errors": {
-    "Polygon": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-  },
+  "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996655/Grassrivers_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996608/Mount_Kalaga_National_Park_02.jpg",
@@ -4545,6 +4587,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg"
   ]
 }
