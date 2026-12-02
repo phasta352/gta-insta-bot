@@ -3643,51 +3643,7 @@
       "text_message_id": 1013
     }
   },
-  "queue": [
-    {
-      "id": "99ece40e46",
-      "created": 1796216963.3427944,
-      "headline": "Take-Two's GTA 6 takedowns hint at an official PC release",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216959/gta-bot/99ece40e46-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216959/gta-bot/99ece40e46-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216960/gta-bot/99ece40e46-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216961/gta-bot/99ece40e46-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216962/gta-bot/99ece40e46-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796216963/gta-bot/99ece40e46-4.jpg"
-      ],
-      "full_caption": "Take-Two just swung the DMCA hammer at unofficial GTA 6 PC ports, and may have hinted at a PC release of its own. 🚨\n\nOn December 1, Take-Two filed takedowns on GitHub that hit over 7,855 repositories, forks included. The notices mention its own \"commercial release\", the first time a PC version has been acknowledged this directly. There's still no date or formal announcement.\n\nDo you think the PC wait will be as long as it was for GTA 5?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #TakeTwo #GTA6PC #PCGaming #GamingNews #Leonida #GTA",
-      "alt_text": "News graphic about Take-Two filing takedowns against unofficial GTA 6 PC port projects while referring to its own commercial release.",
-      "score": 6,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "Take-Two files takedowns",
-          "text": "On December 1, Take-Two filed 11 DMCA takedowns on GitHub. Ten targeted unofficial GTA 6 PC port projects, affecting over 7,855 repositories once forks are counted."
-        },
-        {
-          "title": "The wording that stands out",
-          "text": "The notices refer to unauthorised PC builds appearing before Take-Two's \"commercial release\". It's the first time an official PC release has been acknowledged this directly."
-        },
-        {
-          "title": "Why nobody is shocked",
-          "text": "In September, CEO Strauss Zelnick said Take-Two launches on platforms with a meaningful audience and that PC is growing in importance. GTA 5 hit PC 19 months after consoles."
-        },
-        {
-          "title": "What we still don't know",
-          "text": "There's no PC date or formal announcement yet. GamesRadar+ has asked Rockstar for comment, and the takedowns haven't removed every unofficial project."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
-      "text_message_id": 973,
-      "kind": "carousel",
-      "post_now": false,
-      "approved_at": 1796223828.3322437
-    }
-  ],
+  "queue": [],
   "published": [
     {
       "id": "cbc32ce4fc",
@@ -4443,6 +4399,14 @@
       "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
       "at": 1796238552.7260396,
       "media_id": "18178687357495536"
+    },
+    {
+      "id": "99ece40e46",
+      "headline": "Take-Two's GTA 6 takedowns hint at an official PC release",
+      "kind": "carousel",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-commercial-release-mentioned-by-take-two-as-it-justifies-taking-down-over-7-000-unofficial-projects-trying-to-beat-rockstar-to-the-punch/",
+      "at": 1796242220.611368,
+      "media_id": "18292802854289867"
     }
   ],
   "drafts_sent": [
