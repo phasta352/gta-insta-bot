@@ -2,7 +2,7 @@
   "telegram_offset": 889593726,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796202515.7832162,
+  "last_scout": 1796206115.8787081,
   "seen": {
     "de8718c3852290ff": 1795001886.2277713,
     "2dab85f8b8703739": 1795001886.2277713,
@@ -3368,7 +3368,18 @@
     "614f77685518397c": 1796202523.0073118,
     "f8b4cb2ab598adb8": 1796202523.0073118,
     "627d64d116cf38fb": 1796202523.0073118,
-    "a3819d32b85ff595": 1796202523.0073118
+    "a3819d32b85ff595": 1796202523.0073118,
+    "23853cebe6fc4d0a": 1796206123.148632,
+    "98358b45e8342a34": 1796206123.148632,
+    "4ea00db0f714af16": 1796206123.148632,
+    "49a339effe76393a": 1796206123.148632,
+    "d11ad4e9861cf8df": 1796206123.148632,
+    "842e4e5453e95e24": 1796206123.148632,
+    "a90bc3f08606b552": 1796206123.148632,
+    "3aad0ba5a81a6e49": 1796206123.148632,
+    "bd8c5501646b4c49": 1796206123.148632,
+    "e2b2cdd4ed71921b": 1796206123.148632,
+    "848be98291329075": 1796206123.148632
   },
   "drafts": {
     "337c7e7be7": {
@@ -3797,6 +3808,46 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
       "text_message_id": 951
+    },
+    "76a06d0ffb": {
+      "id": "76a06d0ffb",
+      "created": 1796206167.5861375,
+      "headline": "GTA 6 secret: how to beat the Capri warehouse ritual",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-satanic-ritual-guide-where-to-find-the-capri-pentagram-and-how-to-defeat-the-demon/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206136/gta-bot/76a06d0ffb-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206136/gta-bot/76a06d0ffb-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206137/gta-bot/76a06d0ffb-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206138/gta-bot/76a06d0ffb-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206139/gta-bot/76a06d0ffb-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796206139/gta-bot/76a06d0ffb-4.jpg"
+      ],
+      "full_caption": "Spooky secret alert: there's a hidden ritual event in a Capri warehouse. 🔥\n\nIt's unmarked, and the pentagram won't do anything until you give it what it wants. Bullets won't work on the demons either, so you'll need to bring the right tools. Swipe for the full walkthrough.\n\nHeads up: VGC saw no rewards for it, so this one is purely for the thrill. Have you tried it yet?\n\nSource: VGC\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Rockstar #RockstarGames #Leonida #GTA6Guide #EasterEgg #HiddenSecrets #Gaming",
+      "alt_text": "Graphic with the headline about the hidden GTA 6 satanic ritual event in a Capri warehouse and how to defeat the demons.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796206165/gta-bot/76a06d0ffb-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Find the warehouse",
+          "text": "Head to an abandoned industrial warehouse in Capri, on the northwest bank of Tortoise Lake. Inside is a dark room with a blood pentagram, candles and a small altar table."
+        },
+        {
+          "title": "Start the ritual",
+          "text": "Walking up to the pentagram isn't enough. You need a human sacrifice. Outside, to the left, a vagrant sits by a sledgehammer. Knock them out, carry them in and drop them on the circle."
+        },
+        {
+          "title": "Rescue your partner",
+          "text": "Your other character calls for help upstairs. Go to the purple glowing office and hit the on-screen button prompts quickly to break free. Fail, and a demon appears and you must repeat it."
+        },
+        {
+          "title": "Burn the demons",
+          "text": "Back at the pentagram, bullets do nothing. Fire is the answer: use a molotov or the jerrycan on the table. The demons explode and the event ends. VGC found no rewards."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
+      "text_message_id": 958
     }
   },
   "queue": [],
@@ -4526,7 +4577,6 @@
     }
   ],
   "drafts_sent": [
-    1796033342.195902,
     1796036980.2234955,
     1796037003.3933806,
     1796040551.3375273,
@@ -4555,12 +4605,12 @@
     1796191776.0217695,
     1796191787.7653077,
     1796202535.3876574,
-    1796202545.0131586
+    1796202545.0131586,
+    1796206171.2720613
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996655/Grassrivers_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996608/Mount_Kalaga_National_Park_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
@@ -4589,6 +4639,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg"
   ]
 }
