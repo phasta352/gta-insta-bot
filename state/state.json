@@ -2,7 +2,7 @@
   "telegram_offset": 889593730,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796278158.662,
+  "last_scout": 1796281717.640477,
   "seen": {
     "4c729d29ff45a863": 1795072576.5510435,
     "ffe980642692d3bc": 1795072576.5510435,
@@ -3278,7 +3278,19 @@
     "8886d3353e3cf472": 1796278167.6477704,
     "fa036e6eed05ca04": 1796278167.6477704,
     "25f625a89d3c2c99": 1796278167.6477704,
-    "019264c34d17bf74": 1796278167.6477704
+    "019264c34d17bf74": 1796278167.6477704,
+    "8311a1e48e36ff91": 1796281726.5575063,
+    "46f4a87b9ee6d4e3": 1796281726.5575063,
+    "60f1b1d2f11b941b": 1796281726.5575063,
+    "35370902c36ce345": 1796281726.5575063,
+    "a1914136fb9f3a08": 1796281726.5575063,
+    "bceb7ccd826e2f00": 1796281726.5575063,
+    "d53b1cbfea0addca": 1796281726.5575063,
+    "1121da3b63eac8a9": 1796281726.5575063,
+    "10750c3b639f7032": 1796281726.5575063,
+    "f3aa48b5023e8439": 1796281726.5575063,
+    "17f4a0aae9326bd8": 1796281726.5575063,
+    "381bcaf76b32ee3b": 1796281726.5575063
   },
   "drafts": {
     "e879fa3c3e": {
@@ -3575,53 +3587,47 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
       "text_message_id": 1013
+    },
+    "d6bfaa8a14": {
+      "id": "d6bfaa8a14",
+      "created": 1796281755.4620864,
+      "headline": "GTA 6 Dev: The World Runs Like a 'Big Machine'",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOb1JVZVcydXY2eTlCLTNUZk1BVF9RUThNTlVBUzZyajd3N2p4b1FBV093YUdqQjdPZzNBTnZEeGRJTzFFS21kUTBtUjNBX0d1cjlfdEpNY3h1NjQ3Wk50aTVEZ3hNQnJ1dnZsaGFMMGc5VGxubVVNTjFsMW1Za3Jwb0Z1SHl1WGtXZExvM2lmOUlQOExOcGxaSTR2U1dpNTFfMWJUTG5sMkE1Rmh0aWtRSXZ6UHdDb1Brb0pBZVl6cm5tSHg5ay13Yy16ajhFR0M4bFJLZmhidVNZMEFibHFJVllNUWcxdEU0XzZLZ2ZGaU40MUp5ajRWb2VoYWFRSUV3U0ZSSklpWWhzZ0pwWmtOX1F6NVRyV3JmZkh1NkdhblZwVDR6Z1BEX1NxRnJDOTdIbFA5M2M2T2Zkdw?oc=5",
+      "source": "TechRadar",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796281754/gta-bot/d6bfaa8a14-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796281754/gta-bot/d6bfaa8a14-0.jpg"
+      ],
+      "full_caption": "Leonida's gangs may have more going on behind the scenes than you'll ever see. 🔍\n\nAccording to TechRadar, a GTA 6 developer says the game's world is designed to work like a \"big machine\". That includes gang compounds with a complex drug network that the team has fully mapped out. Players, the dev says, will probably only notice \"bits and pieces\" of it.\n\nIt suggests a lot of the world's detail is built to run in the background, not just to show off. Only the headline was available to us, so we'll wait for the full interview before reading too much into it.\n\nWould you rather spot every detail of a system like this, or enjoy finding bits of it by chance?\n\nSource: TechRadar\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTA #GamingNews #OpenWorld #ViceCity #GTAOnline",
+      "alt_text": "News graphic with the headline 'GTA 6 Dev: The World Runs Like a Big Machine' for The Leonida Daily.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
+      "text_message_id": 1017
+    },
+    "b460c39918": {
+      "id": "b460c39918",
+      "created": 1796281766.8245301,
+      "headline": "GTA VI Songs Break Into the Latin Charts",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZWFCTWpIZ3p1SmxIelRHakx2bmM4VjRVNFRtZ0hPVVUwSVNDSllwT1VkdGFzaVlBREVwQ1ZWYTMwOVlfcmVvVG5sb3ZkV3VDdXV2NEkzblRvSU92LXhXQkhleDRjTVBkNGlWbUVWYXhwZGpxOUp6SVhfMkM1TE9TaDFKZ1Q5VnJKVFhGYy1EVHQtSXFIUVAtRQ?oc=5",
+      "source": "Billboard",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796281766/gta-bot/b460c39918-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796281766/gta-bot/b460c39918-0.jpg"
+      ],
+      "full_caption": "Leonida's soundtrack is making noise beyond the game. 🎶\n\nBillboard reports that songs tied to Grand Theft Auto VI have landed on the Latin charts. It shows how far the game's music reach already goes, even before launch.\n\nWe're waiting on the full chart details, so check Billboard's report for the specifics.\n\nWhich Latin artist would you most want to hear on a Leonida radio station?\n\nSource: Billboard\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #LatinMusic #BillboardCharts #GTASoundtrack #GamingNews",
+      "alt_text": "News graphic with the headline 'GTA VI Songs Break Into the Latin Charts' in the style of a Grand Theft Auto VI promo.",
+      "score": 5,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg",
+      "text_message_id": 1019
     }
   },
-  "queue": [
-    {
-      "id": "583fa448d7",
-      "created": 1796229630.7218587,
-      "headline": "How to crack bank vaults in GTA 6 and score big",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229599/gta-bot/583fa448d7-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229600/gta-bot/583fa448d7-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229601/gta-bot/583fa448d7-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229602/gta-bot/583fa448d7-4.jpg"
-      ],
-      "full_caption": "Want into a GTA 6 bank vault? You don't crack it, you trick it. 🏦\n\nOutside of story missions, you tail a Gruppe armored truck to a bank and slip in behind the driver when the vault opens. Be quick, because the door closes, and getting caught inside means an instant four-star Wanted Level. Payouts start at $60,000 in Marked Bills.\n\nWould you go for the vault or the quick truck blast?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #GTA #RockstarGames #ViceCity #Leonida #GTA6Tips #GTA6Guide #BankHeist #Gaming",
-      "alt_text": "Graphic with the headline 'How to crack bank vaults in GTA 6 and score big' for a guide on robbing bank vaults.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796229629/gta-bot/583fa448d7-reel.mp4",
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "Find and tail the truck",
-          "text": "Look for Gruppe armored trucks and follow them to a bank. Stay far enough back that you don't frighten or alert the drivers. You may spot them randomly around the cities."
-        },
-        {
-          "title": "Slip in behind the driver",
-          "text": "The vault opens when the driver gets out to move cash, so follow them in. Take too long and the door closes. Get caught inside and you get a four-star Wanted Level, so plan your escape."
-        },
-        {
-          "title": "Buy a tip-off, or blast the truck",
-          "text": "Yasmani sells tips on truck locations for $10,000, but they're time sensitive. For a quicker, safer option, sticky bombs open the truck's back for a smaller street payout."
-        },
-        {
-          "title": "What's in it for you",
-          "text": "Expect at least $60,000 in Marked Bills, possibly more than double. Check the bank's map details for hints. Deposit boxes in the walls can be shot open for cash or jewellery."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_02.jpg",
-      "text_message_id": 993,
-      "kind": "reel",
-      "post_now": false,
-      "approved_at": 1796251228.2124033
-    }
-  ],
+  "queue": [],
   "published": [
     {
       "id": "cbc32ce4fc",
@@ -4393,11 +4399,17 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
       "at": 1796278157.1801581,
       "media_id": "18379893421213778"
+    },
+    {
+      "id": "583fa448d7",
+      "headline": "How to crack bank vaults in GTA 6 and score big",
+      "kind": "reel",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-vaults/",
+      "at": 1796281806.3195632,
+      "media_id": "18026347331723288"
     }
   ],
   "drafts_sent": [
-    1796108981.0953212,
-    1796108991.973332,
     1796123358.5297832,
     1796123377.2491724,
     1796130577.2478313,
@@ -4423,13 +4435,13 @@
     1796229634.6925144,
     1796233171.915057,
     1796236760.1851652,
-    1796240356.436509
+    1796240356.436509,
+    1796281757.0311007,
+    1796281768.296893
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
@@ -4457,6 +4469,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_10.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996670/Leonida_Keys_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg"
   ]
 }
