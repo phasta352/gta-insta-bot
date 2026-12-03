@@ -2,7 +2,7 @@
   "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796323115.0857677,
+  "last_scout": 1796326783.9595978,
   "seen": {
     "4f6905b2f2edc699": 1795154925.4444137,
     "4598cb02f7e072cd": 1795154925.4444137,
@@ -3279,49 +3279,19 @@
     "0a3141bb8f5a6175": 1796323126.1499703,
     "45491f0358bf34ab": 1796323126.1499703,
     "1fe5eee7bf31aadb": 1796323126.1499703,
-    "9e7251599c21d79c": 1796323126.1499703
+    "9e7251599c21d79c": 1796323126.1499703,
+    "420c9751b431b802": 1796326790.2496324,
+    "eaae51e6dae5ea9d": 1796326790.2496324,
+    "c91e63dd013ae1bd": 1796326790.2496324,
+    "e879738edcafef7c": 1796326790.2496324,
+    "d10df6f5119a6f84": 1796326790.2496324,
+    "4f7d96663759579c": 1796326790.2496324,
+    "7f9d88c780fb06e7": 1796326790.2496324,
+    "868e26c6b18278c8": 1796326790.2496324,
+    "d542f0989edd7e35": 1796326790.2496324,
+    "11d50a2deb3fe8cc": 1796326790.2496324
   },
   "drafts": {
-    "45bd51fd05": {
-      "id": "45bd51fd05",
-      "created": 1796240354.5636466,
-      "headline": "GTA 6 Has Become a Birdwatcher's Paradise",
-      "url": "https://www.polygon.com/gta-6-birdwatchers-birding/",
-      "source": "Polygon",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240350/gta-bot/45bd51fd05-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240350/gta-bot/45bd51fd05-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240351/gta-bot/45bd51fd05-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240352/gta-bot/45bd51fd05-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240353/gta-bot/45bd51fd05-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796240354/gta-bot/45bd51fd05-4.jpg"
-      ],
-      "full_caption": "Binoculars out, guns away. 🦩 Some GTA 6 players are spending their hours birdwatching instead of causing chaos. The game features 60 bird species among more than 170 animal types, and real birders are praising how well the wildlife matches its habitats. Audubon writer Nicholas Lund even set out to find all 60, though he notes it isn't perfectly accurate. Have you spotted any birds in Leonida yet?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAutoVI #Leonida #RockstarGames #GTA #Birdwatching #Birding #GamingCommunity #Audubon #VideoGames",
-      "alt_text": "Graphic with the headline 'GTA 6 Has Become a Birdwatcher's Paradise', about players spending time birdwatching in Grand Theft Auto VI.",
-      "score": 6,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "60 birds, 170+ animals",
-          "text": "GTA 6 includes 60 bird species among more than 170 types of animals. That wildlife has drawn in birdwatchers, including people who rarely play games."
-        },
-        {
-          "title": "A birder takes the challenge",
-          "text": "Nicholas Lund wrote for Audubon about finding all 60 birds in the game. He rated it extremely highly as a picture of modern birding on screen."
-        },
-        {
-          "title": "Habitats ring true",
-          "text": "Lund says herons and gulls sit in the south, while Red-bellied Woodpecker, Wood Stork and American Robin appear farther north. Exotics like Red Junglefowl are in the game too."
-        },
-        {
-          "title": "Not perfect, still hooked",
-          "text": "Lund notes rare species can show up in big numbers, and some birds from far outside Florida appear. Creator Rikkithebirdguy bought a PS5 just to birdwatch and has drawn millions of views."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
-      "text_message_id": 1013
-    },
     "d6bfaa8a14": {
       "id": "d6bfaa8a14",
       "created": 1796281755.4620864,
@@ -3670,6 +3640,41 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg",
       "text_message_id": 1083
+    },
+    "08ce74acc9": {
+      "id": "08ce74acc9",
+      "created": 1796326802.3786938,
+      "headline": "How to Unlock Lucia's Secret Makeup Looks in GTA 6",
+      "url": "https://www.polygon.com/gta-6-lucia-makeup-magazine-locations-all/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796326799/gta-bot/08ce74acc9-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796326799/gta-bot/08ce74acc9-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796326800/gta-bot/08ce74acc9-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796326801/gta-bot/08ce74acc9-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796326802/gta-bot/08ce74acc9-3.jpg"
+      ],
+      "full_caption": "Lucia's hidden makeup looks are out there, and you unlock them with your phone. 💄\n\nA few styles are tucked away around Leonida, and the only way to get them is to scan specific red Pose magazines with the WAiNK app. Once a magazine is scanned, any makeup stylist can apply the look. Swipe for the full steps.\n\nWhich look are you hunting for first?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #Lucia #RockstarGames #GTA6Guide #GTA6Tips #GamingNews #Gaming",
+      "alt_text": "Graphic with the headline about unlocking Lucia's secret makeup looks by scanning magazines in GTA 6.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Secret looks for Lucia",
+          "text": "A handful of makeup options are hidden around Leonida. You can't buy them straight away. You have to find and scan certain magazines to unlock them."
+        },
+        {
+          "title": "Scan the red Pose magazines",
+          "text": "Hold Up on the D-pad to pull out your phone, then press R1/RT to scan with WAiNK. It works like scanning a car. Near a magazine, the game prompts you to line up the circular reticle."
+        },
+        {
+          "title": "Apply them at a stylist",
+          "text": "After scanning, visit any stylist that does makeup. On the map, their salon shows a lips icon. Pick your unlocked looks in the \"magazine styles\" section."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
+      "text_message_id": 1088
     }
   },
   "queue": [],
@@ -4479,7 +4484,6 @@
     }
   ],
   "drafts_sent": [
-    1796152156.4422045,
     1796191776.0217695,
     1796191787.7653077,
     1796202535.3876574,
@@ -4508,12 +4512,12 @@
     1796317739.2239714,
     1796317764.6510813,
     1796323137.2179012,
-    1796323156.8390818
+    1796323156.8390818,
+    1796326810.1866975
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
@@ -4542,6 +4546,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg"
   ]
 }
