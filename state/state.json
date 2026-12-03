@@ -3709,51 +3709,7 @@
       "text_message_id": 1064
     }
   },
-  "queue": [
-    {
-      "id": "610a89be9b",
-      "created": 1796299587.0001528,
-      "headline": "GTA 6 Lieutenant Room Safe Code at La Cascara Motel Revealed",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299583/gta-bot/610a89be9b-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299583/gta-bot/610a89be9b-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299584/gta-bot/610a89be9b-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299585/gta-bot/610a89be9b-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299585/gta-bot/610a89be9b-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299586/gta-bot/610a89be9b-4.jpg"
-      ],
-      "full_caption": "Locked out of the Lieutenant Room safe? Here's the fix. 🔐\n\nThe code is 6969. You'll find it at Brooks Boatworks, but you can punch it in without finding it first. GamesRadar+ says the safe held roughly $6,000 in their test, and there are pills on the table beside it. Grab those too.\n\nHave you cracked the Port Gellhorn safes yet? Tell us your best haul below.\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #PortGellhorn #GTA6Tips #GTA6Guide #LaCascaraMotel #GamingNews",
-      "alt_text": "Graphic with the headline about the GTA 6 Lieutenant Room safe code at La Cascara Motel, labelled Tips & Tricks.",
-      "score": 7,
-      "reel_url": null,
-      "category": "TIPS & TRICKS",
-      "slides": [
-        {
-          "title": "The Code: 6969",
-          "text": "The Lieutenant Room sits on the top floor of La Cascara Motel. Its safe opens with 6969, and it leads to some of Kolt & Associates' best rewards."
-        },
-        {
-          "title": "Where the Code Is Written",
-          "text": "The code isn't at La Cascara. It's pinned to a poster map in the Eastmost building at Brooks Boatworks, though you can enter it without finding it first."
-        },
-        {
-          "title": "Other Safe Codes Too",
-          "text": "That same Brooks Boatworks map also lists the other Port Gellhorn safe codes, including the one for the Bowling alley safe."
-        },
-        {
-          "title": "Loot and Getaway",
-          "text": "The safe held roughly $6,000 in GamesRadar+'s test. Pills sit on the table beside it. To escape, jump down the coastal-side scaffolding and slip away along the beach."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
-      "text_message_id": 1040,
-      "kind": "carousel",
-      "post_now": false,
-      "approved_at": 1796299715.040694
-    }
-  ],
+  "queue": [],
   "published": [
     {
       "id": "cbc32ce4fc",
@@ -4549,6 +4505,14 @@
       "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
       "at": 1796303421.3720374,
       "media_id": "18659126374022034"
+    },
+    {
+      "id": "610a89be9b",
+      "headline": "GTA 6 Lieutenant Room Safe Code at La Cascara Motel Revealed",
+      "kind": "carousel",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/",
+      "at": 1796308769.5483215,
+      "media_id": "18157090225538304"
     }
   ],
   "drafts_sent": [
