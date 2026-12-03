@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 889593733,
+  "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
   "last_scout": 1796303329.3124902,
@@ -3613,7 +3613,7 @@
       "full_caption": "GTA 6 has reportedly blown past $5 billion in revenue 💰\n\nAccording to Alinea Analytics' Rhys Elliott, roughly 76.3% of that has come from PS5, while Xbox's share has been shrinking since launch. Keep in mind this is an analyst estimate, not an official figure from Rockstar or Take-Two.\n\nStill, it shows just how big Leonida's launch has been. Are you playing on PS5, Xbox or waiting for PC?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #Rockstar #RockstarGames #Leonida #PS5 #Xbox #GamingNews #TakeTwo #VideoGames",
       "alt_text": "Graphic with the headline that an analyst estimates GTA 6 has passed $5 billion in revenue, with most of it from PS5.",
       "score": 7,
-      "reel_url": null,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796303491/gta-bot/ef780ad82c-reel.mp4",
       "category": "RECORDS",
       "slides": [
         {
@@ -4480,7 +4480,6 @@
     }
   ],
   "drafts_sent": [
-    1796130630.3451886,
     1796134149.812974,
     1796141440.4573498,
     1796145272.4004607,
