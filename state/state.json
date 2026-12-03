@@ -2,7 +2,7 @@
   "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796310525.0415156,
+  "last_scout": 1796317716.710303,
   "seen": {
     "4f6905b2f2edc699": 1795154925.4444137,
     "4598cb02f7e072cd": 1795154925.4444137,
@@ -3228,28 +3228,31 @@
     "995c09147f506e36": 1796310532.0417864,
     "abc91e3835551038": 1796310532.0417864,
     "72229f56550b5948": 1796310532.0417864,
-    "947e371718d39c74": 1796310532.0417864
+    "947e371718d39c74": 1796310532.0417864,
+    "ab7fa409407ad4db": 1796317727.491835,
+    "436b2fb697c72bbf": 1796317727.491835,
+    "75497ebba8bedc10": 1796317727.491835,
+    "4706fb7801730cd8": 1796317727.491835,
+    "4a605c390facc855": 1796317727.491835,
+    "7633d3eaa3414e12": 1796317727.491835,
+    "bd52e26b5eb4ab2a": 1796317727.491835,
+    "46422127fe81007a": 1796317727.491835,
+    "2af5eac4adffabf8": 1796317727.491835,
+    "f500886bab37ef3a": 1796317727.491835,
+    "d0fc245e65770284": 1796317727.491835,
+    "f2bc0dd8344f3710": 1796317727.491835,
+    "f58faea5c5a768ad": 1796317727.491835,
+    "dc711cdead10a0fd": 1796317727.491835,
+    "e999ee1d0d796c60": 1796317727.491835,
+    "f153159e7da9a7f8": 1796317727.491835,
+    "4e0d70eea62eaa04": 1796317727.491835,
+    "a1ef133edf8f283c": 1796317727.491835,
+    "c46f0aa17080db87": 1796317727.491835,
+    "dfd035a96777dd0f": 1796317727.491835,
+    "f55dfa65e63f377f": 1796317727.491835,
+    "df089a013819d86a": 1796317727.491835
   },
   "drafts": {
-    "5c18df9218": {
-      "id": "5c18df9218",
-      "created": 1796229582.456888,
-      "headline": "GTA 6 Code-in-Box Tops 2026 US Physical Releases",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaVhuTTlBak03TjZuRUpnMWlZM2xjQUlBejA2MkZUYjVOTk5Qd05KUzhnWmRLdnAwdXlTdGVpbE1RekpFN0pSaHpCQlNraVZyM2ltSHRRYmZlNUdVc0NfYmZUSkZ3MFh6NnZHSTlwSmNDU3U0UHRubFFCRnpCbHYtWTVDTHNHMkhMTGdZZDBhTFh1U3BjUFhHd3lZeUNiZ3R2WF9lSEZIRXVIT1Ayb0VFUXgwTnZqM2hIZDl5Ym9lbw?oc=5",
-      "source": "Push Square",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229582/gta-bot/5c18df9218-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796229582/gta-bot/5c18df9218-0.jpg"
-      ],
-      "full_caption": "GTA 6 is already making noise at retail. 📦\n\nAccording to Push Square, the code-in-box edition of GTA 6 is already the biggest physical release of 2026 in the USA. That's a strong sign that boxed copies still matter to a lot of players, even in a code-in-box format.\n\nThe report doesn't give us sales figures here, so we'll wait for more detail before putting numbers on it.\n\nDo you prefer a physical box on the shelf or a straight digital download?\n\nSource: Push Square\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #LeonidaDaily #ViceCity #Gaming #GamingNews #PhysicalGames #VideoGameSales",
-      "alt_text": "News graphic reading that the GTA 6 code-in-box edition is the biggest physical release of 2026 in the USA so far.",
-      "score": 8,
-      "reel_url": null,
-      "category": "RECORDS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
-      "text_message_id": 986
-    },
     "584c6e72a5": {
       "id": "584c6e72a5",
       "created": 1796233169.810872,
@@ -3600,6 +3603,65 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996642/Vice_City_27.jpg",
       "text_message_id": 1064
+    },
+    "b53a2c3554": {
+      "id": "b53a2c3554",
+      "created": 1796317737.178751,
+      "headline": "Free Maibatsu MonstroCiti Lands in GTA Online for the Holidays",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQS1l3ZktSSWdPejE2Q2JmdF90aW5SYlM1Qk1WR2c1YWpDMTE1Rmtja01TT3FkY3c3ajNvUHMyTVNkYnBrNW1lQWdnYW15UGJVU2hOS0otalRpaDJHR2ZON0lFelZOLUhoaXNqVnB4bGtwdmhMNTBEbkpfNzdWSlVGSllpTHNEbEFrcGdNR2R5QTlZN2VLYUdJWVUzaVcxYzFwV05ybTQ5V2VtYlhldEJqWnBHSVNUb05Ob0xJNVRwVDI5TGhqOTdWVnpfOFM5VmdJTjBrdmhGZFFIc29RZkF4UHoteFJNRXlhRy1LNTlzSXVyeGhMNm5ELWpkaUZLdmtFOGUtclBlU3h1T3dPcU1KRFBfc0diSW9qbl9vZzBsTWQycGlib2pQZTlHbw?oc=5",
+      "source": "Rockstar Games",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796317736/gta-bot/b53a2c3554-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796317736/gta-bot/b53a2c3554-0.jpg"
+      ],
+      "full_caption": "Holiday gift alert: GTA Online is giving players a free Maibatsu MonstroCiti! 🎁\n\nRockstar's holiday celebration in GTA Online includes the MonstroCiti at no cost. Free vehicles are an easy way to grow your garage without spending any GTA$. Rockstar hasn't shared the claim steps or timing in the details we have, so check the official Rockstar Newswire post before you log in.\n\nWill the MonstroCiti earn a spot in your garage, or is it just festive filler? 👀\n\nSource: Rockstar Games\n\n#GTAOnline #GTAVI #GTA6 #RockstarGames #Leonida #GTAOnlineEvents #MaibatsuMonstroCiti #GTAHoliday #GamingNews #FreeCar",
+      "alt_text": "Festive graphic announcing a free Maibatsu MonstroCiti vehicle for the holidays in GTA Online.",
+      "score": 8,
+      "reel_url": null,
+      "category": "GTA ONLINE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
+      "text_message_id": 1069
+    },
+    "9ac804dc3c": {
+      "id": "9ac804dc3c",
+      "created": 1796317762.4245849,
+      "headline": "GTA 6: How to Meet the Jet Ski-Riding Cool Dog",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-cool-dog-jet-ski-rewards/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796317758/gta-bot/9ac804dc3c-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796317758/gta-bot/9ac804dc3c-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796317759/gta-bot/9ac804dc3c-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796317760/gta-bot/9ac804dc3c-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796317760/gta-bot/9ac804dc3c-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796317761/gta-bot/9ac804dc3c-4.jpg"
+      ],
+      "full_caption": "A dog in shades on a jet ski is ready to rescue you in Leonida. 🐕\n\nSwim far out into the middle of Leonida Bay, between Mile Zero Air Station and Watson Bay, and Cool Dog should come to your aid. Ride with him to his island, play fetch with his pals, and you'll walk away with some cash and a pair of shades.\n\nHave you found Cool Dog yet?\n\nSource: VGC\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTA #CoolDog #GTA6Guide #GamingTips #EasterEgg",
+      "alt_text": "Graphic with the headline about meeting the Cool Dog, a dog wearing sunglasses and riding a jet ski in Grand Theft Auto 6.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Meet the Cool Dog",
+          "text": "Cool Dog is a dog in sunglasses riding a jet ski. If you're stranded far out at sea, he can show up to rescue you."
+        },
+        {
+          "title": "How to summon him",
+          "text": "Take a jet ski to the middle of Leonida Bay, between Mile Zero Air Station and Watson Bay. Jump off, swim out as far as you can, and listen for barking and a jet ski."
+        },
+        {
+          "title": "Ride to his island",
+          "text": "Hop on his jet ski and he'll carry you to his island, where you'll meet his canine friends."
+        },
+        {
+          "title": "All the rewards",
+          "text": "Throw the mini footballs and discs for his pals and Cool Dog brings you a wallet with over $1,000. Open the black box nearby for the Sports Wrap Shades."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
+      "text_message_id": 1075
     }
   },
   "queue": [],
@@ -4438,13 +4500,13 @@
     1796299612.0731695,
     1796303376.2406006,
     1796306972.526082,
-    1796307000.6490662
+    1796307000.6490662,
+    1796317739.2239714,
+    1796317764.6510813
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996707/Raul_Bautista_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996698/Real_Dimez_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
@@ -4472,6 +4534,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Jason_Duval_15.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996642/Vice_City_27.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996642/Vice_City_27.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg"
   ]
 }
