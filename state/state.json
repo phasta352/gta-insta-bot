@@ -2,7 +2,7 @@
   "telegram_offset": 889593733,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796299553.331193,
+  "last_scout": 1796303329.3124902,
   "seen": {
     "aa630c615f9be8bd": 1795106353.876457,
     "b43827655381490f": 1795106353.876457,
@@ -3248,7 +3248,22 @@
     "6b62921e6119d984": 1796299562.3973725,
     "159d7c1c88c037d9": 1796299562.3973725,
     "0642dbd57c3005df": 1796299562.3973725,
-    "c0d7d563fce62131": 1796299562.3973725
+    "c0d7d563fce62131": 1796299562.3973725,
+    "30fd0678ee2058e8": 1796303337.9684923,
+    "c36e94bd3a82383f": 1796303337.9684923,
+    "f32b9ffd5b03f1c6": 1796303337.9684923,
+    "75529438305de3b8": 1796303337.9684923,
+    "4a51f8cf3dc0cbf8": 1796303337.9684923,
+    "c72fd1db785548f9": 1796303337.9684923,
+    "d93c0f1290b64659": 1796303337.9684923,
+    "9fb7515c3b2810a8": 1796303337.9684923,
+    "8974f39eff3884a5": 1796303337.9684923,
+    "62488f80d31a768a": 1796303337.9684923,
+    "460374f90880575d": 1796303337.9684923,
+    "6bf665b1b081f2b8": 1796303337.9684923,
+    "53262b5d4445b843": 1796303337.9684923,
+    "271ccd4d4bf1e9b0": 1796303337.9684923,
+    "a8bf12d3b8f37e51": 1796303337.9684923
   },
   "drafts": {
     "113102a16b": {
@@ -3580,52 +3595,49 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg",
       "text_message_id": 1046
+    },
+    "ef780ad82c": {
+      "id": "ef780ad82c",
+      "created": 1796303374.1106691,
+      "headline": "Analyst: GTA 6 tops $5 billion, mostly on PS5",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-surpasses-usd5-billion-in-revenue-analyst-says-with-nearly-80-percent-of-rockstars-earnings-coming-from-ps5-alone-as-xbox-sales-steadily-decrease/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796303369/gta-bot/ef780ad82c-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796303369/gta-bot/ef780ad82c-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796303370/gta-bot/ef780ad82c-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796303371/gta-bot/ef780ad82c-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796303372/gta-bot/ef780ad82c-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796303373/gta-bot/ef780ad82c-4.jpg"
+      ],
+      "full_caption": "GTA 6 has reportedly blown past $5 billion in revenue 💰\n\nAccording to Alinea Analytics' Rhys Elliott, roughly 76.3% of that has come from PS5, while Xbox's share has been shrinking since launch. Keep in mind this is an analyst estimate, not an official figure from Rockstar or Take-Two.\n\nStill, it shows just how big Leonida's launch has been. Are you playing on PS5, Xbox or waiting for PC?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #Rockstar #RockstarGames #Leonida #PS5 #Xbox #GamingNews #TakeTwo #VideoGames",
+      "alt_text": "Graphic with the headline that an analyst estimates GTA 6 has passed $5 billion in revenue, with most of it from PS5.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [
+        {
+          "title": "The $5 billion estimate",
+          "text": "Rhys Elliott, head of market analysis at Alinea Analytics, estimates GTA 6 has passed $5 billion in revenue. It's an analyst figure, not an official number from Rockstar."
+        },
+        {
+          "title": "PS5 leads the pack",
+          "text": "About 76.3% of that revenue is estimated to come from PS5. Elliott says Xbox's share has fallen steadily since launch, and that people who bought a new console just for GTA 6 mostly picked PS5."
+        },
+        {
+          "title": "Why PlayStation is ahead",
+          "text": "Elliott credits PlayStation's marketing deal. Rockstar has said the game runs best on PS5, and Sony previously said more than 39 million unique players had played it on the console."
+        },
+        {
+          "title": "Ripples across the industry",
+          "text": "Elliott says GTA 6 hit Call of Duty hard, with Activision seeing a 42% drop in daily players. GamesRadar+ also reports its soundtrack is the first video game album to top the Billboard 200."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
+      "text_message_id": 1053
     }
   },
   "queue": [
-    {
-      "id": "3c1eb1b4ca",
-      "created": 1796292545.580359,
-      "headline": "GTA 6 Almost Had Three Protagonists, Like GTA 5",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
-      "source": "Eurogamer",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292542/gta-bot/3c1eb1b4ca-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292542/gta-bot/3c1eb1b4ca-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292543/gta-bot/3c1eb1b4ca-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292543/gta-bot/3c1eb1b4ca-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292544/gta-bot/3c1eb1b4ca-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292545/gta-bot/3c1eb1b4ca-4.jpg"
-      ],
-      "full_caption": "GTA 6 could have looked very different. 🎮\n\nRockstar North co-studio head Rob Nelson told Slate that the team first planned three protagonists again, as in GTA 5. The idea shifted to one lead, then to a couple, and that was the \"a-ha\" moment behind Jason and Lucia.\n\nSwipe for how it all evolved.\n\nWould you have preferred three protagonists or the duo we got?\n\nSource: Eurogamer\n\n#GTA6 #GTAVI #GrandTheftAuto6 #RockstarGames #JasonAndLucia #Leonida #GTA5 #GamingNews #VideoGames #GTAcommunity",
-      "alt_text": "News graphic about Rockstar revealing that GTA 6 was originally planned with three protagonists before the team settled on the Jason and Lucia couple.",
-      "score": 7,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796299547/gta-bot/3c1eb1b4ca-reel.mp4",
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "The original plan",
-          "text": "Rob Nelson of Rockstar North told Slate the team first wanted GTA 6 to have three protagonists. Like in GTA 5, they would live connected but separate lives."
-        },
-        {
-          "title": "How the idea evolved",
-          "text": "The thinking moved to going back to a single protagonist, then to \"what if we had a couple?\" Nelson calls that the \"a-ha\" moment for the game."
-        },
-        {
-          "title": "Why a duo works",
-          "text": "Jason and Lucia's story is built around them as a couple, not two stories that cross now and then. You can still play as one of them and switch only when needed."
-        },
-        {
-          "title": "A love story in GTA",
-          "text": "Nelson said the next question was whether a love story could work in Grand Theft Auto. Eurogamer's walkthrough has a relationship section covering romance and relationship levels."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
-      "text_message_id": 1028,
-      "kind": "reel",
-      "post_now": false,
-      "approved_at": 1796299714.2966502
-    },
     {
       "id": "610a89be9b",
       "created": 1796299587.0001528,
@@ -4457,10 +4469,17 @@
       "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
       "at": 1796299764.8602839,
       "media_id": "18111973226353570"
+    },
+    {
+      "id": "3c1eb1b4ca",
+      "headline": "GTA 6 Almost Had Three Protagonists, Like GTA 5",
+      "kind": "reel",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+      "at": 1796303421.3720374,
+      "media_id": "18659126374022034"
     }
   ],
   "drafts_sent": [
-    1796130577.2478313,
     1796130630.3451886,
     1796134149.812974,
     1796141440.4573498,
@@ -4490,12 +4509,12 @@
     1796292547.4690564,
     1796296151.964353,
     1796299588.9090228,
-    1796299612.0731695
+    1796299612.0731695,
+    1796303376.2406006
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996707/Raul_Bautista_04.jpg",
@@ -4524,6 +4543,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg"
   ]
 }
