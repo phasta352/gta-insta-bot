@@ -1,8 +1,8 @@
 {
-  "telegram_offset": 889593730,
+  "telegram_offset": 889593731,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796296115.6110024,
+  "last_scout": 1796299553.331193,
   "seen": {
     "aa630c615f9be8bd": 1795106353.876457,
     "b43827655381490f": 1795106353.876457,
@@ -3233,68 +3233,24 @@
     "ac284cb4e7803082": 1796296125.4497554,
     "22a450988e9682ce": 1796296125.4497554,
     "08931b005c6af39e": 1796296125.4497554,
-    "fc1bdf7a9a022793": 1796296125.4497554
+    "fc1bdf7a9a022793": 1796296125.4497554,
+    "7a6af1bc25b8597f": 1796299562.3973725,
+    "46ba9475df9fb5f8": 1796299562.3973725,
+    "626ddbf772cd7887": 1796299562.3973725,
+    "68960300ee78f727": 1796299562.3973725,
+    "e480feab6a6ba6c9": 1796299562.3973725,
+    "7c9a20a3c701645f": 1796299562.3973725,
+    "17b65334f6508283": 1796299562.3973725,
+    "7ea1f4e95b440df3": 1796299562.3973725,
+    "85da8163e2f4c0cd": 1796299562.3973725,
+    "27312ca5c97e1206": 1796299562.3973725,
+    "75bc924365c893d2": 1796299562.3973725,
+    "6b62921e6119d984": 1796299562.3973725,
+    "159d7c1c88c037d9": 1796299562.3973725,
+    "0642dbd57c3005df": 1796299562.3973725,
+    "c0d7d563fce62131": 1796299562.3973725
   },
   "drafts": {
-    "f98ad01068": {
-      "id": "f98ad01068",
-      "created": 1796211586.2565117,
-      "headline": "GTA 6 Radio Ad Appears to Nod to Thanksgiving",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
-      "source": "Eurogamer",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211547/gta-bot/f98ad01068-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211547/gta-bot/f98ad01068-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211548/gta-bot/f98ad01068-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211549/gta-bot/f98ad01068-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211550/gta-bot/f98ad01068-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211551/gta-bot/f98ad01068-4.jpg"
-      ],
-      "full_caption": "Did GTA 6 just get into the holiday spirit? 🦃\n\nPlayers spotted a Thanksgiving-style ad for Uncle Jack's Liquor on WKTT radio around the real US holiday. The game never shows the time of year, so this looks like its first nod to a real-world holiday. Rockstar hasn't said anything officially, so treat it as a player-spotted oddity for now.\n\nWould you like seasonal events in GTA 6, like snow and festive outfits?\n\nSource: Eurogamer\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTAOnline #Thanksgiving #GamingNews #EasterEgg #GTACommunity",
-      "alt_text": "News graphic about a Thanksgiving-themed Uncle Jack's Liquor radio ad that players spotted in GTA 6.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796211585/gta-bot/f98ad01068-reel.mp4",
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "A Thanksgiving ad on the radio",
-          "text": "Around the real American holiday last week, players heard an ad on WKTT radio for Uncle Jack's Liquor, a fictional in-game chain. A family prays and gives thanks for the store's seasonal discounts."
-        },
-        {
-          "title": "Why it stands out",
-          "text": "GTA 6 never says what time of year it is. It gives no dates, months or days of the week, and it has never referenced a holiday before. This looks like the first nod to a real-world one."
-        },
-        {
-          "title": "Hidden event or quiet patch?",
-          "text": "Eurogamer says Rockstar may have added content in a recent patch. It may also have hidden time-specific events that are only now unlocking. Nothing has been confirmed."
-        },
-        {
-          "title": "Echoes of GTA Online snow",
-          "text": "GTA Online first covered its map in snow in December 2013, and the event has returned regularly since. A snow event in GTA 6 is only speculation, so keep an ear out for Christmas ads."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
-      "text_message_id": 965
-    },
-    "06250a8b32": {
-      "id": "06250a8b32",
-      "created": 1796211613.7988238,
-      "headline": "GTA 6 downgrade claims hit back by new side-by-side comparison",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOTMxQVB0U3U0OTUzYTJnMmVpb1RMWHFqMVpBdVBOUFEyWEVZQUNLWGdzRTNrdXJMel9DUVNYNHJtZGhDSjdnWE8tOXhBR2xUbGkwU1JQb1A5a1laTmFOdzV2RWN0bVZGSWJsbm1nQ2oxXzAxYmwzUl94SFNNNUlLUm85STh5X3k3Q1VuSjk3T0tEek1keVdIOEVKcVlOUjFaNmpDN1R3dkFSelpnX0FScFQ5NFVZelZPRjFSVXdYU1Z2TTlMUEt3?oc=5",
-      "source": "PC Guide",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211613/gta-bot/06250a8b32-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796211613/gta-bot/06250a8b32-0.jpg"
-      ],
-      "full_caption": "Did GTA 6 really get a graphics downgrade? A new comparison says no. 👀\n\nPC Guide reports that a fresh side-by-side look has dismissed the downgrade claims, with the takeaway being that there's \"no difference\" between what was compared. The details of the comparison aren't spelled out in the headline, so treat this as a report on a fan-facing debate, not an official statement from Rockstar.\n\nGraphics expectations are sky-high for the Leonida trip, so every visual comparison gets picked apart. We'll keep you posted if anything official lands.\n\nSpotted any visual differences yourself, or do you think the downgrade talk is overblown?\n\nSource: PC Guide\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #Leonida #ViceCity #GTA #GTA6Graphics #GamingNews",
-      "alt_text": "News graphic reading that GTA 6 graphics downgrade reports have been dismissed by a new side-by-side comparison.",
-      "score": 6,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg",
-      "text_message_id": 967
-    },
     "113102a16b": {
       "id": "113102a16b",
       "created": 1796223939.772932,
@@ -3567,7 +3523,7 @@
       "full_caption": "GTA 6 could have looked very different. 🎮\n\nRockstar North co-studio head Rob Nelson told Slate that the team first planned three protagonists again, as in GTA 5. The idea shifted to one lead, then to a couple, and that was the \"a-ha\" moment behind Jason and Lucia.\n\nSwipe for how it all evolved.\n\nWould you have preferred three protagonists or the duo we got?\n\nSource: Eurogamer\n\n#GTA6 #GTAVI #GrandTheftAuto6 #RockstarGames #JasonAndLucia #Leonida #GTA5 #GamingNews #VideoGames #GTAcommunity",
       "alt_text": "News graphic about Rockstar revealing that GTA 6 was originally planned with three protagonists before the team settled on the Jason and Lucia couple.",
       "score": 7,
-      "reel_url": null,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796299547/gta-bot/3c1eb1b4ca-reel.mp4",
       "category": "NEWS",
       "slides": [
         {
@@ -3624,6 +3580,86 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
       "text_message_id": 1033
+    },
+    "610a89be9b": {
+      "id": "610a89be9b",
+      "created": 1796299587.0001528,
+      "headline": "GTA 6 Lieutenant Room Safe Code at La Cascara Motel Revealed",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-lieutenant-room-safe-code-la-cascara/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299583/gta-bot/610a89be9b-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299583/gta-bot/610a89be9b-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299584/gta-bot/610a89be9b-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299585/gta-bot/610a89be9b-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299585/gta-bot/610a89be9b-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299586/gta-bot/610a89be9b-4.jpg"
+      ],
+      "full_caption": "Locked out of the Lieutenant Room safe? Here's the fix. 🔐\n\nThe code is 6969. You'll find it at Brooks Boatworks, but you can punch it in without finding it first. GamesRadar+ says the safe held roughly $6,000 in their test, and there are pills on the table beside it. Grab those too.\n\nHave you cracked the Port Gellhorn safes yet? Tell us your best haul below.\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #PortGellhorn #GTA6Tips #GTA6Guide #LaCascaraMotel #GamingNews",
+      "alt_text": "Graphic with the headline about the GTA 6 Lieutenant Room safe code at La Cascara Motel, labelled Tips & Tricks.",
+      "score": 7,
+      "reel_url": null,
+      "category": "TIPS & TRICKS",
+      "slides": [
+        {
+          "title": "The Code: 6969",
+          "text": "The Lieutenant Room sits on the top floor of La Cascara Motel. Its safe opens with 6969, and it leads to some of Kolt & Associates' best rewards."
+        },
+        {
+          "title": "Where the Code Is Written",
+          "text": "The code isn't at La Cascara. It's pinned to a poster map in the Eastmost building at Brooks Boatworks, though you can enter it without finding it first."
+        },
+        {
+          "title": "Other Safe Codes Too",
+          "text": "That same Brooks Boatworks map also lists the other Port Gellhorn safe codes, including the one for the Bowling alley safe."
+        },
+        {
+          "title": "Loot and Getaway",
+          "text": "The safe held roughly $6,000 in GamesRadar+'s test. Pills sit on the table beside it. To escape, jump down the coastal-side scaffolding and slip away along the beach."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
+      "text_message_id": 1040
+    },
+    "c17ea233e9": {
+      "id": "c17ea233e9",
+      "created": 1796299609.9764824,
+      "headline": "Rockstar: Showing people in love was GTA 6's most subversive move",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
+      "source": "PC Gamer",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299606/gta-bot/c17ea233e9-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299606/gta-bot/c17ea233e9-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299607/gta-bot/c17ea233e9-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299608/gta-bot/c17ea233e9-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299608/gta-bot/c17ea233e9-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299609/gta-bot/c17ea233e9-4.jpg"
+      ],
+      "full_caption": "GTA 6 still wants to provoke, just not in the old way. 🎬\n\nRockstar North co-head Rob Nelson told Slant Magazine that the team felt nihilism no longer fit, and that portraying people in love became the most subversive thing they could do. The aim is still humor, but with more heart and a timeless tone. Swipe for the full breakdown.\n\nDo you prefer GTA with more emotion, or the all-out chaos of the older games?\n\nSource: PC Gamer\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #Leonida #ViceCity #GTA #GamingNews #RobNelson",
+      "alt_text": "News graphic for The Leonida Daily about Rockstar's comments on GTA 6's satire, tone and focus on love.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "Satire in a post-satire world",
+          "text": "Rob Nelson, co-head of Rockstar North, says the team had to work out how to find satire in a post-satire world. In his view, you can't out-crazy today's America, but you can reflect it."
+        },
+        {
+          "title": "Love as the new rebellion",
+          "text": "Nelson says that in a polarized world, showing people in love became the most subversive thing the team could do. He adds that nihilism felt like a poor fit now that the developers are older, with families."
+        },
+        {
+          "title": "Timeless over topical",
+          "text": "Topical material such as Covid got an arm's-length approach, because the game has to stand the test of time. Rockstar avoided jokes that might be forgotten in months, so there are no meme-of-the-moment gags."
+        },
+        {
+          "title": "Still meant to be funny",
+          "text": "Jokes stay if they suit the narrative. Nelson names The Getaway, Peckinpah, Bonnie and Clyde, 60s and 70s cinema and Michael Mann as touchstones for the tone."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg",
+      "text_message_id": 1046
     }
   },
   "queue": [],
@@ -4437,13 +4473,13 @@
     1796281768.296893,
     1796288937.1239762,
     1796292547.4690564,
-    1796296151.964353
+    1796296151.964353,
+    1796299588.9090228,
+    1796299612.0731695
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
@@ -4471,6 +4507,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg"
   ]
 }
