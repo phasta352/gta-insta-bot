@@ -2,7 +2,7 @@
   "telegram_offset": 889593730,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796292508.8611503,
+  "last_scout": 1796296115.6110024,
   "seen": {
     "aa630c615f9be8bd": 1795106353.876457,
     "b43827655381490f": 1795106353.876457,
@@ -3217,7 +3217,23 @@
     "1e95b8bd87a5eee9": 1796292519.0102053,
     "bc0354c2a8165b8b": 1796292519.0102053,
     "aabd35b101188374": 1796292519.0102053,
-    "ffe185c1522d36f8": 1796292519.0102053
+    "ffe185c1522d36f8": 1796292519.0102053,
+    "0bc86e69aca7faaf": 1796296125.4497554,
+    "11ade6a7ab1f8e30": 1796296125.4497554,
+    "a12ea54ccf3ead4b": 1796296125.4497554,
+    "1fb71cc8501165bf": 1796296125.4497554,
+    "f35206fbbc773d4c": 1796296125.4497554,
+    "9b11f1a95724a398": 1796296125.4497554,
+    "ac8de2f25b678b45": 1796296125.4497554,
+    "c91b1ebca9763f3a": 1796296125.4497554,
+    "ed343dcce19c1173": 1796296125.4497554,
+    "f551c9926e513791": 1796296125.4497554,
+    "262c35b2364f7f2e": 1796296125.4497554,
+    "c49852e026771083": 1796296125.4497554,
+    "ac284cb4e7803082": 1796296125.4497554,
+    "22a450988e9682ce": 1796296125.4497554,
+    "08931b005c6af39e": 1796296125.4497554,
+    "fc1bdf7a9a022793": 1796296125.4497554
   },
   "drafts": {
     "f98ad01068": {
@@ -3573,6 +3589,41 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
       "text_message_id": 1028
+    },
+    "b2e53a9806": {
+      "id": "b2e53a9806",
+      "created": 1796296150.1964211,
+      "headline": "How to Grab the Piccia Furia for Randy's List",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-piccia-furia-location/",
+      "source": "PC Gamer",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796296146/gta-bot/b2e53a9806-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796296146/gta-bot/b2e53a9806-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796296147/gta-bot/b2e53a9806-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796296148/gta-bot/b2e53a9806-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796296149/gta-bot/b2e53a9806-3.jpg"
+      ],
+      "full_caption": "Need the Piccia Furia for Randy's big collection list? Here's the quick route. 🚗\n\nThe easiest spot is outside NINE1NINE, the club next to The Vault in Downtown Vice City. Clone the key and drive off. Swipe for the backup option and tips for dodging cops and the tracker.\n\nWhich car on Randy's list has given you the most trouble?\n\nSource: PC Gamer\n\n#GTA6 #GTAVI #GrandTheftAutoVI #ViceCity #Leonida #RockstarGames #GTA6Guide #GTA6Cars #GamingTips #PiccaFuria",
+      "alt_text": "Graphic for a GTA 6 guide on where to find and steal the Piccia Furia car in Vice City for Randy's collection list.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Where to find it",
+          "text": "Head to NINE1NINE, the club beside The Vault in Downtown Vice City. Check the row of parked cars just right of the entrance, then clone the key and take it."
+        },
+        {
+          "title": "No luck? Backup option",
+          "text": "If it doesn't spawn, a decorated Piccia Furia turns up later at the Y Hotel in the main story. Its owner leaves the keys in the ignition, and it has no alarm, so you can drive it over to Randy at your own pace."
+        },
+        {
+          "title": "Stealing it cleanly",
+          "text": "Drive fast so the cops don't ping you, and speed up if the tracker starts beeping. If you bash the car up, repair it at the Ron Gas station near Randy's shop."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
+      "text_message_id": 1033
     }
   },
   "queue": [],
@@ -4358,7 +4409,6 @@
     }
   ],
   "drafts_sent": [
-    1796123358.5297832,
     1796123377.2491724,
     1796130577.2478313,
     1796130630.3451886,
@@ -4387,12 +4437,12 @@
     1796281757.0311007,
     1796281768.296893,
     1796288937.1239762,
-    1796292547.4690564
+    1796292547.4690564,
+    1796296151.964353
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
@@ -4421,6 +4471,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg"
   ]
 }
