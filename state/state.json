@@ -2,7 +2,7 @@
   "telegram_offset": 889593730,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796288916.0468755,
+  "last_scout": 1796292508.8611503,
   "seen": {
     "aa630c615f9be8bd": 1795106353.876457,
     "b43827655381490f": 1795106353.876457,
@@ -3202,7 +3202,22 @@
     "b4360b2bfa124391": 1796288923.885198,
     "6f18600182c8b024": 1796288923.885198,
     "b8cb604f5fe72504": 1796288923.885198,
-    "67bcaa043da94197": 1796288923.885198
+    "67bcaa043da94197": 1796288923.885198,
+    "e0cd2da19925ff68": 1796292519.0102053,
+    "8506b2666561173a": 1796292519.0102053,
+    "01c847badf3316e6": 1796292519.0102053,
+    "002355ed941f55f7": 1796292519.0102053,
+    "0bef5c37cfb3a0a3": 1796292519.0102053,
+    "6fdff61f2b09a18e": 1796292519.0102053,
+    "3de7a7aaf975f06a": 1796292519.0102053,
+    "f2973a76ac4680af": 1796292519.0102053,
+    "b56e36602aea24bf": 1796292519.0102053,
+    "521b66fc9803353a": 1796292519.0102053,
+    "ba453c78518f08b8": 1796292519.0102053,
+    "1e95b8bd87a5eee9": 1796292519.0102053,
+    "bc0354c2a8165b8b": 1796292519.0102053,
+    "aabd35b101188374": 1796292519.0102053,
+    "ffe185c1522d36f8": 1796292519.0102053
   },
   "drafts": {
     "f98ad01068": {
@@ -3518,6 +3533,46 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
       "text_message_id": 1022
+    },
+    "3c1eb1b4ca": {
+      "id": "3c1eb1b4ca",
+      "created": 1796292545.580359,
+      "headline": "GTA 6 Almost Had Three Protagonists, Like GTA 5",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+      "source": "Eurogamer",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292542/gta-bot/3c1eb1b4ca-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292542/gta-bot/3c1eb1b4ca-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292543/gta-bot/3c1eb1b4ca-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292543/gta-bot/3c1eb1b4ca-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292544/gta-bot/3c1eb1b4ca-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796292545/gta-bot/3c1eb1b4ca-4.jpg"
+      ],
+      "full_caption": "GTA 6 could have looked very different. 🎮\n\nRockstar North co-studio head Rob Nelson told Slate that the team first planned three protagonists again, as in GTA 5. The idea shifted to one lead, then to a couple, and that was the \"a-ha\" moment behind Jason and Lucia.\n\nSwipe for how it all evolved.\n\nWould you have preferred three protagonists or the duo we got?\n\nSource: Eurogamer\n\n#GTA6 #GTAVI #GrandTheftAuto6 #RockstarGames #JasonAndLucia #Leonida #GTA5 #GamingNews #VideoGames #GTAcommunity",
+      "alt_text": "News graphic about Rockstar revealing that GTA 6 was originally planned with three protagonists before the team settled on the Jason and Lucia couple.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "The original plan",
+          "text": "Rob Nelson of Rockstar North told Slate the team first wanted GTA 6 to have three protagonists. Like in GTA 5, they would live connected but separate lives."
+        },
+        {
+          "title": "How the idea evolved",
+          "text": "The thinking moved to going back to a single protagonist, then to \"what if we had a couple?\" Nelson calls that the \"a-ha\" moment for the game."
+        },
+        {
+          "title": "Why a duo works",
+          "text": "Jason and Lucia's story is built around them as a couple, not two stories that cross now and then. You can still play as one of them and switch only when needed."
+        },
+        {
+          "title": "A love story in GTA",
+          "text": "Nelson said the next question was whether a love story could work in Grand Theft Auto. Eurogamer's walkthrough has a relationship section covering romance and relationship levels."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
+      "text_message_id": 1028
     }
   },
   "queue": [],
@@ -4331,12 +4386,12 @@
     1796240356.436509,
     1796281757.0311007,
     1796281768.296893,
-    1796288937.1239762
+    1796288937.1239762,
+    1796292547.4690564
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996719/Lucia_Caminos_09.jpg",
@@ -4365,6 +4420,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996724/Lucia_Caminos_14.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg"
   ]
 }
