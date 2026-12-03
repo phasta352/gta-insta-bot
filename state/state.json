@@ -2,7 +2,7 @@
   "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796317716.710303,
+  "last_scout": 1796323115.0857677,
   "seen": {
     "4f6905b2f2edc699": 1795154925.4444137,
     "4598cb02f7e072cd": 1795154925.4444137,
@@ -3250,49 +3250,38 @@
     "c46f0aa17080db87": 1796317727.491835,
     "dfd035a96777dd0f": 1796317727.491835,
     "f55dfa65e63f377f": 1796317727.491835,
-    "df089a013819d86a": 1796317727.491835
+    "df089a013819d86a": 1796317727.491835,
+    "9f58a9a257687219": 1796323126.1499703,
+    "8d458f7465c22dce": 1796323126.1499703,
+    "501346bb3cfabc84": 1796323126.1499703,
+    "9627b3986a99c653": 1796323126.1499703,
+    "cc8c549fadebe559": 1796323126.1499703,
+    "d7da95d2144ba1e0": 1796323126.1499703,
+    "ff0c448d99675910": 1796323126.1499703,
+    "c4fd107256d2063c": 1796323126.1499703,
+    "596f4623949ff4d1": 1796323126.1499703,
+    "85fba0e6243dffc7": 1796323126.1499703,
+    "8831724f7ec53602": 1796323126.1499703,
+    "8a229f5804e978cc": 1796323126.1499703,
+    "988941476eff8a2e": 1796323126.1499703,
+    "fcb623ea5f631b76": 1796323126.1499703,
+    "aae50c2ac5b1bc8e": 1796323126.1499703,
+    "85ae3323c6cb835e": 1796323126.1499703,
+    "8dba16fe366055f7": 1796323126.1499703,
+    "36ff11bbb9a0a061": 1796323126.1499703,
+    "e50ca1eb86c428be": 1796323126.1499703,
+    "2f1346df64f0ef9f": 1796323126.1499703,
+    "06fa5d68c60aa575": 1796323126.1499703,
+    "926e453ab33314a3": 1796323126.1499703,
+    "dbf9529a8b7185fa": 1796323126.1499703,
+    "19ddb3c512aafe2e": 1796323126.1499703,
+    "1e43da13f46b3ccc": 1796323126.1499703,
+    "0a3141bb8f5a6175": 1796323126.1499703,
+    "45491f0358bf34ab": 1796323126.1499703,
+    "1fe5eee7bf31aadb": 1796323126.1499703,
+    "9e7251599c21d79c": 1796323126.1499703
   },
   "drafts": {
-    "584c6e72a5": {
-      "id": "584c6e72a5",
-      "created": 1796233169.810872,
-      "headline": "Yes, GTA 6 Can Be a Cozy Game: One Player's Perfect Day",
-      "url": "https://www.polygon.com/gta-6-cozy-game/",
-      "source": "Polygon",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796233166/gta-bot/584c6e72a5-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796233166/gta-bot/584c6e72a5-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796233167/gta-bot/584c6e72a5-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796233168/gta-bot/584c6e72a5-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796233168/gta-bot/584c6e72a5-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796233169/gta-bot/584c6e72a5-4.jpg"
-      ],
-      "full_caption": "Want a chill night in Vice City? One Polygon writer built a surprisingly cozy GTA 6 routine. 🌴\n\nThe recipe: respray a nicked sports car at a mod shop, borrow a small plane from an airport, then skydive at night and aim for the glowing floating bears in the harbor. Mini golf also gets high praise as a relaxing pick.\n\nSwipe for what worked and what didn't. Spoiler: don't count on the jet ski dog.\n\nWhat's your most relaxing way to spend a day in Vice City?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAutoVI #ViceCity #Leonida #RockstarGames #GTA #GTA6Tips #CozyGaming #Gaming #LifeSim",
-      "alt_text": "Graphic with the headline about a cozy day in GTA 6, themed around Vice City at night.",
-      "score": 6,
-      "reel_url": null,
-      "category": "TIPS & TRICKS",
-      "slides": [
-        {
-          "title": "Cozy takes effort",
-          "text": "Polygon's writer says GTA 6 can suit Sims-style fans, but plenty of activities aren't relaxing. Dirt bike racing, weightlifting and scuba diving miss the mark, and meditation is called too boring."
-        },
-        {
-          "title": "Mini golf wins, golf loses",
-          "text": "Mini golf gets top marks for its pretty courses and solid challenge. Regular golf, though, got the writer shot at by security guards. Drone racing is tempting, but flying into bystanders is too."
-        },
-        {
-          "title": "The jet ski dog flop",
-          "text": "The writer heard about a jet ski dog that rescues sunk boaters and takes them to a dog island. After sinking a boat at sea, no dog showed up. Treat the legend as unproven."
-        },
-        {
-          "title": "The cozy day route",
-          "text": "Respray a stolen sports car at a mod shop, borrow a small plane at an airport, then skydive at night. The challenge: land on the illuminated floating bears in Vice City's harbor."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_10.jpg",
-      "text_message_id": 999
-    },
     "677dc44eee": {
       "id": "677dc44eee",
       "created": 1796236758.6154447,
@@ -3662,6 +3651,65 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
       "text_message_id": 1075
+    },
+    "9a88a00a73": {
+      "id": "9a88a00a73",
+      "created": 1796323136.0406008,
+      "headline": "Rockstar Is Offering a Free Physical GTA VI Paper Map",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUc1Xy1MN3NrRlZYMEhQM1o1SGt2SUw4Y21DeUFvaWJGdlJYVHhmUUZDOUxTTi1GY2dzSkkycUh4STk1eUM0bDRiTlR3cG51LW1rZFR3bmsxclFHMHp1SlpZRkIxVDJ3VV82RWJQTldCcUE3emZSUGtsdkR2eXJ0RWYtY2taZml2ckhReGxfSEJlSGlCVU9xaXF3?oc=5",
+      "source": "RockstarINTEL",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323135/gta-bot/9a88a00a73-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323135/gta-bot/9a88a00a73-0.jpg"
+      ],
+      "full_caption": "A real, fold-it-out GTA VI map is reportedly up for grabs. 🗺️\n\nAccording to RockstarINTEL, Rockstar is now offering a physical paper map of the game as a free gift. Details on how to get one weren't included in the report, so check Rockstar's official channels before you go hunting for it.\n\nA tangible map is a great piece of memorabilia for anyone counting down to Leonida.\n\nWould you hang this on your wall or keep it for planning your first road trip?\n\nSource: RockstarINTEL\n\n#GTAVI #GTA6 #RockstarGames #Leonida #ViceCity #GTANews #GTAVIMap #GamingNews #Collectibles #OpenWorld",
+      "alt_text": "News graphic announcing that Rockstar is offering a free physical paper map of GTA VI as a gift.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
+      "text_message_id": 1077
+    },
+    "a21377801f": {
+      "id": "a21377801f",
+      "created": 1796323155.3063917,
+      "headline": "Where to Find One-Eyed Willie's Mod Shop in GTA 6",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-one-eyed-willies/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323151/gta-bot/a21377801f-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323151/gta-bot/a21377801f-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323152/gta-bot/a21377801f-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323153/gta-bot/a21377801f-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323153/gta-bot/a21377801f-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323154/gta-bot/a21377801f-4.jpg"
+      ],
+      "full_caption": "Want a ride nobody else has? Head north. 🚙\n\nOne-Eyed Willie's is an Off-Road-focused Mod Shop that also does hand-painted custom liveries. It sits just north of Lake Leonida in North Leonard County, down a country backroad. The shop is only open to Ultimate Edition owners.\n\nSwipe for the location, the Mystery Paint Job and the map shortcut.\n\nWhat's the first vehicle you'd send to Willie's?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #NorthLeonardCounty #LakeLeonida #GTA6Guide #GTA6Tips #VehicleCustomization #Rockstar",
+      "alt_text": "Graphic with the headline 'Where to Find One-Eyed Willie's Mod Shop in GTA 6' and a guide label for GTA 6 vehicle customization.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "What is One-Eyed Willie's?",
+          "text": "It's a Mod Shop that specializes in Off-Road customization and bespoke paint jobs. Only players with the Ultimate Edition of GTA 6 can use its services."
+        },
+        {
+          "title": "Where to find it",
+          "text": "Look just north of Lake Leonida in North Leonard County. The shop is down a country backroad, not on the main highway, so it's easy to drive past."
+        },
+        {
+          "title": "Map shortcut",
+          "text": "Can't spot it? Open the Map, go to the Vehicles section and choose Mod Shops. One-Eyed Willie's appears on that list."
+        },
+        {
+          "title": "The Mystery Paint Job",
+          "text": "Go to Cosmetics > Willie's Creations > Mystery Paint Job. It costs $995 and the livery is bespoke for each vehicle. The catch: you only see the design after you buy it."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg",
+      "text_message_id": 1083
     }
   },
   "queue": [],
@@ -4471,8 +4519,6 @@
     }
   ],
   "drafts_sent": [
-    1796148761.7523935,
-    1796148803.2540019,
     1796152156.4422045,
     1796191776.0217695,
     1796191787.7653077,
@@ -4500,13 +4546,13 @@
     1796306972.526082,
     1796307000.6490662,
     1796317739.2239714,
-    1796317764.6510813
+    1796317764.6510813,
+    1796323137.2179012,
+    1796323156.8390818
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
@@ -4534,6 +4580,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Jason_Duval_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996642/Vice_City_27.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg"
   ]
 }
