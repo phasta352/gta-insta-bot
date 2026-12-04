@@ -2,22 +2,8 @@
   "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796382512.982887,
+  "last_scout": 1796386116.1433542,
   "seen": {
-    "72f3029c6592f4ac": 1795174728.27243,
-    "83a42720cd1e53af": 1795174728.27243,
-    "bcf21da86aaa6664": 1795174728.27243,
-    "d8c56779bd154c3c": 1795174728.27243,
-    "5425d67516abfd15": 1795174728.27243,
-    "1106ab14b96cdfba": 1795174728.27243,
-    "fae7bd006150092c": 1795174728.27243,
-    "e2cc0b76afe66ba5": 1795174728.27243,
-    "3f37fd892cb9a1b4": 1795174728.27243,
-    "c62a7369ee4bfe3c": 1795174728.27243,
-    "f6423aec7d5da73a": 1795174728.27243,
-    "f87f13781378e217": 1795174728.27243,
-    "7ca0b2408a848490": 1795174728.27243,
-    "ac7c4081386a5bdb": 1795174728.27243,
     "4f283221dbaa2b40": 1795178345.5136974,
     "4dd0210384fc740c": 1795178345.5136974,
     "42459ff1f10f3231": 1795178345.5136974,
@@ -3179,49 +3165,21 @@
     "8a8812b7c98bfa02": 1796382521.7354822,
     "6d3b8d8fb48250f1": 1796382521.7354822,
     "4c91379f5fd91ec0": 1796382521.7354822,
-    "fa6d89f62a0ae987": 1796382521.7354822
+    "fa6d89f62a0ae987": 1796382521.7354822,
+    "d72184036b6021dc": 1796386123.931245,
+    "abfb62de3625f46d": 1796386123.931245,
+    "053bcc3e9b239c80": 1796386123.931245,
+    "35f3db581cf91355": 1796386123.931245,
+    "665eb317282603ae": 1796386123.931245,
+    "6ecffaebcecf7ad8": 1796386123.931245,
+    "f2a7b2c643d3e1a9": 1796386123.931245,
+    "2e5ff62ad11a9a5c": 1796386123.931245,
+    "da51ad322249ffd5": 1796386123.931245,
+    "fd2c4e27625893ec": 1796386123.931245,
+    "13b987efd3bcf19e": 1796386123.931245,
+    "4b9fef658cb21d8a": 1796386123.931245
   },
   "drafts": {
-    "c17ea233e9": {
-      "id": "c17ea233e9",
-      "created": 1796299609.9764824,
-      "headline": "Rockstar: Showing people in love was GTA 6's most subversive move",
-      "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-is-just-as-controversial-as-its-always-been-but-rockstar-had-to-find-new-subjects-to-mine-showing-people-in-love-became-the-most-subversive-thing-we-could-do/",
-      "source": "PC Gamer",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299606/gta-bot/c17ea233e9-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299606/gta-bot/c17ea233e9-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299607/gta-bot/c17ea233e9-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299608/gta-bot/c17ea233e9-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299608/gta-bot/c17ea233e9-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796299609/gta-bot/c17ea233e9-4.jpg"
-      ],
-      "full_caption": "GTA 6 still wants to provoke, just not in the old way. 🎬\n\nRockstar North co-head Rob Nelson told Slant Magazine that the team felt nihilism no longer fit, and that portraying people in love became the most subversive thing they could do. The aim is still humor, but with more heart and a timeless tone. Swipe for the full breakdown.\n\nDo you prefer GTA with more emotion, or the all-out chaos of the older games?\n\nSource: PC Gamer\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #Leonida #ViceCity #GTA #GamingNews #RobNelson",
-      "alt_text": "News graphic for The Leonida Daily about Rockstar's comments on GTA 6's satire, tone and focus on love.",
-      "score": 5,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "Satire in a post-satire world",
-          "text": "Rob Nelson, co-head of Rockstar North, says the team had to work out how to find satire in a post-satire world. In his view, you can't out-crazy today's America, but you can reflect it."
-        },
-        {
-          "title": "Love as the new rebellion",
-          "text": "Nelson says that in a polarized world, showing people in love became the most subversive thing the team could do. He adds that nihilism felt like a poor fit now that the developers are older, with families."
-        },
-        {
-          "title": "Timeless over topical",
-          "text": "Topical material such as Covid got an arm's-length approach, because the game has to stand the test of time. Rockstar avoided jokes that might be forgotten in months, so there are no meme-of-the-moment gags."
-        },
-        {
-          "title": "Still meant to be funny",
-          "text": "Jokes stay if they suit the narrative. Nelson names The Getaway, Peckinpah, Bonnie and Clyde, 60s and 70s cinema and Michael Mann as touchstones for the tone."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg",
-      "text_message_id": 1046
-    },
     "ef780ad82c": {
       "id": "ef780ad82c",
       "created": 1796303374.1106691,
@@ -4417,8 +4375,6 @@
     }
   ],
   "drafts_sent": [
-    1796211592.7532341,
-    1796211616.8472044,
     1796216965.3565822,
     1796223944.6163428,
     1796223954.9343967,
