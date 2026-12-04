@@ -2,7 +2,7 @@
   "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796375334.7489731,
+  "last_scout": 1796378913.3964126,
   "seen": {
     "d6d7c8603b55a502": 1795171120.9246185,
     "41b46c20191a75ea": 1795171120.9246185,
@@ -3178,7 +3178,14 @@
     "7b50088b306910b9": 1796368119.3895354,
     "9944bf48c38e3025": 1796368119.3895354,
     "b1ddb24612b023a2": 1796368119.3895354,
-    "b1a6ae2188a86bd1": 1796368119.3895354
+    "b1a6ae2188a86bd1": 1796368119.3895354,
+    "9460c3799fa80447": 1796378920.5093088,
+    "412e38f72fd11d22": 1796378920.5093088,
+    "3773a48ae2e884d5": 1796378920.5093088,
+    "da816793d99b3c86": 1796378920.5093088,
+    "b4495e4082f6c49d": 1796378920.5093088,
+    "7b28ea8e3f693a8f": 1796378920.5093088,
+    "c0e4340a79f07bc2": 1796378920.5093088
   },
   "drafts": {
     "b2e53a9806": {
@@ -3585,6 +3592,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
       "text_message_id": 1098
+    },
+    "aa321a72dd": {
+      "id": "aa321a72dd",
+      "created": 1796378930.1192706,
+      "headline": "GTA VI Reportedly Pulls In Record $3.8 Billion on Day One",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KTy1SVlVXUEVJVVFDX0dEY2JtNE5XQUQwWXI0ZVVzTVFmUThvMjN4dFRvenRHdVd3SVRDcTM5NWVyY2kxY1ZqVS1Saw?oc=5",
+      "source": "AFP.com",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796378929/gta-bot/aa321a72dd-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796378929/gta-bot/aa321a72dd-0.jpg"
+      ],
+      "full_caption": "Day one is in the books, and the number is huge. 💰\n\nAFP reports that Grand Theft Auto VI took a record $3.8 billion on its first day. That's a record-setting launch haul, and it shows how big the return to Leonida has been. We're only working from the headline for now, so we'll update you when more details are confirmed.\n\nWere you playing on day one, or waiting for the dust to settle?\n\nSource: AFP\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #TakeTwo #Leonida #GTA #GamingNews #VideoGames #RecordBreaking",
+      "alt_text": "News graphic with the headline that Grand Theft Auto VI reportedly took a record $3.8 billion on its first day.",
+      "score": 8,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
+      "text_message_id": 1100
     }
   },
   "queue": [],
@@ -4422,18 +4448,12 @@
     1796326810.1866975,
     1796364554.7979712,
     1796368140.9430633,
-    1796368152.2256138
+    1796368152.2256138,
+    1796378931.2843893
   ],
-  "feed_errors": {
-    "Google News: GTA 6": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=GTA+6+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-    "Google News: Grand Theft Auto VI": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Grand+Theft+Auto+VI+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-    "Google News: GTA 6 update OR patch": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=GTA+6+update+OR+patch+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-    "Google News: GTA 6 tips OR guide OR how to": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=GTA+6+tips+OR+guide+OR+how+to+when%3A1d&hl=en-US&gl=US&ceid=US:en",
-    "Google News: GTA Online Rockstar": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=GTA+Online+Rockstar+when%3A1d&hl=en-US&gl=US&ceid=US:en"
-  },
+  "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg",
@@ -4462,6 +4482,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Boobie_Ike_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg"
   ]
 }
