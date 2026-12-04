@@ -3211,65 +3211,6 @@
     "697cf9f0fa99154e": 1796405925.1770754
   },
   "drafts": {
-    "9a88a00a73": {
-      "id": "9a88a00a73",
-      "created": 1796323136.0406008,
-      "headline": "Rockstar Is Offering a Free Physical GTA VI Paper Map",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUUc1Xy1MN3NrRlZYMEhQM1o1SGt2SUw4Y21DeUFvaWJGdlJYVHhmUUZDOUxTTi1GY2dzSkkycUh4STk1eUM0bDRiTlR3cG51LW1rZFR3bmsxclFHMHp1SlpZRkIxVDJ3VV82RWJQTldCcUE3emZSUGtsdkR2eXJ0RWYtY2taZml2ckhReGxfSEJlSGlCVU9xaXF3?oc=5",
-      "source": "RockstarINTEL",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323135/gta-bot/9a88a00a73-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323135/gta-bot/9a88a00a73-0.jpg"
-      ],
-      "full_caption": "A real, fold-it-out GTA VI map is reportedly up for grabs. 🗺️\n\nAccording to RockstarINTEL, Rockstar is now offering a physical paper map of the game as a free gift. Details on how to get one weren't included in the report, so check Rockstar's official channels before you go hunting for it.\n\nA tangible map is a great piece of memorabilia for anyone counting down to Leonida.\n\nWould you hang this on your wall or keep it for planning your first road trip?\n\nSource: RockstarINTEL\n\n#GTAVI #GTA6 #RockstarGames #Leonida #ViceCity #GTANews #GTAVIMap #GamingNews #Collectibles #OpenWorld",
-      "alt_text": "News graphic announcing that Rockstar is offering a free physical paper map of GTA VI as a gift.",
-      "score": 8,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
-      "text_message_id": 1077
-    },
-    "a21377801f": {
-      "id": "a21377801f",
-      "created": 1796323155.3063917,
-      "headline": "Where to Find One-Eyed Willie's Mod Shop in GTA 6",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-one-eyed-willies/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323151/gta-bot/a21377801f-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323151/gta-bot/a21377801f-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323152/gta-bot/a21377801f-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323153/gta-bot/a21377801f-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323153/gta-bot/a21377801f-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796323154/gta-bot/a21377801f-4.jpg"
-      ],
-      "full_caption": "Want a ride nobody else has? Head north. 🚙\n\nOne-Eyed Willie's is an Off-Road-focused Mod Shop that also does hand-painted custom liveries. It sits just north of Lake Leonida in North Leonard County, down a country backroad. The shop is only open to Ultimate Edition owners.\n\nSwipe for the location, the Mystery Paint Job and the map shortcut.\n\nWhat's the first vehicle you'd send to Willie's?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #NorthLeonardCounty #LakeLeonida #GTA6Guide #GTA6Tips #VehicleCustomization #Rockstar",
-      "alt_text": "Graphic with the headline 'Where to Find One-Eyed Willie's Mod Shop in GTA 6' and a guide label for GTA 6 vehicle customization.",
-      "score": 7,
-      "reel_url": null,
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "What is One-Eyed Willie's?",
-          "text": "It's a Mod Shop that specializes in Off-Road customization and bespoke paint jobs. Only players with the Ultimate Edition of GTA 6 can use its services."
-        },
-        {
-          "title": "Where to find it",
-          "text": "Look just north of Lake Leonida in North Leonard County. The shop is down a country backroad, not on the main highway, so it's easy to drive past."
-        },
-        {
-          "title": "Map shortcut",
-          "text": "Can't spot it? Open the Map, go to the Vehicles section and choose Mod Shops. One-Eyed Willie's appears on that list."
-        },
-        {
-          "title": "The Mystery Paint Job",
-          "text": "Go to Cosmetics > Willie's Creations > Mystery Paint Job. It costs $995 and the livery is bespoke for each vehicle. The catch: you only see the design after you buy it."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg",
-      "text_message_id": 1083
-    },
     "08ce74acc9": {
       "id": "08ce74acc9",
       "created": 1796326802.3786938,
@@ -4519,7 +4460,6 @@
     }
   ],
   "drafts_sent": [
-    1796236760.1851652,
     1796240356.436509,
     1796281757.0311007,
     1796281768.296893,
