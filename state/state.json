@@ -3211,41 +3211,6 @@
     "697cf9f0fa99154e": 1796405925.1770754
   },
   "drafts": {
-    "08ce74acc9": {
-      "id": "08ce74acc9",
-      "created": 1796326802.3786938,
-      "headline": "How to Unlock Lucia's Secret Makeup Looks in GTA 6",
-      "url": "https://www.polygon.com/gta-6-lucia-makeup-magazine-locations-all/",
-      "source": "Polygon",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796326799/gta-bot/08ce74acc9-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796326799/gta-bot/08ce74acc9-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796326800/gta-bot/08ce74acc9-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796326801/gta-bot/08ce74acc9-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796326802/gta-bot/08ce74acc9-3.jpg"
-      ],
-      "full_caption": "Lucia's hidden makeup looks are out there, and you unlock them with your phone. 💄\n\nA few styles are tucked away around Leonida, and the only way to get them is to scan specific red Pose magazines with the WAiNK app. Once a magazine is scanned, any makeup stylist can apply the look. Swipe for the full steps.\n\nWhich look are you hunting for first?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #Lucia #RockstarGames #GTA6Guide #GTA6Tips #GamingNews #Gaming",
-      "alt_text": "Graphic with the headline about unlocking Lucia's secret makeup looks by scanning magazines in GTA 6.",
-      "score": 7,
-      "reel_url": null,
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "Secret looks for Lucia",
-          "text": "A handful of makeup options are hidden around Leonida. You can't buy them straight away. You have to find and scan certain magazines to unlock them."
-        },
-        {
-          "title": "Scan the red Pose magazines",
-          "text": "Hold Up on the D-pad to pull out your phone, then press R1/RT to scan with WAiNK. It works like scanning a car. Near a magazine, the game prompts you to line up the circular reticle."
-        },
-        {
-          "title": "Apply them at a stylist",
-          "text": "After scanning, visit any stylist that does makeup. On the map, their salon shows a lips icon. Pick your unlocked looks in the \"magazine styles\" section."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
-      "text_message_id": 1088
-    },
     "98965f345d": {
       "id": "98965f345d",
       "created": 1796364553.2053726,
@@ -4460,7 +4425,6 @@
     }
   ],
   "drafts_sent": [
-    1796240356.436509,
     1796281757.0311007,
     1796281768.296893,
     1796288937.1239762,
