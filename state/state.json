@@ -2,7 +2,7 @@
   "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796396915.1786876,
+  "last_scout": 1796400563.9519458,
   "seen": {
     "f78a989a0fac6b23": 1795241328.7231896,
     "989936da10e1ec76": 1795241328.7231896,
@@ -3170,7 +3170,29 @@
     "beb2513ac88a6340": 1796396924.6022642,
     "29b46392ffb3c2cf": 1796396924.6022642,
     "d699d476bcbf75e2": 1796396924.6022642,
-    "a430c37e5c6369e8": 1796396924.6022642
+    "a430c37e5c6369e8": 1796396924.6022642,
+    "3b11c801063eba74": 1796400573.1973178,
+    "14e64f6f94f0dec5": 1796400573.1973178,
+    "d07b857129715364": 1796400573.1973178,
+    "9aedc07133f4f257": 1796400573.1973178,
+    "4f59f3296efd065d": 1796400573.1973178,
+    "26fa3d668c6d4af4": 1796400573.1973178,
+    "81f9a58a90dc4ec5": 1796400573.1973178,
+    "7a987f5a61f479ce": 1796400573.1973178,
+    "25fe6bafe7b2b97b": 1796400573.1973178,
+    "44c5b0241e6afc8a": 1796400573.1973178,
+    "69dcad1d338e925d": 1796400573.1973178,
+    "cdece80fe662f617": 1796400573.1973178,
+    "20b7223205e7a33f": 1796400573.1973178,
+    "639023dc554b6c91": 1796400573.1973178,
+    "2477c7f5f10f692e": 1796400573.1973178,
+    "a766490600a358e7": 1796400573.1973178,
+    "5c2da21f2ca9eb31": 1796400573.1973178,
+    "f0adaf8cc8130ce7": 1796400573.1973178,
+    "fbff6bbb0573d490": 1796400573.1973178,
+    "5221482417734357": 1796400573.1973178,
+    "65aa4be425d31ef4": 1796400573.1973178,
+    "5cc5d9075eb4acae": 1796400573.1973178
   },
   "drafts": {
     "b53a2c3554": {
@@ -3618,6 +3640,60 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
       "text_message_id": 1127
+    },
+    "03ff2c9e27": {
+      "id": "03ff2c9e27",
+      "created": 1796400612.1798663,
+      "headline": "GTA 6 Frampton Islands Bunker Code Revealed: 3612",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400589/gta-bot/03ff2c9e27-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400589/gta-bot/03ff2c9e27-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400590/gta-bot/03ff2c9e27-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400591/gta-bot/03ff2c9e27-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400592/gta-bot/03ff2c9e27-3.jpg"
+      ],
+      "full_caption": "A locked bunker, a keypad and a code: the Frampton Islands secret is open. 🔐\n\nHead to the islands off Leonida's north-east coast and find the green metal door in the hillside. The keypad code is 3612, and you don't need a key or special gear. Bring a flashlight, because it gets very dark inside. No rewards have turned up yet, but the hunt continues.\n\nHave you been down there yet? Tell us what you found!\n\nSource: VGC\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Leonida #RockstarGames #GTA6Guide #GTA6EasterEggs #FramptonIslands #HiddenLocations #GTA6Tips",
+      "alt_text": "Graphic with the headline about the GTA 6 Frampton Islands bunker code, showing the keypad code 3612 for the hidden bunker.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796400610/gta-bot/03ff2c9e27-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Where to find the bunker",
+          "text": "Go to the Frampton Islands in the north-east of the map. Look for a green metal door built into the hillside. The islands are close to Hyde Island, which has another Easter egg."
+        },
+        {
+          "title": "The code: 3612",
+          "text": "Enter 3612 on the keypad beside the entrance. No key or extra equipment is needed. You can fly there, or swim from the mainland, as it's not far."
+        },
+        {
+          "title": "What to expect inside",
+          "text": "A long, very dark underground passage leads to stairs down to a lower section, so bring a flashlight. What you see down there depends on your progress. No rewards have been found yet."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
+      "text_message_id": 1133
+    },
+    "e34d06a1f1": {
+      "id": "e34d06a1f1",
+      "created": 1796400631.9814765,
+      "headline": "GTA 6's Music Is Set to Take Center Stage at The Game Awards",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0pkRGVLTnk0anIwZTFNTy1ueXA3M0lIQzlnNkVFMkVnTTljWHN2ZkItTmNhNGM3VDRfbl9XdDJNakh0SUNNOWZha1lzT0gtenJqcDU5c1ZRNlNEbDc2U1NucWdYNzNXUVlMbU9jdlJBMDYtMFFVMFA3OXdXSEdreWtnZnpMOFdYeFkzcm5qQV9OZw?oc=5",
+      "source": "GameSpot",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400631/gta-bot/e34d06a1f1-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400631/gta-bot/e34d06a1f1-0.jpg"
+      ],
+      "full_caption": "GTA 6's soundtrack is getting its own spotlight. 🎶\n\nGameSpot reports that the game's music will take center stage at The Game Awards. Music has always been a big part of the series' identity, so this is a notable place to put it.\n\nThe full details of what will be shown haven't been confirmed here, so we'll update you when there's more.\n\nWhat's the one GTA soundtrack moment you'd love to see return?\n\nSource: GameSpot\n\n#GTA6 #GrandTheftAutoVI #GTAVI #TheGameAwards #GTA6Music #GTA6Soundtrack #RockstarGames #Leonida #GamingNews #VideoGameMusic",
+      "alt_text": "News graphic with the headline that GTA 6's music will take center stage at The Game Awards.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
+      "text_message_id": 1135
     }
   },
   "queue": [],
@@ -4457,13 +4533,13 @@
     1796389754.3703759,
     1796393380.606379,
     1796396985.2859392,
-    1796397005.0880926
+    1796397005.0880926,
+    1796400617.062346,
+    1796400633.8192353
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_10.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996670/Leonida_Keys_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
@@ -4491,6 +4567,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996743/Jason_and_Lucia_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg"
   ]
 }
