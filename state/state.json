@@ -2,37 +2,8 @@
   "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796386116.1433542,
+  "last_scout": 1796389710.858746,
   "seen": {
-    "4f283221dbaa2b40": 1795178345.5136974,
-    "4dd0210384fc740c": 1795178345.5136974,
-    "42459ff1f10f3231": 1795178345.5136974,
-    "23850b3f09068c44": 1795178345.5136974,
-    "b7ac03907520bd2a": 1795178345.5136974,
-    "ddbfc3138ce58207": 1795178345.5136974,
-    "753a2d2be1db4ac1": 1795178345.5136974,
-    "cbe442eb610143cc": 1795178345.5136974,
-    "dbb144fbdba1b638": 1795178345.5136974,
-    "f218a9c6dc35f490": 1795178345.5136974,
-    "08e45ee782faf344": 1795178345.5136974,
-    "3aede10aa3df1a0f": 1795178345.5136974,
-    "ab42d2b310ac349f": 1795178345.5136974,
-    "9ad5184c50b10068": 1795178345.5136974,
-    "4f1e5ff734bd9293": 1795178345.5136974,
-    "d7ddeda44dd6e07e": 1795178345.5136974,
-    "9bf3942a918fb6a0": 1795178345.5136974,
-    "4f50164deebbffc6": 1795178345.5136974,
-    "6cad71e436ae8368": 1795178345.5136974,
-    "0ff25d0236ac4263": 1795178345.5136974,
-    "6240a92b25b02132": 1795178345.5136974,
-    "d42fe94e882e3a46": 1795178345.5136974,
-    "1bf1f409bc873337": 1795178345.5136974,
-    "984b9869e5f94c65": 1795178345.5136974,
-    "9a5b96803b7a0421": 1795178345.5136974,
-    "30219f6b145e0b4b": 1795178345.5136974,
-    "88b4164eadaad5e4": 1795178345.5136974,
-    "af7aa7358dc70e99": 1795178345.5136974,
-    "6e7f358b78160b11": 1795178345.5136974,
     "93442eabaf986b51": 1795181928.9589853,
     "7f9d8807807deb01": 1795181928.9589853,
     "37683fb67622ab2f": 1795181928.9589853,
@@ -3177,7 +3148,22 @@
     "da51ad322249ffd5": 1796386123.931245,
     "fd2c4e27625893ec": 1796386123.931245,
     "13b987efd3bcf19e": 1796386123.931245,
-    "4b9fef658cb21d8a": 1796386123.931245
+    "4b9fef658cb21d8a": 1796386123.931245,
+    "e6c39a2b6e9ad5cf": 1796389720.0131342,
+    "749dd6ed911bd272": 1796389720.0131342,
+    "d6eddf79439756a2": 1796389720.0131342,
+    "ee4d717c1dee22e8": 1796389720.0131342,
+    "d725aa62f58e9825": 1796389720.0131342,
+    "0b2cc0b0f7415e5f": 1796389720.0131342,
+    "bb12eed542f037ff": 1796389720.0131342,
+    "7499df70f9ac232d": 1796389720.0131342,
+    "34f60548123be1bc": 1796389720.0131342,
+    "f5a1e93c349b3acc": 1796389720.0131342,
+    "6cbd829a7fd7b703": 1796389720.0131342,
+    "840f7e5db464b4c2": 1796389720.0131342,
+    "d35ca89f9076c135": 1796389720.0131342,
+    "65faf9dffb7420cc": 1796389720.0131342,
+    "8fce28b0a98d490f": 1796389720.0131342
   },
   "drafts": {
     "ef780ad82c": {
@@ -3566,6 +3552,65 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
       "text_message_id": 1104
+    },
+    "a88b16463a": {
+      "id": "a88b16463a",
+      "created": 1796389730.1413784,
+      "headline": "GTA 6 reportedly launching with no microtransactions or gen AI",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwdVJneHRKb19kZ2JIM2xUUFBqMlFtOXBCTmJ6YzZVUUhtbTh0Y3ljcmo1N1F4dlN6NXd1MFpyelNCVWVvT19yZ2hoNWI2VGNSOUltY0otYnYtQWlUMG03RlgwalF5RklCTmVhMw?oc=5",
+      "source": "Tbreak UAE",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796389729/gta-bot/a88b16463a-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796389729/gta-bot/a88b16463a-0.jpg"
+      ],
+      "full_caption": "Rockstar has reportedly confirmed that GTA 6 will launch without microtransactions or generative AI. 🎮\n\nThat's according to a Tbreak report, and we only have the headline so far. There are no details yet on what it covers, such as whether it applies to the story mode only or to any online component. If it holds up, it's a notable promise ahead of launch, so we'll be watching for the full wording from Rockstar.\n\nDoes this change how you feel about GTA 6, or are you waiting to see the details first?\n\nSource: Tbreak UAE\n\n#GTA6 #GTAVI #RockstarGames #Leonida #GTAOnline #GTANews #ViceCity #GamingNews #Gaming #PS5",
+      "alt_text": "News graphic with the headline that GTA 6 will launch without microtransactions or generative AI, according to a Rockstar confirmation report.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg",
+      "text_message_id": 1106
+    },
+    "784bb2d1bf": {
+      "id": "784bb2d1bf",
+      "created": 1796389752.05582,
+      "headline": "Where to find a Bravado Banshee for Randy's list in GTA 6",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bravado-banshee/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796389747/gta-bot/784bb2d1bf-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796389747/gta-bot/784bb2d1bf-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796389748/gta-bot/784bb2d1bf-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796389749/gta-bot/784bb2d1bf-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796389750/gta-bot/784bb2d1bf-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796389751/gta-bot/784bb2d1bf-4.jpg"
+      ],
+      "full_caption": "Stuck on the Bravado Banshee for Randy's list? 🏎️\n\nGamesRadar+ says this one is surprisingly hard to find in GTA 6, but it has located two spots where a Banshee is guaranteed. One is a Vice City showroom, where stealing it a certain way also unlocks a hidden achievement. The other is a country club that restocks daily.\n\nWhich car on Randy's list has given you the most trouble?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #GTA #ViceCity #Leonida #BravadoBanshee #GTA6Guide #RockstarGames #GamingTips",
+      "alt_text": "Graphic with the headline about where to find a Bravado Banshee for Randy's list in GTA 6, with the Leonida Daily branding.",
+      "score": 7,
+      "reel_url": null,
+      "category": "TIPS & TRICKS",
+      "slides": [
+        {
+          "title": "The Banshee is rare in GTA 6",
+          "text": "The writer expected the Banshee to be common, as it seemed to be in GTA Online. In GTA 6 it turned out to be one of the harder cars on Randy's list to find."
+        },
+        {
+          "title": "Spot 1: Sunrise Premium Autos",
+          "text": "Head to the showroom in Southside, Vice City. Get into the Banshee and drive it straight out through the window. It's a blue Banshee with a white racing stripe."
+        },
+        {
+          "title": "Bonus: hidden achievement",
+          "text": "Stealing a car this way unlocks the secret achievement Capital Offense. It looks like a nod to GTA 3, where a Banshee can be driven through a showroom window."
+        },
+        {
+          "title": "Spot 2: North Kelly County",
+          "text": "A Banshee also spawns outside a country club in North Kelly County. It can appear in any color and respawns every day, so you can grab a second one."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
+      "text_message_id": 1112
     }
   },
   "queue": [],
@@ -4403,13 +4448,13 @@
     1796368152.2256138,
     1796378931.2843893,
     1796382533.125087,
-    1796382553.2715147
+    1796382553.2715147,
+    1796389732.0848637,
+    1796389754.3703759
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996622/Vice_City_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
@@ -4437,6 +4482,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996648/Vice_City_24.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg"
   ]
 }
