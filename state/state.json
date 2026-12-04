@@ -2,7 +2,7 @@
   "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796368113.1773534,
+  "last_scout": 1796371712.935145,
   "seen": {
     "262f618a7dda76ac": 1795162197.756942,
     "e8000d59cac131cf": 1795162197.756942,
@@ -4486,7 +4486,13 @@
     1796368140.9430633,
     1796368152.2256138
   ],
-  "feed_errors": {},
+  "feed_errors": {
+    "Google News: GTA 6": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=GTA+6+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+    "Google News: Grand Theft Auto VI": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=Grand+Theft+Auto+VI+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+    "Google News: GTA 6 update OR patch": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=GTA+6+update+OR+patch+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+    "Google News: GTA 6 tips OR guide OR how to": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=GTA+6+tips+OR+guide+OR+how+to+when%3A1d&hl=en-US&gl=US&ceid=US:en",
+    "Google News: GTA Online Rockstar": "503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=GTA+Online+Rockstar+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+  },
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
