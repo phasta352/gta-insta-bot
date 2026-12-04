@@ -2,28 +2,8 @@
   "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796378913.3964126,
+  "last_scout": 1796382512.982887,
   "seen": {
-    "d6d7c8603b55a502": 1795171120.9246185,
-    "41b46c20191a75ea": 1795171120.9246185,
-    "72bf58e9bd3e2816": 1795171120.9246185,
-    "363e3215356bbe7b": 1795171120.9246185,
-    "0efa5f713b8ec897": 1795171120.9246185,
-    "69e7017c39976910": 1795171120.9246185,
-    "b5ea7a24e0e60b6a": 1795171120.9246185,
-    "f02ba92bd8e84bee": 1795171120.9246185,
-    "0b0bfe6b31c1383c": 1795171120.9246185,
-    "5ee8ac014813e273": 1795171120.9246185,
-    "699b273bdf4ef5de": 1795171120.9246185,
-    "a1de6f14f02ea5db": 1795171120.9246185,
-    "b7faa2d113acb9c0": 1795171120.9246185,
-    "aae9ecee64dff77c": 1795171120.9246185,
-    "c4aa88cc9df45d50": 1795171120.9246185,
-    "3f23f6c7cc042b6b": 1795171120.9246185,
-    "64acf33200f8fbde": 1795171120.9246185,
-    "20e3354597748ee5": 1795171120.9246185,
-    "c8b54e005eef9ea6": 1795171120.9246185,
-    "1b106f59bef8ff16": 1795171120.9246185,
     "72f3029c6592f4ac": 1795174728.27243,
     "83a42720cd1e53af": 1795174728.27243,
     "bcf21da86aaa6664": 1795174728.27243,
@@ -3185,7 +3165,21 @@
     "da816793d99b3c86": 1796378920.5093088,
     "b4495e4082f6c49d": 1796378920.5093088,
     "7b28ea8e3f693a8f": 1796378920.5093088,
-    "c0e4340a79f07bc2": 1796378920.5093088
+    "c0e4340a79f07bc2": 1796378920.5093088,
+    "b3c43295cf197b81": 1796382521.7354822,
+    "f6032e9a01dfaee7": 1796382521.7354822,
+    "2f29e1f384dc5743": 1796382521.7354822,
+    "eb91e22230fcaad3": 1796382521.7354822,
+    "fb27a8d179f2d22c": 1796382521.7354822,
+    "650fbabd69e78332": 1796382521.7354822,
+    "5d1a806e719b4e67": 1796382521.7354822,
+    "3dfb4a059d02c8f8": 1796382521.7354822,
+    "d9f2e6648f22633a": 1796382521.7354822,
+    "912f4f7102d19828": 1796382521.7354822,
+    "8a8812b7c98bfa02": 1796382521.7354822,
+    "6d3b8d8fb48250f1": 1796382521.7354822,
+    "4c91379f5fd91ec0": 1796382521.7354822,
+    "fa6d89f62a0ae987": 1796382521.7354822
   },
   "drafts": {
     "b2e53a9806": {
@@ -3611,6 +3605,44 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
       "text_message_id": 1100
+    },
+    "737f8fa256": {
+      "id": "737f8fa256",
+      "created": 1796382531.9551299,
+      "headline": "GTA VI Reportedly Gets a Classical Radio Station",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX0c4czdvNG5pQnNGTFlTUmplV25WaENJMFhyZ0VlR2g4TUtFVTJFd19Ubmw0dzdwaXBRZnZCYU9TVkpjVENmdDhVUG1DM1R5WDNZaldiMDJ0QkhXRDFqVVJ0dDhtN184eW1iRlVpSnd0OGJoRHFjeHFVdGNPQUo0bjZfbw?oc=5",
+      "source": "The Boston Globe",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796382531/gta-bot/737f8fa256-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796382531/gta-bot/737f8fa256-0.jpg"
+      ],
+      "full_caption": "Classical music is reportedly coming to Leonida's airwaves. 🎹\n\nAccording to a Boston Globe headline, the new Grand Theft Auto game features a classical radio station hosted by star pianist Yuja Wang. That would be a fun change of pace from the usual cruising soundtrack. We don't have more details yet, such as the station's name or what it plays, so we're keeping an eye out for anything official from Rockstar.\n\nWould you tune in to a classical station while driving, or is it strictly for chaos? 🚗\n\nSource: The Boston Globe\n\n#GTAVI #GTA6 #GrandTheftAuto #RockstarGames #Leonida #GTARadio #YujaWang #GamingNews #VideoGames #ViceCity",
+      "alt_text": "News graphic announcing that the new Grand Theft Auto game reportedly has a classical radio station hosted by pianist Yuja Wang.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996648/Vice_City_24.jpg",
+      "text_message_id": 1102
+    },
+    "6edcfb78dc": {
+      "id": "6edcfb78dc",
+      "created": 1796382552.0617452,
+      "headline": "Digital Foundry: GTA 6 'Downgrade' Is Down to Weather",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNRTItWUQtbGptcXFIUkNNVUNWSDMwQXBiSTVTY01DbzdhaFV2ZEtoLUYwLWRjLXFDZ1Z0TWJJY2RRdlpPcV9jdjI0RkdNZ2xXR2Z3aldYWGFrVXdCUENlWV85Y3REcUcxTmI2NTVWNnlYRmZPOFpWcTZQT1VZNHpEckNn?oc=5",
+      "source": "Everything Edinburgh",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796382551/gta-bot/6edcfb78dc-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796382551/gta-bot/6edcfb78dc-0.jpg"
+      ],
+      "full_caption": "Is GTA 6 really looking worse? Digital Foundry says not so fast. 🌦️\n\nAccording to the report, the tech experts at Digital Foundry don't think the talk of a graphics downgrade is a real downgrade. They point to weather as the reason things look different. It's an expert opinion, not an official word from Rockstar, so treat it as analysis rather than confirmation.\n\nDo you see a visual difference, or is it all weather and lighting to you?\n\nSource: Everything Edinburgh\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #DigitalFoundry #Leonida #ViceCity #GTAcommunity #GamingNews #GTA",
+      "alt_text": "News graphic reading that Digital Foundry says the GTA 6 graphics downgrade claims come down to weather.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
+      "text_message_id": 1104
     }
   },
   "queue": [],
@@ -4448,13 +4480,13 @@
     1796364554.7979712,
     1796368140.9430633,
     1796368152.2256138,
-    1796378931.2843893
+    1796378931.2843893,
+    1796382533.125087,
+    1796382553.2715147
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
@@ -4482,6 +4514,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Boobie_Ike_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996648/Vice_City_24.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg"
   ]
 }
