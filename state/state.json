@@ -2,7 +2,7 @@
   "telegram_offset": 889593734,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796389710.858746,
+  "last_scout": 1796393336.6161575,
   "seen": {
     "f78a989a0fac6b23": 1795241328.7231896,
     "989936da10e1ec76": 1795241328.7231896,
@@ -3140,7 +3140,23 @@
     "840f7e5db464b4c2": 1796389720.0131342,
     "d35ca89f9076c135": 1796389720.0131342,
     "65faf9dffb7420cc": 1796389720.0131342,
-    "8fce28b0a98d490f": 1796389720.0131342
+    "8fce28b0a98d490f": 1796389720.0131342,
+    "74f2bc2a857d0555": 1796393344.0836287,
+    "554c56720af82d22": 1796393344.0836287,
+    "8a9e81ee1539abb7": 1796393344.0836287,
+    "64357ad653f9d256": 1796393344.0836287,
+    "957d7bca5e84f7c9": 1796393344.0836287,
+    "d50ad699535d3b3c": 1796393344.0836287,
+    "a802c37bef77ce8a": 1796393344.0836287,
+    "c1c167e76be2d59b": 1796393344.0836287,
+    "75913c07722e2d5c": 1796393344.0836287,
+    "ee8d6e205779ecad": 1796393344.0836287,
+    "ce0183b0779a8147": 1796393344.0836287,
+    "60c3f43c3abac9a7": 1796393344.0836287,
+    "a0d59eafc4d4b604": 1796393344.0836287,
+    "3ec98e7c9a439336": 1796393344.0836287,
+    "0489a343f5daedfe": 1796393344.0836287,
+    "cc407c50982bfb62": 1796393344.0836287
   },
   "drafts": {
     "b894bbf687": {
@@ -3548,6 +3564,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
       "text_message_id": 1112
+    },
+    "c48f0e9bec": {
+      "id": "c48f0e9bec",
+      "created": 1796393379.2483351,
+      "headline": "Where to Find a Nile Monitor for Bret in GTA 6",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-nile-monitor/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796393374/gta-bot/c48f0e9bec-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796393374/gta-bot/c48f0e9bec-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796393375/gta-bot/c48f0e9bec-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796393376/gta-bot/c48f0e9bec-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796393377/gta-bot/c48f0e9bec-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796393378/gta-bot/c48f0e9bec-4.jpg"
+      ],
+      "full_caption": "Stuck on Bret's Nile monitor hunt? Stay out of the dry land and head for the swamp. 🐊\n\nThese big lizards only live in Leonida's wetlands, and they blend in with all the gators, caimans and iguanas around them. Swipe for the best locations, how to spot one and how to bag a pristine target.\n\nWhich Leonida critter has been the hardest for you to track down?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAuto #GTA6Guide #Leonida #RockstarGames #GTA6Tips #NileMonitor #Gaming #VideoGames",
+      "alt_text": "Graphic with the headline 'Where to Find a Nile Monitor for Bret in GTA 6' from the Leonida Daily guide category.",
+      "score": 6,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Where to look",
+          "text": "Nile monitors only spawn in Leonida's wetlands. Bret's hunting deck points to East and West Buckskin Swamp, southeast of Port Gellhorn, and Pelican Valley, south of Hamlet."
+        },
+        {
+          "title": "What you're looking for",
+          "text": "Look for a large lizard that's much bigger than an iguana but smaller than an alligator. It has a very long tail and muddy black and yellow coloring."
+        },
+        {
+          "title": "Spotting one",
+          "text": "Camouflage and slow movement make them hard to see. Use Focus through your binoculars from a high vantage point, like the road bridge in West Buckskin Swamp, or follow a trail on foot."
+        },
+        {
+          "title": "Bag it and get paid",
+          "text": "Use the Wortham W-22 rifle and aim for the head to keep the kill pristine. Load the corpse into your car and take it to Bret, who pays $440 for each pristine Nile monitor."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996743/Jason_and_Lucia_13.jpg",
+      "text_message_id": 1118
     }
   },
   "queue": [],
@@ -4386,12 +4442,12 @@
     1796382533.125087,
     1796382553.2715147,
     1796389732.0848637,
-    1796389754.3703759
+    1796389754.3703759,
+    1796393380.606379
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996622/Vice_City_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_02.jpg",
@@ -4420,6 +4476,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996648/Vice_City_24.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996743/Jason_and_Lucia_13.jpg"
   ]
 }
