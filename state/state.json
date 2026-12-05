@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796494122.3621614,
+  "last_scout": 1796497714.052499,
   "seen": {
     "1bc1faa60ebf5a94": 1795327732.1656775,
     "bc9b24208ad867b1": 1795327732.1656775,
@@ -3128,7 +3128,13 @@
     "69d3a55024bd3557": 1796494129.541518,
     "e2ac893749f02f70": 1796494129.541518,
     "cb0dca13dc81e777": 1796494129.541518,
-    "baa3b54f13637bbf": 1796494129.541518
+    "baa3b54f13637bbf": 1796494129.541518,
+    "04848ca6f9cc387d": 1796497723.2081902,
+    "40757f25a56f4fe3": 1796497723.2081902,
+    "96ac695d408dcb98": 1796497723.2081902,
+    "cb9317cbc7cf661b": 1796497723.2081902,
+    "9d00e0f5dccd3afe": 1796497723.2081902,
+    "5a4c4c4823658f46": 1796497723.2081902
   },
   "drafts": {
     "e5721839ee": {
@@ -3324,6 +3330,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
       "text_message_id": 1170
+    },
+    "873be8f90b": {
+      "id": "873be8f90b",
+      "created": 1796497734.13579,
+      "headline": "Turtle Beach Launches GTA 6 Scavenger Hunt With $25K Prize",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQN0pLbmg3TnNDanItZ0VUT0J5b2R5MHJQcWkwcm5jU2JWWEVpSl8wNUlVYlhQRklkRFBXSjYtR2hmdTRYSm9YLTM5R19FXzNvLTBWRHJCR1BjWU9wNHdoTDRtelA2dDE3VW1RcC1mdUVjRVo0RDJqVzFpZjg0bmFHd2VfN1lQY00xLXZQbVliU1J0RUps?oc=5",
+      "source": "A 90s Kid",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796497733/gta-bot/873be8f90b-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796497733/gta-bot/873be8f90b-0.jpg"
+      ],
+      "full_caption": "A $25,000 cash prize is up for grabs in a new GTA 6 scavenger hunt 💰\n\nAccording to the report, gaming accessory maker Turtle Beach has launched the hunt. The headline is all we have so far, so details like how to enter, the rules, and the dates aren't clear yet. This is a brand promotion, not an official Rockstar event. Check Turtle Beach's own channels for the full terms before you take part.\n\nWould you give a GTA 6 scavenger hunt a go for that prize?\n\nSource: A 90s Kid\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #TurtleBeach #ScavengerHunt #Giveaway #GamingNews #Leonida #GTANews",
+      "alt_text": "News graphic reading that Turtle Beach has launched a GTA 6 scavenger hunt with a $25,000 cash prize.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
+      "text_message_id": 1172
     }
   },
   "queue": [],
@@ -4149,8 +4174,6 @@
     }
   ],
   "drafts_sent": [
-    1796323137.2179012,
-    1796323156.8390818,
     1796326810.1866975,
     1796364554.7979712,
     1796368140.9430633,
@@ -4174,12 +4197,12 @@
     1796479733.2431564,
     1796483360.3144658,
     1796483381.992813,
-    1796494140.7236984
+    1796494140.7236984,
+    1796497735.860703
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Jason_Duval_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996642/Vice_City_27.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
@@ -4208,6 +4231,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg"
   ]
 }
