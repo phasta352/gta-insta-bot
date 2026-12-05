@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796476114.1606922,
+  "last_scout": 1796479708.499756,
   "seen": {
     "1bc1faa60ebf5a94": 1795327732.1656775,
     "bc9b24208ad867b1": 1795327732.1656775,
@@ -3086,7 +3086,12 @@
     "5e0fc801173804de": 1796476122.3008716,
     "e53534855657663f": 1796476122.3008716,
     "c70c05a9cd14e860": 1796476122.3008716,
-    "cb2011da6fc9a0c5": 1796476122.3008716
+    "cb2011da6fc9a0c5": 1796476122.3008716,
+    "e5284d634a2bbd71": 1796479716.4220908,
+    "6b0a89cfa3c8c3a9": 1796479716.4220908,
+    "032cb394497650ec": 1796479716.4220908,
+    "fda04f10ce61413e": 1796479716.4220908,
+    "22309b7f46749fc5": 1796479716.4220908
   },
   "drafts": {
     "c48f0e9bec": {
@@ -3362,6 +3367,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
       "text_message_id": 1158
+    },
+    "b1f4f115f0": {
+      "id": "b1f4f115f0",
+      "created": 1796479731.8105285,
+      "headline": "GTA Online's MonstroCiti Is Free From December 17 to January 6",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93NHRjZ09ObnJBRjFNbEZZOEJta2pZMDlmN1NyZDM1VGpnTmtiQUw4aVJIQjNzWVF2RkZGOEVwUFM5akNzd0JNVTZwM3dVdG1fTVVsV0RsZ244QTNWZ0JoekRJOUR6QTg?oc=5",
+      "source": "jeu.video",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796479731/gta-bot/b1f4f115f0-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796479731/gta-bot/b1f4f115f0-0.jpg"
+      ],
+      "full_caption": "Free stuff alert in Los Santos! 🎁\n\nGTA Online's MonstroCiti is free from December 17 through January 6. That gives you a few weeks to grab it without spending anything, so mark your calendar.\n\nCheck the details in-game or on Rockstar's Newswire before the window closes.\n\nAre you jumping in on day one, or waiting until the holidays? 👀\n\nSource: jeu.video\n\n#GTAOnline #GTA #GTAVI #RockstarGames #MonstroCiti #GTAOnlineEvents #FreeStuff #GTAcommunity #Gaming #LosSantos",
+      "alt_text": "News graphic announcing that GTA Online's MonstroCiti is free from December 17 to January 6.",
+      "score": 6,
+      "reel_url": null,
+      "category": "GTA ONLINE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
+      "text_message_id": 1160
     }
   },
   "queue": [],
@@ -4212,12 +4236,12 @@
     1796450930.1537693,
     1796450952.3242402,
     1796476133.940614,
-    1796476144.2928088
+    1796476144.2928088,
+    1796479733.2431564
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
@@ -4246,6 +4270,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996708/Raul_Bautista_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg"
   ]
 }
