@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796490523.067842,
+  "last_scout": 1796494122.3621614,
   "seen": {
     "1bc1faa60ebf5a94": 1795327732.1656775,
     "bc9b24208ad867b1": 1795327732.1656775,
@@ -3124,68 +3124,13 @@
     "8816c4798a1cb58b": 1796490532.8649633,
     "14b8f2f2e74ee5a6": 1796490532.8649633,
     "4f417b877025dc6e": 1796490532.8649633,
-    "4860fd463734865e": 1796490532.8649633
+    "4860fd463734865e": 1796490532.8649633,
+    "69d3a55024bd3557": 1796494129.541518,
+    "e2ac893749f02f70": 1796494129.541518,
+    "cb0dca13dc81e777": 1796494129.541518,
+    "baa3b54f13637bbf": 1796494129.541518
   },
   "drafts": {
-    "e3f69ca511": {
-      "id": "e3f69ca511",
-      "created": 1796405934.3973737,
-      "headline": "GTA VI Soundtrack Hits No. 1 on the Billboard 200",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQLUphUkVINmhfY2ZVWXczN0VxMkxTUWVIVV9FVjRDOFFfRkw2QzdObk9EU3huVEl4X2thcUZLOHVuUHkxZUdoenVsTFo1MTVSMEg3WEFwcC1RZV9xVXlXdlJEY0lDbEp2aEJmb0pwTEl6cnhSTGw5ckFjX0V5U2pYOF9yRF9FUnB2ODhGWHQyNHFVUm9TNWVXSTF6bWl0SkMxUVpFa2tiS0NIUlZXUWpUMnVDZWl6Z0RWdWJrai1zUEYwTUZNY0hBc2E4cUY3RE1q?oc=5",
-      "source": "Metal Injection",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796405934/gta-bot/e3f69ca511-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796405934/gta-bot/e3f69ca511-0.jpg"
-      ],
-      "full_caption": "Chart history in Leonida! 🎶\n\nThe Grand Theft Auto VI soundtrack has reached No. 1 on the Billboard 200, according to Metal Injection. The outlet says it's the first video game album ever to top that chart.\n\nThat's a big moment for game music. It shows the GTA VI soundtrack competing with the biggest albums in the mainstream charts.\n\nWhich track do you most want to hear while cruising through Leonida? 🚗\n\nSource: Metal Injection\n\n#GTAVI #GTA6 #GrandTheftAutoVI #Leonida #RockstarGames #Billboard200 #GTASoundtrack #VideoGameMusic #GamingNews #TheLeonidaDaily",
-      "alt_text": "News graphic reading 'GTA VI Soundtrack Hits No. 1 on the Billboard 200' with a RECORDS label.",
-      "score": 9,
-      "reel_url": null,
-      "category": "RECORDS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
-      "text_message_id": 1138
-    },
-    "6ac12df12b": {
-      "id": "6ac12df12b",
-      "created": 1796405955.6326652,
-      "headline": "GTA 6 Dance Music Gets Its Own Album in March 2027",
-      "url": "https://www.polygon.com/gta-6-new-album-vice-city-dreaming/",
-      "source": "Polygon",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796405951/gta-bot/6ac12df12b-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796405951/gta-bot/6ac12df12b-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796405952/gta-bot/6ac12df12b-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796405953/gta-bot/6ac12df12b-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796405954/gta-bot/6ac12df12b-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796405955/gta-bot/6ac12df12b-4.jpg"
-      ],
-      "full_caption": "The Leonida nightlife is heading to your playlist 🎧\n\nCircoLoco Records is packing its GTA 6 tracks into a compilation called Vice City Dreamin', due in March 2027 on all major streaming services. It includes the official debut of 'Addicted' by Larry Latenight. Dance, house and techno fans, this one's for you.\n\nWhich GTA 6 radio station are you most excited to cruise to?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAuto6 #GTAVI #RockstarGames #ViceCityDreamin #CircoLoco #GTASoundtrack #Leonida #GamingNews #HouseMusic",
-      "alt_text": "Graphic announcing the GTA 6 compilation album Vice City Dreamin' by CircoLoco Records, releasing in March 2027.",
-      "score": 7,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "A new GTA 6 music release",
-          "text": "CircoLoco Records is compiling all of its GTA 6 music into an album called Vice City Dreamin'. It's set for March 2027 and will be on all major streaming services."
-        },
-        {
-          "title": "Who is CircoLoco Records?",
-          "text": "Rockstar co-founded the label in 2021 with Ibiza's CircoLoco dance party. Its in-game station features Skream, Prospa, ANOTR, Jimi Jules, PAWSA and Jamback."
-        },
-        {
-          "title": "A new track debuts",
-          "text": "The album includes the official debut of 'Addicted' by Larry Latenight. The press release calls it a club-ready blend of percussive electro and acid house arpeggios."
-        },
-        {
-          "title": "More GTA 6 music is out there",
-          "text": "Grand Theft Auto 6: The Album is already out, with 34 songs in the base version and 57 in the Deluxe. The Original Score by Justice arrives Dec. 11."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
-      "text_message_id": 1144
-    },
     "e5721839ee": {
       "id": "e5721839ee",
       "created": 1796450928.87215,
@@ -3360,6 +3305,25 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
       "text_message_id": 1168
+    },
+    "9545386f0a": {
+      "id": "9545386f0a",
+      "created": 1796494139.0050328,
+      "headline": "Report: Rockstar's GTA VI Music Budget Is a Record",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUjVOSXBIZ2VlRHZCZHl4UzVsWk1uT0xGU29jN0htSHd1OW1QeEg4cUFSaXU4STd1X3A2aEV0QUd6RHd3b0VIbjV0NHJhaXdpY1dCVmxONmZWLXM2eEhFV3lGdmNKZ3M2S1g5U2FpM0NFMTBqQTZTU01RTW5ZRVZNTllBRE84YVpWdlpDbWpaeTNCWmJ0eHRFRmZhQQ?oc=5",
+      "source": "www.unian.info",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796494138/gta-bot/9545386f0a-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796494138/gta-bot/9545386f0a-0.jpg"
+      ],
+      "full_caption": "Rockstar may be going big on the soundtrack. 🎵\n\nA report from UNIAN says Rockstar Games has spent a record amount on music licensing for Grand Theft Auto VI. No figures or artist details came with the headline, and Rockstar hasn't confirmed anything in the material we saw. Music has always helped give GTA's world its personality, so a record licensing spend would be a notable sign of the scale Rockstar is aiming for.\n\nWhich GTA radio moment is still stuck in your head?\n\nSource: UNIAN\n\n#GTAVI #GTA6 #RockstarGames #LeonidaDaily #GTA #GTASoundtrack #GTARadio #GamingNews #VideoGames #ViceCity",
+      "alt_text": "News graphic with the headline reporting that Rockstar Games spent a record amount on music licensing for Grand Theft Auto VI.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
+      "text_message_id": 1170
     }
   },
   "queue": [],
@@ -4209,12 +4173,12 @@
     1796476144.2928088,
     1796479733.2431564,
     1796483360.3144658,
-    1796483381.992813
+    1796483381.992813,
+    1796494140.7236984
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Jason_Duval_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996642/Vice_City_27.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
@@ -4243,6 +4207,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg"
   ]
 }
