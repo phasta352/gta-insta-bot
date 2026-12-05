@@ -3394,46 +3394,7 @@
       "text_message_id": 1152
     }
   },
-  "queue": [
-    {
-      "id": "03ff2c9e27",
-      "created": 1796400612.1798663,
-      "headline": "GTA 6 Frampton Islands Bunker Code Revealed: 3612",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
-      "source": "VGC",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400589/gta-bot/03ff2c9e27-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400589/gta-bot/03ff2c9e27-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400590/gta-bot/03ff2c9e27-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400591/gta-bot/03ff2c9e27-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796400592/gta-bot/03ff2c9e27-3.jpg"
-      ],
-      "full_caption": "A locked bunker, a keypad and a code: the Frampton Islands secret is open. 🔐\n\nHead to the islands off Leonida's north-east coast and find the green metal door in the hillside. The keypad code is 3612, and you don't need a key or special gear. Bring a flashlight, because it gets very dark inside. No rewards have turned up yet, but the hunt continues.\n\nHave you been down there yet? Tell us what you found!\n\nSource: VGC\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Leonida #RockstarGames #GTA6Guide #GTA6EasterEggs #FramptonIslands #HiddenLocations #GTA6Tips",
-      "alt_text": "Graphic with the headline about the GTA 6 Frampton Islands bunker code, showing the keypad code 3612 for the hidden bunker.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796400610/gta-bot/03ff2c9e27-reel.mp4",
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "Where to find the bunker",
-          "text": "Go to the Frampton Islands in the north-east of the map. Look for a green metal door built into the hillside. The islands are close to Hyde Island, which has another Easter egg."
-        },
-        {
-          "title": "The code: 3612",
-          "text": "Enter 3612 on the keypad beside the entrance. No key or extra equipment is needed. You can fly there, or swim from the mainland, as it's not far."
-        },
-        {
-          "title": "What to expect inside",
-          "text": "A long, very dark underground passage leads to stairs down to a lower section, so bring a flashlight. What you see down there depends on your progress. No rewards have been found yet."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
-      "text_message_id": 1133,
-      "kind": "reel",
-      "post_now": false,
-      "approved_at": 1796470290.0537813
-    }
-  ],
+  "queue": [],
   "published": [
     {
       "id": "cbc32ce4fc",
@@ -4245,6 +4206,14 @@
       "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
       "at": 1796470342.1262572,
       "media_id": "17901987765610855"
+    },
+    {
+      "id": "03ff2c9e27",
+      "headline": "GTA 6 Frampton Islands Bunker Code Revealed: 3612",
+      "kind": "reel",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+      "at": 1796474391.8405707,
+      "media_id": "18129695494917950"
     }
   ],
   "drafts_sent": [
