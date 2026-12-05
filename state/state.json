@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796472512.6849594,
+  "last_scout": 1796476114.1606922,
   "seen": {
     "2cfa0fcd146948bf": 1795266573.4813793,
     "27f6faa5dd17422d": 1795266573.4813793,
@@ -3095,7 +3095,16 @@
     "13fadbbeda25efa0": 1796472520.9406488,
     "b5c328c5abe1098b": 1796472520.9406488,
     "6425b61c157a11d1": 1796472520.9406488,
-    "29841a7f637b605a": 1796472520.9406488
+    "29841a7f637b605a": 1796472520.9406488,
+    "a9084cc302dd1e55": 1796476122.3008716,
+    "4ae9cd7606ec1ae6": 1796476122.3008716,
+    "1c2fa9950fa30224": 1796476122.3008716,
+    "ab36c3ae52cc3853": 1796476122.3008716,
+    "e09a47bae85844bc": 1796476122.3008716,
+    "5e0fc801173804de": 1796476122.3008716,
+    "e53534855657663f": 1796476122.3008716,
+    "c70c05a9cd14e860": 1796476122.3008716,
+    "cb2011da6fc9a0c5": 1796476122.3008716
   },
   "drafts": {
     "a88b16463a": {
@@ -3392,6 +3401,44 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996708/Raul_Bautista_02.jpg",
       "text_message_id": 1152
+    },
+    "92e8836302": {
+      "id": "92e8836302",
+      "created": 1796476132.5379837,
+      "headline": "GTA 6 Nears $5 Billion in Two Weeks, Estimate Says",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaC1xVDNmUS1QZ1U0Vlp0RGhZWnFIS08tQnVqaEVOWjdXbnRnMUlweDRkdFA0Q2Fad1R4S2YtNlk3OE1QeU1SQ19WcXJmdVdtQTNVZ3V6QkliR3RZcktwY21qN1lRUmtsbjYxMGhOVWNEVnFzY3NCYVZ1dTFJWXdxdjJNMi01cGJCMkZITHNSRWkxN1B1a3c?oc=5",
+      "source": "eGamers.io",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796476132/gta-bot/92e8836302-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796476132/gta-bot/92e8836302-0.jpg"
+      ],
+      "full_caption": "Big numbers in Leonida! 💰\n\nAccording to Sensor Tower estimates reported by eGamers.io, GTA 6 is closing in on $5 billion in revenue within its first two weeks.\n\nThis is a third-party estimate, not a figure announced by Rockstar or Take-Two, so treat the exact total as approximate until official numbers arrive. Still, it points to a huge launch window.\n\nWhat do you think is driving the numbers most: the world, the hype, or the wait? 👀\n\nSource: eGamers.io\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTANews #GamingNews #SensorTower #VideoGameSales #TakeTwo",
+      "alt_text": "News graphic with the headline that GTA 6 is nearing $5 billion in revenue in its first two weeks, according to Sensor Tower estimates.",
+      "score": 8,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
+      "text_message_id": 1156
+    },
+    "c14d09a5de": {
+      "id": "c14d09a5de",
+      "created": 1796476142.9633415,
+      "headline": "Rockstar Offers a GTA 6 Leonida Map Poster for 99 Cents",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9FTEtXeVUwcTZTX3hISTNBYXdMTTZYSzhoSzY0enNoR0YyMmVpWlVIelBHOVMtOWJFTjR5LXgxMXE0Rkh2R0lZMllqSHB2S2NZZVZkWGQzWHNDZWhJeVc1dFZfVjY2bV9reXc?oc=5",
+      "source": "cwibc.co.id",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796476142/gta-bot/c14d09a5de-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796476142/gta-bot/c14d09a5de-0.jpg"
+      ],
+      "full_caption": "A Leonida map poster for under a dollar? 🗺️\n\nAccording to a report, Rockstar is offering a GTA 6 Leonida map poster for just 99 cents. It's a cheap way to get a look at the state before launch. Details like format, availability and how to get it aren't clear from the report, so check Rockstar's official channels before you buy.\n\nWould you hang the Leonida map on your wall, or are you saving your excitement for the game itself?\n\nSource: cwibc.co.id\n\n#GTA6 #GTAVI #Leonida #RockstarGames #GrandTheftAutoVI #GTAOnline #GTANews #ViceCity #GamingNews #Gaming",
+      "alt_text": "News graphic announcing that Rockstar is offering a GTA 6 Leonida map poster for 99 cents.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
+      "text_message_id": 1158
     }
   },
   "queue": [],
@@ -4241,13 +4288,13 @@
     1796405935.4964416,
     1796405957.071808,
     1796450930.1537693,
-    1796450952.3242402
+    1796450952.3242402,
+    1796476133.940614,
+    1796476144.2928088
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg",
@@ -4275,6 +4322,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996708/Raul_Bautista_02.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996708/Raul_Bautista_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg"
   ]
 }
