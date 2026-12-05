@@ -4,14 +4,6 @@
   "force_scout": false,
   "last_scout": 1796465314.8069108,
   "seen": {
-    "1520406a9bcab84c": 1795255772.1059928,
-    "9baff7427c695498": 1795255772.1059928,
-    "b5a351d7e59bb96a": 1795255772.1059928,
-    "4e7fe5ea9e201289": 1795255772.1059928,
-    "53fe1f8a616d23b4": 1795255772.1059928,
-    "cd8ce9c75d9a9d55": 1795255772.1059928,
-    "9c48bc2dd649d968": 1795255772.1059928,
-    "7bf1741f59c511ff": 1795255772.1059928,
     "108994ea504c7409": 1795259333.645155,
     "f74df930d2dd3c14": 1795259333.645155,
     "decab7e0e47f8dbf": 1795259333.645155,
@@ -3121,25 +3113,6 @@
     "f0cdfa19ac190395": 1796465321.597817
   },
   "drafts": {
-    "aa321a72dd": {
-      "id": "aa321a72dd",
-      "created": 1796378930.1192706,
-      "headline": "GTA VI Reportedly Pulls In Record $3.8 Billion on Day One",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1KTy1SVlVXUEVJVVFDX0dEY2JtNE5XQUQwWXI0ZVVzTVFmUThvMjN4dFRvenRHdVd3SVRDcTM5NWVyY2kxY1ZqVS1Saw?oc=5",
-      "source": "AFP.com",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796378929/gta-bot/aa321a72dd-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796378929/gta-bot/aa321a72dd-0.jpg"
-      ],
-      "full_caption": "Day one is in the books, and the number is huge. 💰\n\nAFP reports that Grand Theft Auto VI took a record $3.8 billion on its first day. That's a record-setting launch haul, and it shows how big the return to Leonida has been. We're only working from the headline for now, so we'll update you when more details are confirmed.\n\nWere you playing on day one, or waiting for the dust to settle?\n\nSource: AFP\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #TakeTwo #Leonida #GTA #GamingNews #VideoGames #RecordBreaking",
-      "alt_text": "News graphic with the headline that Grand Theft Auto VI reportedly took a record $3.8 billion on its first day.",
-      "score": 8,
-      "reel_url": null,
-      "category": "RECORDS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
-      "text_message_id": 1100
-    },
     "737f8fa256": {
       "id": "737f8fa256",
       "created": 1796382531.9551299,
@@ -4316,7 +4289,6 @@
     }
   ],
   "drafts_sent": [
-    1796292547.4690564,
     1796296151.964353,
     1796299588.9090228,
     1796299612.0731695,
