@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796479708.499756,
+  "last_scout": 1796483333.3626487,
   "seen": {
     "1bc1faa60ebf5a94": 1795327732.1656775,
     "bc9b24208ad867b1": 1795327732.1656775,
@@ -3091,7 +3091,22 @@
     "6b0a89cfa3c8c3a9": 1796479716.4220908,
     "032cb394497650ec": 1796479716.4220908,
     "fda04f10ce61413e": 1796479716.4220908,
-    "22309b7f46749fc5": 1796479716.4220908
+    "22309b7f46749fc5": 1796479716.4220908,
+    "8dcf6a51cda6df60": 1796483343.2959783,
+    "5e416c4387f572bc": 1796483343.2959783,
+    "3b57465fe7ef4d6b": 1796483343.2959783,
+    "861834c5b81f3476": 1796483343.2959783,
+    "49fc047b9a82c3ac": 1796483343.2959783,
+    "fd5aed9f75394a75": 1796483343.2959783,
+    "3e4e8ceb0dd748c1": 1796483343.2959783,
+    "95d5050d56f87178": 1796483343.2959783,
+    "a64820409e070acd": 1796483343.2959783,
+    "f7b4ac520a6cbfb2": 1796483343.2959783,
+    "cd29dca76a3ecdbb": 1796483343.2959783,
+    "b442c74f96c6b4b3": 1796483343.2959783,
+    "411f897ee586de68": 1796483343.2959783,
+    "e594d8f43c86ba4d": 1796483343.2959783,
+    "f487482487a775b4": 1796483343.2959783
   },
   "drafts": {
     "ef560271de": {
@@ -3346,6 +3361,65 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
       "text_message_id": 1160
+    },
+    "53c478eec8": {
+      "id": "53c478eec8",
+      "created": 1796483358.7262123,
+      "headline": "IGN Rounds Up Another 99 Details Hidden in GTA 6",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vRGdMMm5PX3A2blo5VkRkQ0hMQTdjQ1hhUENpTXo3Rk5nanJLeDBoYlVnaDhfaHF5UzZqZjVGNW82VVpUbExIaEhSV3ViaGVkSkV5Z2k3dUVZQXo4S2VZODFqdVJnZTZLTzhGUndxRktIU1o2VHc?oc=5",
+      "source": "IGN",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483358/gta-bot/53c478eec8-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483358/gta-bot/53c478eec8-0.jpg"
+      ],
+      "full_caption": "Another 99 details, and IGN has gone looking for the small stuff. 🔍\n\nIGN has published a new roundup of 99 more details in GTA 6. It covers gameplay secrets, Easter eggs and some standout animations. Roundups like this are a good way to spot the fine touches you might have missed on your own. Treat it as a fan-and-media breakdown, not an official announcement from Rockstar.\n\nWhich tiny detail has impressed you most so far?\n\nSource: IGN\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTAOnline #EasterEggs #GamingNews #HiddenDetails",
+      "alt_text": "News graphic with the headline about IGN's roundup of another 99 details in GTA 6, including gameplay secrets, Easter eggs and animations.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_06.jpg",
+      "text_message_id": 1162
+    },
+    "5e0d67f220": {
+      "id": "5e0d67f220",
+      "created": 1796483380.0991585,
+      "headline": "Stephen Root says he recorded 15,000 lines for GTA 6's Brian",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483376/gta-bot/5e0d67f220-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483376/gta-bot/5e0d67f220-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483377/gta-bot/5e0d67f220-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483378/gta-bot/5e0d67f220-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483378/gta-bot/5e0d67f220-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483379/gta-bot/5e0d67f220-4.jpg"
+      ],
+      "full_caption": "15,000 lines for ONE character? 🎙️\n\nEmmy winner Stephen Root, the voice behind Brian Heder, says he recorded around that many lines of dialogue for GTA 6. He explained that Rockstar needed lots of variations to cover the different ways players can interact with him, from sharing a drink to brushing him off. Root also says he hasn't played the game yet, but plans to once his media tour wraps up.\n\nWhich GTA 6 character has impressed you most so far?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAuto #RockstarGames #Leonida #StephenRoot #BrianHeder #GamingNews #VoiceActing #OpenWorld",
+      "alt_text": "Graphic with the headline that actor Stephen Root recorded 15,000 voice lines for the GTA 6 character Brian Heder.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "A huge recording workload",
+          "text": "Stephen Root, who plays Brian Heder in GTA 6, says he recorded around 15,000 lines of dialogue for the game. He shared the figure during a chat on the Today Show."
+        },
+        {
+          "title": "Why so many lines?",
+          "text": "Root says the game needs many versions of each scene. You might have a drink with Brian at the bar, or tell him you'll see him another day, and each choice needs its own dialogue."
+        },
+        {
+          "title": "Who is Brian Heder?",
+          "text": "Brian is a small-time drug pusher and landlord who appears again in later chapters. Root joked that he got the part thanks to type-casting."
+        },
+        {
+          "title": "Root hasn't played it yet",
+          "text": "Root says he hasn't played GTA 6 yet, but plans to try it with his child after his media tour. He also called it very weird that you can phone yourself in the game."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
+      "text_message_id": 1168
     }
   },
   "queue": [],
@@ -4195,13 +4269,13 @@
     1796450952.3242402,
     1796476133.940614,
     1796476144.2928088,
-    1796479733.2431564
+    1796479733.2431564,
+    1796483360.3144658,
+    1796483381.992813
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_19.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Jason_Duval_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996642/Vice_City_27.jpg",
@@ -4229,6 +4303,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996708/Raul_Bautista_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg"
   ]
 }
