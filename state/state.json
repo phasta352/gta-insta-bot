@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796497714.052499,
+  "last_scout": 1796501320.6097054,
   "seen": {
     "1bc1faa60ebf5a94": 1795327732.1656775,
     "bc9b24208ad867b1": 1795327732.1656775,
@@ -3134,7 +3134,13 @@
     "96ac695d408dcb98": 1796497723.2081902,
     "cb9317cbc7cf661b": 1796497723.2081902,
     "9d00e0f5dccd3afe": 1796497723.2081902,
-    "5a4c4c4823658f46": 1796497723.2081902
+    "5a4c4c4823658f46": 1796497723.2081902,
+    "72b50f3d9d82c89c": 1796501328.2013175,
+    "0c73c5c9938d09cc": 1796501328.2013175,
+    "245da79a865f1506": 1796501328.2013175,
+    "3bc26965212ccee1": 1796501328.2013175,
+    "433c0de1797bb31f": 1796501328.2013175,
+    "d18c19f166162502": 1796501328.2013175
   },
   "drafts": {
     "e5721839ee": {
@@ -3349,6 +3355,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
       "text_message_id": 1172
+    },
+    "73379bb3eb": {
+      "id": "73379bb3eb",
+      "created": 1796501338.7668529,
+      "headline": "Kojima shows off special GTA 6 PS5 Pro from Rockstar",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZGlrZl93RXdwWUJOZ2syR2E0QWF6MjlNZ2tVc1NpLUVVLUFReDhUS3VDMnlSc0dOTlhPVVNveVBLN0w4YWYtQUdsX1doVVk2QW84My1vX2ExbjRpSGNhbXBCQUlnVjZCVkZFTDhRX01EU1NURHFNSlMxMkdBeW5uSUpTemRLYkFvM0plNWVHRVVVQWZnT25sMXJvTzFIcFhDeWc?oc=5",
+      "source": "ComicBook.com",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796501338/gta-bot/73379bb3eb-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796501338/gta-bot/73379bb3eb-0.jpg"
+      ],
+      "full_caption": "Rockstar sent Hideo Kojima a very special gift. 🎮\n\nAccording to ComicBook.com, the Metal Gear and Death Stranding creator has shared a special GTA 6 PS5 Pro that Rockstar Games gave him. Only the headline of the report was available to us, so details about the console's design and how it was made are still unclear. We'll update you if more comes to light.\n\nWould you want a GTA 6 PS5 Pro of your own?\n\nSource: ComicBook.com\n\n#GTA6 #GTAVI #RockstarGames #HideoKojima #PS5Pro #PlayStation #Leonida #GamingNews #GrandTheftAutoVI",
+      "alt_text": "News graphic with the headline about Hideo Kojima sharing a special GTA 6 PS5 Pro gifted by Rockstar Games.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
+      "text_message_id": 1174
     }
   },
   "queue": [],
@@ -4174,7 +4199,6 @@
     }
   ],
   "drafts_sent": [
-    1796326810.1866975,
     1796364554.7979712,
     1796368140.9430633,
     1796368152.2256138,
@@ -4198,13 +4222,12 @@
     1796483360.3144658,
     1796483381.992813,
     1796494140.7236984,
-    1796497735.860703
+    1796497735.860703,
+    1796501341.1223629
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996642/Vice_City_27.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996600/Ambrosia_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996677/Jason_Duval_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg",
@@ -4232,6 +4255,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg"
   ]
 }
