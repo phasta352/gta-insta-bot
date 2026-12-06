@@ -3075,65 +3075,6 @@
     "8acda7073f6409e6": 1796569733.6086557
   },
   "drafts": {
-    "53c478eec8": {
-      "id": "53c478eec8",
-      "created": 1796483358.7262123,
-      "headline": "IGN Rounds Up Another 99 Details Hidden in GTA 6",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vRGdMMm5PX3A2blo5VkRkQ0hMQTdjQ1hhUENpTXo3Rk5nanJLeDBoYlVnaDhfaHF5UzZqZjVGNW82VVpUbExIaEhSV3ViaGVkSkV5Z2k3dUVZQXo4S2VZODFqdVJnZTZLTzhGUndxRktIU1o2VHc?oc=5",
-      "source": "IGN",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483358/gta-bot/53c478eec8-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483358/gta-bot/53c478eec8-0.jpg"
-      ],
-      "full_caption": "Another 99 details, and IGN has gone looking for the small stuff. 🔍\n\nIGN has published a new roundup of 99 more details in GTA 6. It covers gameplay secrets, Easter eggs and some standout animations. Roundups like this are a good way to spot the fine touches you might have missed on your own. Treat it as a fan-and-media breakdown, not an official announcement from Rockstar.\n\nWhich tiny detail has impressed you most so far?\n\nSource: IGN\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTAOnline #EasterEggs #GamingNews #HiddenDetails",
-      "alt_text": "News graphic with the headline about IGN's roundup of another 99 details in GTA 6, including gameplay secrets, Easter eggs and animations.",
-      "score": 8,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_06.jpg",
-      "text_message_id": 1162
-    },
-    "5e0d67f220": {
-      "id": "5e0d67f220",
-      "created": 1796483380.0991585,
-      "headline": "Stephen Root says he recorded 15,000 lines for GTA 6's Brian",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/emmy-winning-gta-6-actor-stephen-root-says-he-recorded-15-000-voice-lines-for-brian-its-very-weird/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483376/gta-bot/5e0d67f220-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483376/gta-bot/5e0d67f220-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483377/gta-bot/5e0d67f220-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483378/gta-bot/5e0d67f220-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483378/gta-bot/5e0d67f220-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796483379/gta-bot/5e0d67f220-4.jpg"
-      ],
-      "full_caption": "15,000 lines for ONE character? 🎙️\n\nEmmy winner Stephen Root, the voice behind Brian Heder, says he recorded around that many lines of dialogue for GTA 6. He explained that Rockstar needed lots of variations to cover the different ways players can interact with him, from sharing a drink to brushing him off. Root also says he hasn't played the game yet, but plans to once his media tour wraps up.\n\nWhich GTA 6 character has impressed you most so far?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAuto #RockstarGames #Leonida #StephenRoot #BrianHeder #GamingNews #VoiceActing #OpenWorld",
-      "alt_text": "Graphic with the headline that actor Stephen Root recorded 15,000 voice lines for the GTA 6 character Brian Heder.",
-      "score": 6,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "A huge recording workload",
-          "text": "Stephen Root, who plays Brian Heder in GTA 6, says he recorded around 15,000 lines of dialogue for the game. He shared the figure during a chat on the Today Show."
-        },
-        {
-          "title": "Why so many lines?",
-          "text": "Root says the game needs many versions of each scene. You might have a drink with Brian at the bar, or tell him you'll see him another day, and each choice needs its own dialogue."
-        },
-        {
-          "title": "Who is Brian Heder?",
-          "text": "Brian is a small-time drug pusher and landlord who appears again in later chapters. Root joked that he got the part thanks to type-casting."
-        },
-        {
-          "title": "Root hasn't played it yet",
-          "text": "Root says he hasn't played GTA 6 yet, but plans to try it with his child after his media tour. He also called it very weird that you can phone yourself in the game."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
-      "text_message_id": 1168
-    },
     "9545386f0a": {
       "id": "9545386f0a",
       "created": 1796494139.0050328,
@@ -4150,8 +4091,6 @@
     }
   ],
   "drafts_sent": [
-    1796396985.2859392,
-    1796397005.0880926,
     1796400617.062346,
     1796400633.8192353,
     1796405935.4964416,
