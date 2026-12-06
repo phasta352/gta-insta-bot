@@ -2,21 +2,8 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796544511.944568,
+  "last_scout": 1796548117.496226,
   "seen": {
-    "279f830fc4737d2f": 1795338285.182064,
-    "b225bda503446858": 1795338285.182064,
-    "30c565724982ce38": 1795338285.182064,
-    "d4be5d7e85dd397f": 1795338285.182064,
-    "e8bd0de1bf467510": 1795338285.182064,
-    "981a2b91bfeb1760": 1795338285.182064,
-    "46f71567afa88357": 1795338285.182064,
-    "a942330b22a78f12": 1795338285.182064,
-    "d214794b7dd47322": 1795338285.182064,
-    "c166e8bb24a82b44": 1795338285.182064,
-    "4b3cce127d9716c7": 1795338285.182064,
-    "b444fba726074765": 1795338285.182064,
-    "dcb2bbacfa0746c4": 1795338285.182064,
     "b41f1df0e6b17693": 1795342128.1777344,
     "9730f090335db53e": 1795342128.1777344,
     "815edbc37a8fb88d": 1795342128.1777344,
@@ -3064,7 +3051,10 @@
     "8b55e810d0242d5a": 1796544519.6433933,
     "c50a887aea084bc2": 1796544519.6433933,
     "ba859357126ae661": 1796544519.6433933,
-    "ae570f84acc6ba23": 1796544519.6433933
+    "ae570f84acc6ba23": 1796544519.6433933,
+    "6966485118c17bbb": 1796548122.521558,
+    "b9ddc19caf04fd5a": 1796548122.521558,
+    "7c7b13c51b964778": 1796548122.521558
   },
   "drafts": {
     "92e8836302": {
@@ -3277,6 +3267,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
       "text_message_id": 1178
+    },
+    "2b1ee56ea7": {
+      "id": "2b1ee56ea7",
+      "created": 1796548132.0038557,
+      "headline": "GTA Online Gets a Kei Truck",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBSWhsOFJWLWNJMTBIZmNGVnoyYy1VY2dkRVpVMVUzSk9xdVVfLUxEUXRkYWVRblBleE0zSFMzQXFQM21DX1kzUGEzUF9JYWZ6ZlYtMkZ0ZjhWQUh4Qmp2YnFmaTNpeWc0WndrWWpndDlyb1B3N3hBZ3BpbXREUUE?oc=5",
+      "source": "Motor1.com",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796548131/gta-bot/2b1ee56ea7-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796548131/gta-bot/2b1ee56ea7-0.jpg"
+      ],
+      "full_caption": "A tiny truck just joined the GTA Online garage. 🛻\n\nMotor1 reports that GTA Online now has a kei truck, the small, boxy utility vehicle style known from Japan. Details like the name, price and how to get it weren't in the report we saw, so check in-game and Rockstar's channels before you start saving cash.\n\nWould you actually use a kei truck for work, or is it just for show?\n\nSource: Motor1.com\n\n#GTAOnline #GTA #GTAVI #RockstarGames #GTAOnlineUpdate #KeiTruck #GTAVehicles #GTACommunity #LeonidaDaily",
+      "alt_text": "Graphic with the headline 'GTA Online Gets a Kei Truck' announcing a new small utility vehicle in GTA Online.",
+      "score": 8,
+      "reel_url": null,
+      "category": "GTA ONLINE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
+      "text_message_id": 1180
     }
   },
   "queue": [],
@@ -4125,12 +4134,12 @@
     1796497735.860703,
     1796501341.1223629,
     1796537339.8558924,
-    1796544551.5722337
+    1796544551.5722337,
+    1796548132.9893208
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Boobie_Ike_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_03.jpg",
@@ -4159,6 +4168,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg"
   ]
 }
