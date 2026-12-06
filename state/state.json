@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796573303.5592766,
+  "last_scout": 1796576923.1949313,
   "seen": {
     "77f50be986f0b3fe": 1795373033.2046363,
     "ebd82bc45a5e6ce7": 1795373033.2046363,
@@ -3083,7 +3083,15 @@
     "52d34a12b2cc5bee": 1796573311.6746597,
     "1fcc1c6827bbb52b": 1796573311.6746597,
     "202a06b9c697b5df": 1796573311.6746597,
-    "3aa9ec52e8544973": 1796573311.6746597
+    "3aa9ec52e8544973": 1796573311.6746597,
+    "68f17fb965e65c87": 1796576930.8372276,
+    "777ec6a4316648b2": 1796576930.8372276,
+    "ecbf6f000fd07847": 1796576930.8372276,
+    "1e4fa40e8b5e548d": 1796576930.8372276,
+    "7d499bada61fe9c3": 1796576930.8372276,
+    "5ff03496e4f14a6b": 1796576930.8372276,
+    "ada33a3c152a897b": 1796576930.8372276,
+    "c9915259c781aa44": 1796576930.8372276
   },
   "drafts": {
     "9545386f0a": {
@@ -3277,6 +3285,44 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/DreQuan_Priest_01.jpg",
       "text_message_id": 1190
+    },
+    "a577d271d8": {
+      "id": "a577d271d8",
+      "created": 1796576946.8103259,
+      "headline": "GTA 6 Animators Needed New Techniques for Varied Body Types",
+      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxON3RoMk9rVDJtN3pub3Vybi1FODFLVndEa0xyWENOdngzVzFLU0I0TmtpdE85dmR3UVA0MnNOTDVQLUhUSTRodHlLUmhwcHFuNkVuanRtbE5TVVRqN1VVYndZdXRSVEJiTTkwUVhwTHQ1Q0s2T2J5b1VCbVpSUUNIQlZyOGQwb25fS1NoZFVjZXJsaV9UeUZSVU41VUxWdXdRZkNtMzJESHAwWTA1NTBScjNMZ0k3SmduTTZpNHVfMFhaWklvd1ZaLTVQTWNLbjRERUNHR2VQM1pCOXZ5MThBRmoxRUpmQkI1LVN4R3lMRU40MzhSTTFCZEtIb0dKQU95SUVTTE5sRlpmUGxXZ0J1N3h2cWcwUzZ6UTNVSHFfdl9MeVVFSW9vZE5sTDJWVmRHbzBmWnozT0FQa19IY3ViUmdaYzNZNjRqNHFENHZaVmFLZ0J5cElPWDdR?oc=5",
+      "source": "TechRadar",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796576945/gta-bot/a577d271d8-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796576945/gta-bot/a577d271d8-0.jpg"
+      ],
+      "full_caption": "GTA 6 characters won't all be built the same, and that apparently changed how the animation work gets done. 🎬\n\nPer TechRadar's headline, Rockstar's plan for different character sizes and body types meant animators had to use new techniques instead of a traditional approach. A developer also says the team had to grow a dedicated group to oversee the implementation.\n\nWe only have the headline so far, so there are no details yet on exactly how it works in-game.\n\nHow much do you want to see different body types make a difference in Leonida?\n\nSource: TechRadar\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTANews #GameDev #Animation #GamingNews #VideoGames",
+      "alt_text": "News graphic reading that GTA 6 animators needed new techniques to handle varying character sizes and body types.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
+      "text_message_id": 1192
+    },
+    "d88e787842": {
+      "id": "d88e787842",
+      "created": 1796576959.1638963,
+      "headline": "GTA 6 actor kept the secret from his own son for years",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdWJETVZKNXBnMm40Mk9WLU5ONURMLW1Ia09kWlJzXzN0Y3MtVnpaUHduSTNYdHZ5NnNPcGZ2cHRsZEMwRHpBblQ4RnBYSHFGaVVfb1ZPMW5uMVVreTNsajc3eS1GYXd3STg0dlJhdFBtam84T2FVYVJjZTNjQWN4MmphOG5PWnlyU2JnLVVhMG05UDc4czctX0U3NXViU1NfZXJ5Q1llQjRuRndvUXkyWFNFaHNvQTFkZ1Nhc3BGd0JvOHNaR3U3bkFRUzJQZkdjMklQaWRIYmYtWVJaUUhCQm1RU0pzSTRhSkFCVUxSRVIzd0k0QlU5WkcxRlVQcWhMNFA0OHloQjh3aUVhTFBDSW1wSElBSDVZRHFzSkRsU3RJN2ZVWXfSAboCQVVfeXFMUGNhajliZExpOTN2ZUlfT3JWU1RSaXFFcUJSUzN0YTlUUUFEZ0RzcDZScWNsVmRJR29iUi1VYzJBMXJZV0tnWGRub2pFX3dOWUs0azNpTTdPUnNmOWpLRDFQNl9VT2oxM0lxYnBzZnJrdmpIS3pFRUFkM3U1VVA4WHFtbndGamI5OVhmXzRrUXluWTJJbURrVWtDUzVVV2lIUlhmWG5wODN4WXpjanh0aWFvTVRCWU5UMnNRXzRCdHVzOFZLVXctTHNwcVpqWVFiUGx1UzR1SDZRSDkwcjlGaUJXQkF3SndveVJoVWpySUxEZlhhLU83MnljT0R0a3lLVjRDWkNyMXI5djFNeW96MXYzZDN0VFBubi1UeEJMR1FLY1AweFotQWpqSjVWNkN3RGp3aWpvT05URHc?oc=5",
+      "source": "Diario AS",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796576958/gta-bot/d88e787842-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796576958/gta-bot/d88e787842-0.jpg"
+      ],
+      "full_caption": "Keeping a GTA 6 secret from your own family? That's next-level NDA discipline. 🤫\n\nAccording to Diario AS, an actor who worked on the game for years couldn't tell his son about it, and he filmed the moment his son found out. It's a small human story from behind the scenes of one of the most secretive projects in gaming.\n\nThe report doesn't give more detail here, so treat this as a feel-good community story rather than a game update.\n\nWould you have been able to keep a secret like that for years?\n\nSource: Diario AS\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTAOnline #GamingNews #VideoGames #GTACommunity #BehindTheScenes",
+      "alt_text": "Graphic with the headline about a GTA 6 actor who kept his work on the game secret from his son for years.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_05.jpg",
+      "text_message_id": 1194
     }
   },
   "queue": [],
@@ -4119,13 +4165,13 @@
     1796548132.9893208,
     1796558936.2644584,
     1796562539.4555955,
-    1796566167.0408154
+    1796566167.0408154,
+    1796576949.5893304,
+    1796576962.0018198
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996648/Vice_City_24.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996742/Jason_and_Lucia_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg",
@@ -4153,6 +4199,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/DreQuan_Priest_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/DreQuan_Priest_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_05.jpg"
   ]
 }
