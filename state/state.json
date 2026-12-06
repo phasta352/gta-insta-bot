@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796558912.3006446,
+  "last_scout": 1796562516.257246,
   "seen": {
     "77f50be986f0b3fe": 1795373033.2046363,
     "ebd82bc45a5e6ce7": 1795373033.2046363,
@@ -3045,7 +3045,17 @@
     "2082ed578049720d": 1796558919.4790263,
     "6f5099c5dae591e7": 1796558919.4790263,
     "604cc3c1d4a3e7d4": 1796558919.4790263,
-    "373d7015781cbd3a": 1796558919.4790263
+    "373d7015781cbd3a": 1796558919.4790263,
+    "c6ce631e20f75083": 1796562526.310315,
+    "1fa7326d8ae57fdc": 1796562526.310315,
+    "63e95a88d2f619e9": 1796562526.310315,
+    "b41ef066fa43e7ef": 1796562526.310315,
+    "73df3f114283d3ae": 1796562526.310315,
+    "561972c031fcb88a": 1796562526.310315,
+    "e270c081bd1b4a6a": 1796562526.310315,
+    "400f5e03a1e274d6": 1796562526.310315,
+    "b54b4a2e865c305b": 1796562526.310315,
+    "9c5d2215d82b067e": 1796562526.310315
   },
   "drafts": {
     "92e8836302": {
@@ -3296,6 +3306,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
       "text_message_id": 1182
+    },
+    "88af2c6334": {
+      "id": "88af2c6334",
+      "created": 1796562538.032784,
+      "headline": "Taiwan flag in GTA 6 auto shop stirs debate in China",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNUDc3Q05adVowNEg4dEVrd2gzeVd3bzVhMGtQQlRROUg3TjNhTFFzYkhpbDBTZngySmdVd1ZfaWREeFM5RWpDNmNoWG9XZnZlMkVQR2lHY1IyVkgzUG5aYUVySnJsVUlyYkJPYmo5TDhKcEMxaTBnUlhkd1cwR1NqaGc1TVdtLVRTYnRtVmNqYVY4TEo3dWZMbHJ4SWk4UUVoR3dKR0VsZXdJMDNkUjhlU3M0WnJPWDk2VjZQOFBHOGtmNDlaR29EaFI1MExvdFZnOG9EX0x4bW5teWF0NVVmVFpQWVQ5bzlpbmRqQ2lxM1Fjam9jVW9IV2xqWUt4Qks3SUYtOG5hUXJaRzhIQVpfMUhXZy03clF1dXNETkdZbHRBZmpBVGJTTnBhdw?oc=5",
+      "source": "Tom's Hardware",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796562537/gta-bot/88af2c6334-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796562537/gta-bot/88af2c6334-0.jpg"
+      ],
+      "full_caption": "A small background detail in GTA VI is getting big attention. 🇹🇼\n\nAccording to Tom's Hardware, a Taiwan flag spotted in an in-game auto shop has angered some Chinese gamers. State media outlet Global Times has also criticized the game, even though the headline notes it is illegal to buy or play in China.\n\nRockstar hasn't been quoted in the material we have, so treat this as a report on the reaction, not an official statement.\n\nDo you think the world details in GTA VI will keep sparking debates like this? 👀\n\nSource: Tom's Hardware\n\n#GTAVI #GTA6 #RockstarGames #LeonidaDaily #GTANews #ViceCity #Leonida #GamingNews #VideoGames #GTACommunity",
+      "alt_text": "News graphic with the headline about a Taiwan flag in a GTA 6 auto shop sparking debate among Chinese gamers.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
+      "text_message_id": 1184
     }
   },
   "queue": [],
@@ -4121,7 +4150,6 @@
     }
   ],
   "drafts_sent": [
-    1796389732.0848637,
     1796389754.3703759,
     1796393380.606379,
     1796396985.2859392,
@@ -4143,12 +4171,12 @@
     1796537339.8558924,
     1796544551.5722337,
     1796548132.9893208,
-    1796558936.2644584
+    1796558936.2644584,
+    1796562539.4555955
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Boobie_Ike_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
@@ -4177,6 +4205,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg"
   ]
 }
