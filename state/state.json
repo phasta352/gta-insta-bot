@@ -2,19 +2,8 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796540923.388028,
+  "last_scout": 1796544511.944568,
   "seen": {
-    "5a72374e87211345": 1795334919.2493331,
-    "4bef9adbaaaf57e2": 1795334919.2493331,
-    "855c09e7e4a66f37": 1795334919.2493331,
-    "8241faf16ea7f99e": 1795334919.2493331,
-    "a6df21d4f7d5a1b9": 1795334919.2493331,
-    "3f086965f56cea7e": 1795334919.2493331,
-    "1beadce25a879339": 1795334919.2493331,
-    "7f4dc2a1c585eb64": 1795334919.2493331,
-    "4c6b4dd63508813a": 1795334919.2493331,
-    "26ed0ed885c71260": 1795334919.2493331,
-    "205f68e3f48155b8": 1795334919.2493331,
     "279f830fc4737d2f": 1795338285.182064,
     "b225bda503446858": 1795338285.182064,
     "30c565724982ce38": 1795338285.182064,
@@ -3067,7 +3056,15 @@
     "276045c337c79831": 1796540929.956864,
     "fdf682a868cd2b70": 1796540929.956864,
     "7413cb246ad87d95": 1796540929.956864,
-    "0e777e82ef16b06c": 1796540929.956864
+    "0e777e82ef16b06c": 1796540929.956864,
+    "f8913556e3a4581e": 1796544519.6433933,
+    "514c0bf9b65f91d5": 1796544519.6433933,
+    "a153b734db642298": 1796544519.6433933,
+    "cf0e5d0038143091": 1796544519.6433933,
+    "8b55e810d0242d5a": 1796544519.6433933,
+    "c50a887aea084bc2": 1796544519.6433933,
+    "ba859357126ae661": 1796544519.6433933,
+    "ae570f84acc6ba23": 1796544519.6433933
   },
   "drafts": {
     "92e8836302": {
@@ -3261,6 +3258,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
       "text_message_id": 1176
+    },
+    "5b92b03a32": {
+      "id": "5b92b03a32",
+      "created": 1796544550.4908774,
+      "headline": "GTA 6 Writer Explains Why Side Characters Need Real Depth",
+      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQbnVUXzNOTndydkFiNG51TV9wWFRTdnMyUmxzVGN3RTkzNkdpRElnR19XeU5OZ1NoOWNnb3hDUlpQdU8tWlZtd2M4U2ZNd29aSkpvN3BBSV9oNVo0a2FvMnNqOENFQTVpZzVuZWdnaUdiOE1UTVphWk9BOGdHVUFXNzh1TEhqUVE3ZXREdTY3V2Z6YThRRERPVDJ6VXJlT0pUNWhPSVF1YWloTDI1ZXZaOE9KTmo2dWhFQ2N5N1VHZzN2N2hQSkk0bEMxc3BOZVJ5aHRfcUdCM3ZyMEtHQkpqWjZIb3BjYWJuaGJFTG9EUlZ3MU5Ra0FyODJBOXBjeF9jaXBieEhlLXVGSjBROFBRX1lSS1lkejZtbFhvOHFBTXRPTlY5SXNEaVRNTmIyYTV0b2N0endMaVhXQTd5SlBndERoZE14ZjlsejF3?oc=5",
+      "source": "TechRadar",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796544549/gta-bot/5b92b03a32-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796544549/gta-bot/5b92b03a32-0.jpg"
+      ],
+      "full_caption": "A GTA 6 writer is talking about the people on the edges of the story. 🎭\n\nAccording to TechRadar, the writer explained why secondary characters had to be written with real depth. They have to hold the player's attention in a world that keeps pushing forward, alongside a storyline that feels urgent.\n\nIt's a small peek at how Rockstar approaches the writing in Leonida, with no story details given away.\n\nWhich side character from any GTA game has stuck with you the most?\n\nSource: TechRadar\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTANews #GTACommunity #Gaming #GamingNews",
+      "alt_text": "News graphic with the headline about a GTA 6 writer explaining why side characters need real depth, under The Leonida Daily branding.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
+      "text_message_id": 1178
     }
   },
   "queue": [],
@@ -4108,12 +4124,12 @@
     1796494140.7236984,
     1796497735.860703,
     1796501341.1223629,
-    1796537339.8558924
+    1796537339.8558924,
+    1796544551.5722337
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996681/Jason_Duval_10.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Boobie_Ike_04.jpg",
@@ -4142,6 +4158,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg"
   ]
 }
