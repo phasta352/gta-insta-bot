@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796562516.257246,
+  "last_scout": 1796566140.7145507,
   "seen": {
     "77f50be986f0b3fe": 1795373033.2046363,
     "ebd82bc45a5e6ce7": 1795373033.2046363,
@@ -3055,28 +3055,15 @@
     "e270c081bd1b4a6a": 1796562526.310315,
     "400f5e03a1e274d6": 1796562526.310315,
     "b54b4a2e865c305b": 1796562526.310315,
-    "9c5d2215d82b067e": 1796562526.310315
+    "9c5d2215d82b067e": 1796562526.310315,
+    "508c7234a0575f53": 1796566147.6059191,
+    "1a5b4583967804b0": 1796566147.6059191,
+    "9ad80a83159e5133": 1796566147.6059191,
+    "9653632e9694ad63": 1796566147.6059191,
+    "89d5cded56d6bc12": 1796566147.6059191,
+    "9f0d65b51217a5fc": 1796566147.6059191
   },
   "drafts": {
-    "b1f4f115f0": {
-      "id": "b1f4f115f0",
-      "created": 1796479731.8105285,
-      "headline": "GTA Online's MonstroCiti Is Free From December 17 to January 6",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93NHRjZ09ObnJBRjFNbEZZOEJta2pZMDlmN1NyZDM1VGpnTmtiQUw4aVJIQjNzWVF2RkZGOEVwUFM5akNzd0JNVTZwM3dVdG1fTVVsV0RsZ244QTNWZ0JoekRJOUR6QTg?oc=5",
-      "source": "jeu.video",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796479731/gta-bot/b1f4f115f0-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796479731/gta-bot/b1f4f115f0-0.jpg"
-      ],
-      "full_caption": "Free stuff alert in Los Santos! 🎁\n\nGTA Online's MonstroCiti is free from December 17 through January 6. That gives you a few weeks to grab it without spending anything, so mark your calendar.\n\nCheck the details in-game or on Rockstar's Newswire before the window closes.\n\nAre you jumping in on day one, or waiting until the holidays? 👀\n\nSource: jeu.video\n\n#GTAOnline #GTA #GTAVI #RockstarGames #MonstroCiti #GTAOnlineEvents #FreeStuff #GTAcommunity #Gaming #LosSantos",
-      "alt_text": "News graphic announcing that GTA Online's MonstroCiti is free from December 17 to January 6.",
-      "score": 6,
-      "reel_url": null,
-      "category": "GTA ONLINE",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
-      "text_message_id": 1160
-    },
     "53c478eec8": {
       "id": "53c478eec8",
       "created": 1796483358.7262123,
@@ -3287,6 +3274,46 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
       "text_message_id": 1184
+    },
+    "991fcf9b60": {
+      "id": "991fcf9b60",
+      "created": 1796566164.7269185,
+      "headline": "Rockstar: GTA 6 is still a power fantasy, with a twist",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566160/gta-bot/991fcf9b60-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566160/gta-bot/991fcf9b60-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566161/gta-bot/991fcf9b60-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566162/gta-bot/991fcf9b60-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566163/gta-bot/991fcf9b60-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566164/gta-bot/991fcf9b60-4.jpg"
+      ],
+      "full_caption": "GTA 6 is still a power fantasy, but Rockstar wants to add a little friction. 🎮\n\nIn a Washington Post interview, Rockstar North's Rob Nelson said the team asked what happens if players get an objective bigger than themselves. The writer says the focus was on lasting stakes that make you root for the leads.\n\nDo you want a GTA that tugs at your choices, or pure chaos and excess?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #JasonAndLucia #GTAOnline #GamingNews #VideoGames #OpenWorld",
+      "alt_text": "News graphic with the headline about Rockstar describing GTA 6 as a power fantasy with something extra, under The Leonida Daily branding.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "Still a power fantasy",
+          "text": "Rockstar still sees GTA 6 as an acquisitive power fantasy, like the crime sprees before it. The studio also wanted players to think beyond collecting fancier cars and more capable guns."
+        },
+        {
+          "title": "\"What if there's something else?\"",
+          "text": "Rob Nelson, Rockstar North studio head and co-lead, says a goal larger than yourself creates friction within the player. He asks how much you'd sacrifice for your characters and what they want."
+        },
+        {
+          "title": "Stakes that stick",
+          "text": "Writer Elizabeth Gauvery-Kern says the team built persistent, palpable stakes to ground the narrative and connect players to the characters. It is still very much GTA, she adds."
+        },
+        {
+          "title": "Why it matters",
+          "text": "GamesRadar+ says GTA 6 plays on this push and pull between excess and what the characters want. Gauvery-Kern hopes players feel the leads' determination and want them to make it."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/DreQuan_Priest_01.jpg",
+      "text_message_id": 1190
     }
   },
   "queue": [],
@@ -4133,12 +4160,12 @@
     1796544551.5722337,
     1796548132.9893208,
     1796558936.2644584,
-    1796562539.4555955
+    1796562539.4555955,
+    1796566167.0408154
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996648/Vice_City_24.jpg",
@@ -4167,6 +4194,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/DreQuan_Priest_01.jpg"
   ]
 }
