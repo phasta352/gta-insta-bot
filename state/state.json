@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796555327.302282,
+  "last_scout": 1796558912.3006446,
   "seen": {
     "77f50be986f0b3fe": 1795373033.2046363,
     "ebd82bc45a5e6ce7": 1795373033.2046363,
@@ -3037,7 +3037,15 @@
     "d5c21805dafb0ad4": 1796551717.732631,
     "449dcd318ff8df0f": 1796555333.93888,
     "f596e805783c3ccb": 1796555333.93888,
-    "18bb846f13401c3e": 1796555333.93888
+    "18bb846f13401c3e": 1796555333.93888,
+    "8b32113521adfc90": 1796558919.4790263,
+    "7e17efdb9fd6d049": 1796558919.4790263,
+    "1bd8a539f300eae1": 1796558919.4790263,
+    "e75c77804f62302b": 1796558919.4790263,
+    "2082ed578049720d": 1796558919.4790263,
+    "6f5099c5dae591e7": 1796558919.4790263,
+    "604cc3c1d4a3e7d4": 1796558919.4790263,
+    "373d7015781cbd3a": 1796558919.4790263
   },
   "drafts": {
     "92e8836302": {
@@ -3269,6 +3277,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
       "text_message_id": 1180
+    },
+    "5bca1f9bf3": {
+      "id": "5bca1f9bf3",
+      "created": 1796558935.0457845,
+      "headline": "GTA VI Holds Onto No.1 in Japan's Physical Chart",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01SU5HLTBOblZpUEJEdzBMRmstVGJBdlozZUpVN2oxWDlhMHBjNzhrTTQyMTlaUUxSYVRXVXpGQzlUTlhFUDB3?oc=5",
+      "source": "Digg",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796558934/gta-bot/5bca1f9bf3-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796558934/gta-bot/5bca1f9bf3-0.jpg"
+      ],
+      "full_caption": "GTA VI is still sitting on top in Japan. 👑\n\nA report says the game has kept its number one spot on Japan's physical software chart, edging out Zelda. Japan is traditionally a tough market for Western open-world games, so staying at the top is worth noting. We're waiting on the full chart details, so we won't guess at sales figures.\n\nAre you playing in Vice City or somewhere else in Leonida this week?\n\nSource: Digg\n\n#GTAVI #GTA6 #RockstarGames #Leonida #ViceCity #Japan #GamingNews #SalesCharts #Famitsu #VideoGames",
+      "alt_text": "Graphic with the headline 'GTA VI Holds Onto No.1 in Japan's Physical Chart' in The Leonida Daily's style.",
+      "score": 6,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
+      "text_message_id": 1182
     }
   },
   "queue": [],
@@ -4115,12 +4142,12 @@
     1796501341.1223629,
     1796537339.8558924,
     1796544551.5722337,
-    1796548132.9893208
+    1796548132.9893208,
+    1796558936.2644584
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Boobie_Ike_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
@@ -4149,6 +4176,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg"
   ]
 }
