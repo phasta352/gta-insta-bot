@@ -2,32 +2,8 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796656227.6611342,
+  "last_scout": 1796659818.6999638,
   "seen": {
-    "0755ac3e12d8bcf6": 1795450225.461001,
-    "c7f3cfb17a73eecb": 1795450225.461001,
-    "4ad5808487b19325": 1795450225.461001,
-    "3a4597340106efe7": 1795450225.461001,
-    "0de03d8af8dd27f2": 1795450225.461001,
-    "c70a42e6b81beb57": 1795450225.461001,
-    "60c01d5cd5e1885c": 1795450225.461001,
-    "7083e331ea61924a": 1795450225.461001,
-    "132b8cfebab8907a": 1795450225.461001,
-    "b498c212b5785bbb": 1795450225.461001,
-    "32208d5afd6650fa": 1795450225.461001,
-    "7fd8e94f19cf92b9": 1795450225.461001,
-    "99f063c79f77c4b2": 1795450225.461001,
-    "e333cc14415eadca": 1795450225.461001,
-    "9dbd293bf28b8a1b": 1795450225.461001,
-    "257b76bb1e52331d": 1795450225.461001,
-    "e634e7fc2842172d": 1795450225.461001,
-    "4a4d5a0928f7856e": 1795450225.461001,
-    "77ceca79f1a1a524": 1795450225.461001,
-    "b6981f22c9769e76": 1795450225.461001,
-    "fa5a079270914cca": 1795450225.461001,
-    "09f2c14b4aa86466": 1795450225.461001,
-    "aacf9762ab194573": 1795450225.461001,
-    "d3e34d35be1da03d": 1795450225.461001,
     "b95ba83b7c5faffd": 1795502326.6559682,
     "63435bc73ee85819": 1795502326.6559682,
     "b7691f2ddf4f5f4f": 1795502326.6559682,
@@ -2889,7 +2865,26 @@
     "bb967be2817b43f5": 1796656235.5168748,
     "beb3d5dddd233cc5": 1796656235.5168748,
     "3fcdb01a44efa35f": 1796656235.5168748,
-    "5f53a6b17ef86f21": 1796656235.5168748
+    "5f53a6b17ef86f21": 1796656235.5168748,
+    "7a0fb3c860977075": 1796659827.6032243,
+    "fe250728a5fabbf6": 1796659827.6032243,
+    "63ebb68880ec7e2c": 1796659827.6032243,
+    "632e7fed3aa262ab": 1796659827.6032243,
+    "83393f7226311791": 1796659827.6032243,
+    "cfef1e111c582ec9": 1796659827.6032243,
+    "c49d1e82104a289f": 1796659827.6032243,
+    "b7b748ea79e6e8e7": 1796659827.6032243,
+    "1f095c2c25eb9713": 1796659827.6032243,
+    "3d37fb8d3d631900": 1796659827.6032243,
+    "3624ef9b48acb20d": 1796659827.6032243,
+    "8a6a25684babaa4d": 1796659827.6032243,
+    "b90975b90b2a8afb": 1796659827.6032243,
+    "d60b325788655373": 1796659827.6032243,
+    "9f11f8eaf52a647a": 1796659827.6032243,
+    "bd96e7660cfa2660": 1796659827.6032243,
+    "24c0fa7b0898ad3a": 1796659827.6032243,
+    "4e88655d68589956": 1796659827.6032243,
+    "2a91526bf14ef7e5": 1796659827.6032243
   },
   "drafts": {
     "a577d271d8": {
@@ -3180,6 +3175,65 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
       "text_message_id": 1224
+    },
+    "207b1eedb8": {
+      "id": "207b1eedb8",
+      "created": 1796659837.6062086,
+      "headline": "GTA VI reportedly sells 58.5M units and grosses $5B",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdjZqaFl4ckZkWENmWmd1Q2R5d2dQc0YyRHRTbmNLOVBTanZ4ZVdqV2RpRkxTWERINEF3b0xwQjBLZGhlR3BuWFZXTDVZdk1zcnNHRS1mOUF6V3JIVVdDMG5BVkZVLUNwdEdHZ3FFbGRtczZKelo2MkVwRzVRcWJxQ2tlQWhxUXBMSHczS9IBkgFBVV95cUxPbU0xRHpQWVpIMGFqYjF6a0UyR2F2TTdHeFBqSXc5TklJUjlHWlBDT0VjZGxELWpGbldfS0RRNlFPeFpIdm5BSmx4OFRoY2dNS3ZFYWFSaHhBM3hpSWFpNENaNzJlaWJHa0VRYWE4Qk10Y0V0S2dybnJjV1Q0WlktRFdCSUF3VWlVWm1GNVBzNjBoZw?oc=5",
+      "source": "Wccftech",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659837/gta-bot/207b1eedb8-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659837/gta-bot/207b1eedb8-0.jpg"
+      ],
+      "full_caption": "58.5 million copies and $5 billion? That's the estimate making headlines. 💰\n\nAccording to GameDiscoverCo data reported by Wccftech, Grand Theft Auto VI has sold around 58.5 million units and grossed roughly $5 billion by the end of November. These are third-party figures, not an official Rockstar or Take-Two announcement, so treat them as estimates until the company shares its own numbers.\n\nIf the data holds up, it would put GTA VI among the biggest launches the games industry has seen.\n\nDo these numbers surprise you, or did you expect even more?\n\nSource: Wccftech\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTAOnline #GamingNews #VideoGameSales #GameDiscoverCo",
+      "alt_text": "Graphic with the headline that GTA VI has reportedly sold around 58.5 million units and grossed $5 billion, according to GameDiscoverCo data.",
+      "score": 9,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_11.jpg",
+      "text_message_id": 1226
+    },
+    "7e2eddc155": {
+      "id": "7e2eddc155",
+      "created": 1796659885.350155,
+      "headline": "Two bulletproof rides to grab in GTA 6 Leonida",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bulletproof-cars/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659850/gta-bot/7e2eddc155-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659851/gta-bot/7e2eddc155-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659852/gta-bot/7e2eddc155-4.jpg"
+      ],
+      "full_caption": "Want to shrug off a hail of bullets in Leonida? 🚗 GamesRadar+ tracked down two bulletproof cars: the Bravado Devil's Rope Gauntlet and the Buckingham Bourbon Windsor. Both are hidden in gang hideouts, and you can register each at a Pay 'N' Spray. Swipe for locations, prices and weak spots. Which one would you pick for your garage?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #ViceCity #RockstarGames #GTA6Guide #GTA6Tips #Gaming #BulletproofCars",
+      "alt_text": "Graphic with the headline about two bulletproof cars to find in GTA 6, the Devil's Rope Gauntlet and the Bourbon Windsor.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796659883/gta-bot/7e2eddc155-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Why go bulletproof?",
+          "text": "Driving through gunfire can wreck your engine or tires even if you survive. Bulletproof cars help, but they aren't invincible. Not even the Rhino tank stops every bullet."
+        },
+        {
+          "title": "Bravado Devil's Rope Gauntlet",
+          "text": "It's at the Final Chapter biker hideout in Ambrosia, in the Hog Stars garage behind Big Joe's Car Wash. It's fully bulletproof, tires included. Register it at the nearby Pay 'N' Spray for $8,500."
+        },
+        {
+          "title": "Buckingham Bourbon Windsor",
+          "text": "Find it in the Sound4Sound Studio gang hideout in the Stockyard area, north of Vice City. The body is bulletproof, but the soft top and tires aren't. Registering it costs $9,500."
+        },
+        {
+          "title": "Stay safer on the road",
+          "text": "Keep the windows closed and unequip sidearms so they don't open automatically when you aim. Watch your stats and use a Zombex if you start taking hits."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
+      "text_message_id": 1233
     }
   },
   "queue": [],
@@ -4026,15 +4080,13 @@
     1796645368.8184276,
     1796652608.8481348,
     1796656262.997251,
-    1796656287.187295
+    1796656287.187295,
+    1796659838.8249567,
+    1796659888.8398874
   ],
-  "feed_errors": {
-    "Google News: Grand Theft Auto VI": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Grand+Theft+Auto+VI+when%3A1d&hl=en-US&gl=US&ceid=US:en"
-  },
+  "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996708/Raul_Bautista_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
@@ -4062,6 +4114,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996734/Jason_and_Lucia_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_11.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg"
   ]
 }
