@@ -2938,44 +2938,6 @@
     "d00b6124f7580e3c": 1796672389.6011367
   },
   "drafts": {
-    "6e9d27e5c6": {
-      "id": "6e9d27e5c6",
-      "created": 1796587766.8253508,
-      "headline": "GTA VI: The Album Holds No. 1 on Billboard 200 for a Second Week",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDJ0ZHNyajJIdk0tbGhFX2RJX3RnU210WEp3ak13cnVZX1hVbEZqZDQyZ2FLV25FbG1jS3gyQVpnZmpxbTdaOFRkQzZlZ1hEaVkzWWVDM0pPc0pWNnRHbEdvRkVLYVQzZXhUME9fVzlUMFIwd25EX2g1Vkc3MEFBcFNjLXRYWXZ4NlludmplbWhzVmUtQWR4WEdNWVBTMlk0Z1Q3UlgwYnBuUUJCUnpDXw?oc=5",
-      "source": "Billboard",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796587765/gta-bot/6e9d27e5c6-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796587765/gta-bot/6e9d27e5c6-0.jpg"
-      ],
-      "full_caption": "Two weeks in, and it's still on top. 🎶\n\nBillboard reports that \"Grand Theft Auto VI: The Album\" has spent a second week at No. 1 on the Billboard 200. Back-to-back weeks at the summit show how much attention the GTA VI name draws, even in the music charts.\n\nWe'll add more details as they're confirmed.\n\nHave you given it a listen yet? Which track would you want on your in-game radio?\n\nSource: Billboard\n\n#GTAVI #GTA6 #GrandTheftAutoVI #Billboard200 #RockstarGames #LeonidaDaily #GTA #VideoGameMusic #Soundtrack #Leonida",
-      "alt_text": "Graphic with the headline that Grand Theft Auto VI: The Album has spent a second week at No. 1 on the Billboard 200 chart.",
-      "score": 7,
-      "reel_url": null,
-      "category": "RECORDS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_20.jpg",
-      "text_message_id": 1198
-    },
-    "352a142d0e": {
-      "id": "352a142d0e",
-      "created": 1796587779.7299294,
-      "headline": "GTA 6 Music Reportedly Heading to The Game Awards on Dec 10",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUTJDSE5CeDBlZzNNb1Q4RXdtb1kxNnplZ2d5aVBpM18xMzNjZFl2bkYzSmJQM3hXX2JvdkFzNmw0OTA0X1QwWEtVSS1nNzR3WTVWQkhOM1JVemd0ZUtUYnpEZ084NU41d1lfVzNCbEktSGVQQ05YemE3b24ya05Pd0JLMDktWTRpRTQ5M2tMSkhtYndmdGpxU1NtR3lKRW5O?oc=5",
-      "source": "GTA BOOM",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796587779/gta-bot/352a142d0e-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796587779/gta-bot/352a142d0e-0.jpg"
-      ],
-      "full_caption": "GTA 6 music is reportedly heading to The Game Awards stage. 🎶\n\nA report from GTA BOOM says the game's music will take over the show on December 10. We don't have details yet on what that means, whether it's a performance, a reveal or something else, so we're holding off on guessing until Rockstar or the show's organisers say more.\n\nWe'll update you as soon as there's anything official.\n\nWhat would you most like to hear from Leonida's soundtrack on a stage like that?\n\nSource: GTA BOOM\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #TheGameAwards #GTA #Leonida #GTA6Music #GamingNews #ViceCity",
-      "alt_text": "News graphic with the headline that GTA 6 music is reportedly coming to The Game Awards stage on December 10.",
-      "score": 7,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
-      "text_message_id": 1200
-    },
     "b5173741e3": {
       "id": "b5173741e3",
       "created": 1796627341.4275746,
@@ -4166,7 +4128,6 @@
     }
   ],
   "drafts_sent": [
-    1796501341.1223629,
     1796537339.8558924,
     1796544551.5722337,
     1796548132.9893208,
