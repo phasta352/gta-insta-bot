@@ -2,7 +2,7 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796659818.6999638,
+  "last_scout": 1796665361.1011393,
   "seen": {
     "b95ba83b7c5faffd": 1795502326.6559682,
     "63435bc73ee85819": 1795502326.6559682,
@@ -2884,47 +2884,32 @@
     "bd96e7660cfa2660": 1796659827.6032243,
     "24c0fa7b0898ad3a": 1796659827.6032243,
     "4e88655d68589956": 1796659827.6032243,
-    "2a91526bf14ef7e5": 1796659827.6032243
+    "2a91526bf14ef7e5": 1796659827.6032243,
+    "28c7fec508e8e78b": 1796665370.3032162,
+    "23036e00c2bac4bd": 1796665370.3032162,
+    "342b710af8519a8b": 1796665370.3032162,
+    "98906f48182f1940": 1796665370.3032162,
+    "3a01f165b65d1b93": 1796665370.3032162,
+    "47b1fa3b84b520bb": 1796665370.3032162,
+    "65eb327cbb0c6d3f": 1796665370.3032162,
+    "56a37af860dffc32": 1796665370.3032162,
+    "291b41f3a7006253": 1796665370.3032162,
+    "96f5830497ee18ff": 1796665370.3032162,
+    "9bdaf639ea068e3b": 1796665370.3032162,
+    "f605882c690e5f74": 1796665370.3032162,
+    "4eafa60144838d0e": 1796665370.3032162,
+    "ced63d9921815144": 1796665370.3032162,
+    "f09da2105997eb40": 1796665370.3032162,
+    "783ed8fcaaebbd0e": 1796665370.3032162,
+    "5dcbfc1c42621705": 1796665370.3032162,
+    "36de12c4a0880786": 1796665370.3032162,
+    "afd9e4dac18e1f31": 1796665370.3032162,
+    "444e3929bb6722f1": 1796665370.3032162,
+    "34e51e4640a0f13d": 1796665370.3032162,
+    "818e1ff6579a8224": 1796665370.3032162,
+    "117a2d831b7a9c72": 1796665370.3032162
   },
   "drafts": {
-    "a577d271d8": {
-      "id": "a577d271d8",
-      "created": 1796576946.8103259,
-      "headline": "GTA 6 Animators Needed New Techniques for Varied Body Types",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxON3RoMk9rVDJtN3pub3Vybi1FODFLVndEa0xyWENOdngzVzFLU0I0TmtpdE85dmR3UVA0MnNOTDVQLUhUSTRodHlLUmhwcHFuNkVuanRtbE5TVVRqN1VVYndZdXRSVEJiTTkwUVhwTHQ1Q0s2T2J5b1VCbVpSUUNIQlZyOGQwb25fS1NoZFVjZXJsaV9UeUZSVU41VUxWdXdRZkNtMzJESHAwWTA1NTBScjNMZ0k3SmduTTZpNHVfMFhaWklvd1ZaLTVQTWNLbjRERUNHR2VQM1pCOXZ5MThBRmoxRUpmQkI1LVN4R3lMRU40MzhSTTFCZEtIb0dKQU95SUVTTE5sRlpmUGxXZ0J1N3h2cWcwUzZ6UTNVSHFfdl9MeVVFSW9vZE5sTDJWVmRHbzBmWnozT0FQa19IY3ViUmdaYzNZNjRqNHFENHZaVmFLZ0J5cElPWDdR?oc=5",
-      "source": "TechRadar",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796576945/gta-bot/a577d271d8-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796576945/gta-bot/a577d271d8-0.jpg"
-      ],
-      "full_caption": "GTA 6 characters won't all be built the same, and that apparently changed how the animation work gets done. 🎬\n\nPer TechRadar's headline, Rockstar's plan for different character sizes and body types meant animators had to use new techniques instead of a traditional approach. A developer also says the team had to grow a dedicated group to oversee the implementation.\n\nWe only have the headline so far, so there are no details yet on exactly how it works in-game.\n\nHow much do you want to see different body types make a difference in Leonida?\n\nSource: TechRadar\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTANews #GameDev #Animation #GamingNews #VideoGames",
-      "alt_text": "News graphic reading that GTA 6 animators needed new techniques to handle varying character sizes and body types.",
-      "score": 6,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
-      "text_message_id": 1192
-    },
-    "d88e787842": {
-      "id": "d88e787842",
-      "created": 1796576959.1638963,
-      "headline": "GTA 6 actor kept the secret from his own son for years",
-      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOdWJETVZKNXBnMm40Mk9WLU5ONURMLW1Ia09kWlJzXzN0Y3MtVnpaUHduSTNYdHZ5NnNPcGZ2cHRsZEMwRHpBblQ4RnBYSHFGaVVfb1ZPMW5uMVVreTNsajc3eS1GYXd3STg0dlJhdFBtam84T2FVYVJjZTNjQWN4MmphOG5PWnlyU2JnLVVhMG05UDc4czctX0U3NXViU1NfZXJ5Q1llQjRuRndvUXkyWFNFaHNvQTFkZ1Nhc3BGd0JvOHNaR3U3bkFRUzJQZkdjMklQaWRIYmYtWVJaUUhCQm1RU0pzSTRhSkFCVUxSRVIzd0k0QlU5WkcxRlVQcWhMNFA0OHloQjh3aUVhTFBDSW1wSElBSDVZRHFzSkRsU3RJN2ZVWXfSAboCQVVfeXFMUGNhajliZExpOTN2ZUlfT3JWU1RSaXFFcUJSUzN0YTlUUUFEZ0RzcDZScWNsVmRJR29iUi1VYzJBMXJZV0tnWGRub2pFX3dOWUs0azNpTTdPUnNmOWpLRDFQNl9VT2oxM0lxYnBzZnJrdmpIS3pFRUFkM3U1VVA4WHFtbndGamI5OVhmXzRrUXluWTJJbURrVWtDUzVVV2lIUlhmWG5wODN4WXpjanh0aWFvTVRCWU5UMnNRXzRCdHVzOFZLVXctTHNwcVpqWVFiUGx1UzR1SDZRSDkwcjlGaUJXQkF3SndveVJoVWpySUxEZlhhLU83MnljT0R0a3lLVjRDWkNyMXI5djFNeW96MXYzZDN0VFBubi1UeEJMR1FLY1AweFotQWpqSjVWNkN3RGp3aWpvT05URHc?oc=5",
-      "source": "Diario AS",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796576958/gta-bot/d88e787842-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796576958/gta-bot/d88e787842-0.jpg"
-      ],
-      "full_caption": "Keeping a GTA 6 secret from your own family? That's next-level NDA discipline. 🤫\n\nAccording to Diario AS, an actor who worked on the game for years couldn't tell his son about it, and he filmed the moment his son found out. It's a small human story from behind the scenes of one of the most secretive projects in gaming.\n\nThe report doesn't give more detail here, so treat this as a feel-good community story rather than a game update.\n\nWould you have been able to keep a secret like that for years?\n\nSource: Diario AS\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTAOnline #GamingNews #VideoGames #GTACommunity #BehindTheScenes",
-      "alt_text": "Graphic with the headline about a GTA 6 actor who kept his work on the game secret from his son for years.",
-      "score": 5,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_05.jpg",
-      "text_message_id": 1194
-    },
     "9dee05b8e6": {
       "id": "9dee05b8e6",
       "created": 1796584137.1916673,
@@ -3234,6 +3219,65 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
       "text_message_id": 1233
+    },
+    "afdfa71a91": {
+      "id": "afdfa71a91",
+      "created": 1796665413.71529,
+      "headline": "Where to Hunt the Bravado Gauntlet Hellfire in GTA 6",
+      "url": "https://www.polygon.com/gta-6-bravado-gauntlet-hellfire-location-where-to-find-grand-theft-auto/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796665387/gta-bot/afdfa71a91-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796665387/gta-bot/afdfa71a91-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796665387/gta-bot/afdfa71a91-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796665388/gta-bot/afdfa71a91-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796665389/gta-bot/afdfa71a91-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796665390/gta-bot/afdfa71a91-4.jpg"
+      ],
+      "full_caption": "Randy wants a Bravado Gauntlet Hellfire, and he'll pay well for it. 🚗\n\nThe muscle car is rare, but you can improve your odds by knowing where to look. Scan any candidate with the WAiNK app to confirm it's the right car before you grab it. Not showing up? Come back at a different time of day.\n\nSwipe for the key tips.\n\nWhich car on Randy's list has been the hardest to track down?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #ViceCity #RockstarGames #GTA6Guide #GTA6Tips #GamingNews #BravadoGauntlet",
+      "alt_text": "Graphic with the headline about where to find the Bravado Gauntlet Hellfire car in GTA 6, with The Leonida Daily branding.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796665412/gta-bot/afdfa71a91-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Randy's Rare Request",
+          "text": "Randy will pay big money if you deliver a Bravado Gauntlet Hellfire. Like several cars on his list, it's elusive, so driving around hoping to spot one isn't the best plan."
+        },
+        {
+          "title": "Where to Look",
+          "text": "Polygon found three likely spawn spots. If none of them has one, check back at a different time of day, or cruise the roads around Capri, Ocean Beach and north Vice City."
+        },
+        {
+          "title": "Confirm With WAiNK",
+          "text": "Scan the car with the WAiNK app first to make sure it's the right vehicle before you take it to Randy."
+        },
+        {
+          "title": "The Hamlet Junkyard Tip",
+          "text": "After enough deliveries, Randy will point you to Nova Auto Junkyard in Hamlet and mark it on your map. The car only spawns there after that, and not if you've already delivered one."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
+      "text_message_id": 1240
+    },
+    "7260ad71fc": {
+      "id": "7260ad71fc",
+      "created": 1796665428.8979511,
+      "headline": "Rockstar Thanks Goodyear for the GTA 6 Vice City Blimp",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNazc1c1J6MTZ0eERxOEMteUpvcmthVFl5WEJHa3JyS3N4eEdHbTlQTFVXWGpfT3VRMGJMcXlTY2pfTzdCcVpBTFZhM2JIN2duM0tUZnZObW1HelJxMkpkZy15SVZZRmphVUZZaGhaWFh4amU3VWlSZ1RjdzNPU0xXQkd4WnZMMjRncV84?oc=5",
+      "source": "GTA BOOM",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796665428/gta-bot/7260ad71fc-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796665428/gta-bot/7260ad71fc-0.jpg"
+      ],
+      "full_caption": "Look up, Vice City: the blimp has a famous partner. 🎈\n\nRockstar has thanked Goodyear for helping bring the Vice City blimp in GTA 6 to life. It's a small detail, but it shows how much care goes into the look of the world.\n\nWe don't have the full details of the collaboration yet, so we'll update you if more comes out.\n\nWould you like more real-world brands in Leonida, or do you prefer fictional ones?\n\nSource: GTA BOOM\n\n#GTA6 #GTAVI #ViceCity #Leonida #RockstarGames #Goodyear #GrandTheftAutoVI #GTANews #Gaming #GTACommunity",
+      "alt_text": "News graphic about Rockstar Games thanking Goodyear for the blimp that appears in GTA 6's Vice City.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
+      "text_message_id": 1242
     }
   },
   "queue": [],
@@ -4082,13 +4126,13 @@
     1796656262.997251,
     1796656287.187295,
     1796659838.8249567,
-    1796659888.8398874
+    1796659888.8398874,
+    1796665419.0759177,
+    1796665430.7141004
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
@@ -4116,6 +4160,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_11.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg"
   ]
 }
