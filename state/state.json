@@ -2,22 +2,8 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796634526.7955055,
+  "last_scout": 1796638153.5153937,
   "seen": {
-    "d1d3dd3465201588": 1795428521.6943042,
-    "0f1091b6cd6ca22a": 1795428521.6943042,
-    "75c571b6dc93eccf": 1795428521.6943042,
-    "51523c7fbf157a1b": 1795428521.6943042,
-    "2899f8672bbb66e9": 1795428521.6943042,
-    "c8ac394928383527": 1795428521.6943042,
-    "dad8fd0dba09b043": 1795428521.6943042,
-    "951972887b856599": 1795428521.6943042,
-    "54065229cdf354b6": 1795428521.6943042,
-    "848f304cce142ac2": 1795428521.6943042,
-    "e7880505dcfa0564": 1795428521.6943042,
-    "49d62c9b248188e5": 1795428521.6943042,
-    "d0b66caacd08b58a": 1795428521.6943042,
-    "2ee506989aa6b9dd": 1795428521.6943042,
     "b47d87de91243da5": 1795432119.0004716,
     "f040cf86c4c445f9": 1795432119.0004716,
     "01e8f0892681b190": 1795432119.0004716,
@@ -2978,7 +2964,13 @@
     "c5b8073a667be1b7": 1796634534.5875437,
     "24b5e7f9ff12c464": 1796634534.5875437,
     "aa11c2c0eda8770c": 1796634534.5875437,
-    "d0b8a5d6d5cb151d": 1796634534.5875437
+    "d0b8a5d6d5cb151d": 1796634534.5875437,
+    "6e5d00f78c2404e0": 1796638159.9388764,
+    "2c7924f8b2bc0032": 1796638159.9388764,
+    "f34e957c3444a0a8": 1796638159.9388764,
+    "80741a50c9ea2151": 1796638159.9388764,
+    "192c6e61c2cd1e19": 1796638159.9388764,
+    "0550db73cd8564c7": 1796638159.9388764
   },
   "drafts": {
     "5bca1f9bf3": {
@@ -3210,6 +3202,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
       "text_message_id": 1206
+    },
+    "1dd9b87a4f": {
+      "id": "1dd9b87a4f",
+      "created": 1796638175.2509725,
+      "headline": "Rockstar Donates GTA 6 Development Archive to French Library",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNNFRTS1hhWkc2SldNSHNDMGVnRW0wT25FV0xCZlhxNjdHWjFJRnR2OHkyQ2hMUlNBYnZSZXRwMnU5NFNWNENpRTVBRndGNmlWMkhWV1NrTGl4RzVkUlhabnFRU1JMSWROZFUxT1NOeWF2c0tJVDRKb2V6dy1DM25oVU5TRk5iQmR3aWdQWmZyR0FhN3BKNnhUTzBnNzRvVHBSSjhGZTRaOHNTM1NqeWktUnkteG42OXNWaVdr?oc=5",
+      "source": "GamesIndustry.biz",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796638174/gta-bot/1dd9b87a4f-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796638174/gta-bot/1dd9b87a4f-0.jpg"
+      ],
+      "full_caption": "GTA 6 is heading to the archives. 📚\n\nAccording to GamesIndustry.biz, Rockstar has donated a \"unique body\" of its GTA 6 development archive to the National Library of France. It's a rare look at game development being treated as material worth preserving. Details on what the archive contains and when it might be accessible weren't in the headline, so we'll share more once there's an update.\n\nShould more studios preserve their development history like this?\n\nSource: GamesIndustry.biz\n\n#GTA6 #GTAVI #RockstarGames #Leonida #GrandTheftAutoVI #GamingNews #VideoGameHistory #GamePreservation #BnF #GTAOnline",
+      "alt_text": "News graphic reading 'Rockstar Donates GTA 6 Development Archive to French Library' for The Leonida Daily.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_04.jpg",
+      "text_message_id": 1208
     }
   },
   "queue": [],
@@ -4056,12 +4067,12 @@
     1796587781.6938145,
     1796627347.0371304,
     1796630948.561336,
-    1796630958.9922307
+    1796630958.9922307,
+    1796638176.912219
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
@@ -4090,6 +4101,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_04.jpg"
   ]
 }
