@@ -2,45 +2,8 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796641713.0573874,
+  "last_scout": 1796645335.231976,
   "seen": {
-    "c140ac156110711f": 1795435724.7565176,
-    "68e9f4ca13627d20": 1795435724.7565176,
-    "35f0f079d8ad1795": 1795435724.7565176,
-    "c6c0e36e164b7adc": 1795435724.7565176,
-    "95841fd778749efc": 1795435724.7565176,
-    "1582e336e6ccb989": 1795435724.7565176,
-    "be0b30ac26b22878": 1795435724.7565176,
-    "cd65bc748d6d0a2c": 1795435724.7565176,
-    "b51c3d126534a651": 1795435724.7565176,
-    "7607ef03d50ee6d0": 1795435724.7565176,
-    "cd9f07a3b0eadf0d": 1795435724.7565176,
-    "cf6be5ccadcf8970": 1795435724.7565176,
-    "0d6d8940e9f6715f": 1795435724.7565176,
-    "f83d1619ea02c651": 1795435724.7565176,
-    "f5991becb73a0472": 1795435724.7565176,
-    "93b6f3f33c5b28f1": 1795435724.7565176,
-    "2971fdcfeb3480bc": 1795435724.7565176,
-    "446e06b8c96c2283": 1795435724.7565176,
-    "f0bf333c0d8a5bcc": 1795435724.7565176,
-    "b5ffba79fce06a81": 1795435724.7565176,
-    "451cc9fc579b68ab": 1795435724.7565176,
-    "f7d0456767302562": 1795435724.7565176,
-    "d27de2c1ee6dccf3": 1795435724.7565176,
-    "adf21c7969ef5e68": 1795435724.7565176,
-    "01acd32592628ad6": 1795435724.7565176,
-    "37df9f690b146f8f": 1795435724.7565176,
-    "1036cd247e894b88": 1795435724.7565176,
-    "f055e65faded534e": 1795435724.7565176,
-    "a93279c17ff602e1": 1795435724.7565176,
-    "905ed0abf430c933": 1795435724.7565176,
-    "be2aae7e2279c81a": 1795435724.7565176,
-    "21d893b20287f172": 1795435724.7565176,
-    "9fc8662e1bae9e34": 1795435724.7565176,
-    "edd2d78710d3b731": 1795435724.7565176,
-    "5ddceb8bf121b033": 1795435724.7565176,
-    "b48938f14bfa857f": 1795435724.7565176,
-    "f5558461c267f345": 1795435724.7565176,
     "806c2767d7e9e91a": 1795439333.6217406,
     "642622ddc0b64516": 1795439333.6217406,
     "b3305c901fffc5a6": 1795439333.6217406,
@@ -2952,7 +2915,17 @@
     "c3c6583196885b32": 1796641720.8235734,
     "0b392da402b64c7c": 1796641720.8235734,
     "699ce5c1351782d4": 1796641720.8235734,
-    "c584bbc50dceb15a": 1796641720.8235734
+    "c584bbc50dceb15a": 1796641720.8235734,
+    "0550d23a0ca431a1": 1796645343.8802495,
+    "fbd47260a27eabdf": 1796645343.8802495,
+    "1658d05d8b7321ed": 1796645343.8802495,
+    "a81e7dc00e22f2fa": 1796645343.8802495,
+    "4cb19efc437ade9e": 1796645343.8802495,
+    "77c1c644c704d64a": 1796645343.8802495,
+    "233d3bab9a8f999e": 1796645343.8802495,
+    "577c8a30189dc11c": 1796645343.8802495,
+    "518b74733f8a5f9c": 1796645343.8802495,
+    "b84f37f03bc60d22": 1796645343.8802495
   },
   "drafts": {
     "5bca1f9bf3": {
@@ -3203,6 +3176,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_04.jpg",
       "text_message_id": 1208
+    },
+    "474a0603d0": {
+      "id": "474a0603d0",
+      "created": 1796645367.2224176,
+      "headline": "GTA 6 actor says he recorded 15,000 lines for Brian",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLXlWZ2NOVVMyUXdaSFJPN2x1NmZ4VDc2YU1kcFVTY2ozNnU2b0R3bmtzTzkwLXpCV3dWd1VVYlAtNFdHWk5uX1YtYk45NzNZWklFSmJBT0pFYllqeGlyb1VQY1RpUkd3eHh3dGFTQi14Q2tkVEhtLTFEdmZPOUNOalMwRjRmdUQ5d2Z0cTZDMERtZ3o0X016QTZFRnVYY05zM2xJcHZicTM5Y3FiQ0g2UF9rU01zMjRC?oc=5",
+      "source": "Dexerto",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796645366/gta-bot/474a0603d0-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796645366/gta-bot/474a0603d0-0.jpg"
+      ],
+      "full_caption": "15,000 lines of dialogue for one character? 🎙️\n\nAccording to Dexerto, a GTA 6 actor has revealed that Rockstar had him record around 15,000 lines for Brian. That figure comes from the actor himself, not from an official Rockstar announcement. Even so, it hints at how much voice work goes into a Rockstar game.\n\nWe'll keep an eye out for more details from the cast and from Rockstar.\n\nDoes a number like that make you more excited for the level of detail in Leonida? Tell us below 👇\n\nSource: Dexerto\n\n#GTA6 #GTAVI #RockstarGames #Leonida #GrandTheftAutoVI #GTANews #VoiceActing #Gaming #GTA #GamingNews",
+      "alt_text": "News graphic with the headline that a GTA 6 actor says he recorded 15,000 lines of dialogue for the character Brian.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996734/Jason_and_Lucia_01.jpg",
+      "text_message_id": 1210
     }
   },
   "queue": [],
@@ -4050,12 +4042,12 @@
     1796627347.0371304,
     1796630948.561336,
     1796630958.9922307,
-    1796638176.912219
+    1796638176.912219,
+    1796645368.8184276
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
@@ -4084,6 +4076,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996734/Jason_and_Lucia_01.jpg"
   ]
 }
