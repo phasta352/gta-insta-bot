@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796665361.1011393,
+  "last_scout": 1796668859.9980268,
   "seen": {
     "b95ba83b7c5faffd": 1795502326.6559682,
     "63435bc73ee85819": 1795502326.6559682,
@@ -2907,7 +2907,20 @@
     "444e3929bb6722f1": 1796665370.3032162,
     "34e51e4640a0f13d": 1796665370.3032162,
     "818e1ff6579a8224": 1796665370.3032162,
-    "117a2d831b7a9c72": 1796665370.3032162
+    "117a2d831b7a9c72": 1796665370.3032162,
+    "b6c962ad033f35c9": 1796668867.8490803,
+    "3c77953bcf035ec6": 1796668867.8490803,
+    "c9a0177d82f0b01d": 1796668867.8490803,
+    "a3a8a26d208ec60f": 1796668867.8490803,
+    "7325a23917fb2619": 1796668867.8490803,
+    "83db94f43d3be438": 1796668867.8490803,
+    "86ff42b50464facf": 1796668867.8490803,
+    "63ccd86fe6d00ec7": 1796668867.8490803,
+    "d5baa5c950d62384": 1796668867.8490803,
+    "f0dd041617d7f4a7": 1796668867.8490803,
+    "ba0a49915a631f00": 1796668867.8490803,
+    "21485ea02e1bce76": 1796668867.8490803,
+    "938b2681770ca285": 1796668867.8490803
   },
   "drafts": {
     "9dee05b8e6": {
@@ -3238,6 +3251,65 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
       "text_message_id": 1242
+    },
+    "fcd34e91a4": {
+      "id": "fcd34e91a4",
+      "created": 1796668886.899157,
+      "headline": "GTA 6 Meditation Spots: How Focus Training Works",
+      "url": "https://www.polygon.com/gta-6-all-meditation-spot-location/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796668884/gta-bot/fcd34e91a4-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796668884/gta-bot/fcd34e91a4-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796668884/gta-bot/fcd34e91a4-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796668885/gta-bot/fcd34e91a4-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796668885/gta-bot/fcd34e91a4-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796668886/gta-bot/fcd34e91a4-4.jpg"
+      ],
+      "full_caption": "Time to find your inner peace in Leonida 🧘\n\nMeditation is a side activity that boosts the Focus attribute for Lucia and Jason. Each session gives a temporary Focus buff and moves you toward a permanent rank-up. Finish the full set with both characters and you get a permanent Focus upgrade. Swipe for how it works.\n\nHave you found any spots yet?\n\nSource: Polygon\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTA6Guide #GTA6Tips #Gaming #GamingNews #Lucia",
+      "alt_text": "Graphic with the headline about GTA 6 meditation spots and how the Focus training activity works.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "What meditation does",
+          "text": "Meditation is one of the activities that raises Lucia and Jason's Focus attribute. Each session gives a temporary Focus buff and a small step toward ranking up Focus permanently."
+        },
+        {
+          "title": "The minigame",
+          "text": "Once you sit down, hold and release both triggers (L2/R2 on PS5, LT/RT on Xbox) to take deep breaths. When concentration slips, use both sticks to move the cursors back inside the two circles."
+        },
+        {
+          "title": "Spots and collection",
+          "text": "There are 11 spots, and you must meditate at them with both characters to finish the Collections log. A used spot disappears from the map. Once you complete them all, you get a permanent Focus upgrade."
+        },
+        {
+          "title": "Unlimited workouts",
+          "text": "After you finish every spot, they unlock permanently. You can then return as often as you like for a Focus workout. Visiting as a couple saves you a second trip."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
+      "text_message_id": 1249
+    },
+    "92212ff280": {
+      "id": "92212ff280",
+      "created": 1796668898.3062167,
+      "headline": "Rockstar: GTA 6 Tools Will Speed Up Future Content",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa1hqSVFBUGNERGNuQU1GNGxfc2toR183UnFCZ2FrYnRVY1BzM1Rhbk83TUJNbUxuWHRjM0VZZ1R5RDVIRFNkbGw4amVfbTVkdzNSVTZUSDNrcjZzVXVUZHdmM0NpMzlOaVhhS0VkMmN0ekZzR0Z2alRXX0VDRHhFNENkY3M1UVd2XzVNM0hNNUE0bURTWWRNVDBzNE9zNjV2N08yZkJtN2o5aEJRNTByOFNKSkRpb05JTkE?oc=5",
+      "source": "GTA BOOM",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796668897/gta-bot/92212ff280-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796668897/gta-bot/92212ff280-0.jpg"
+      ],
+      "full_caption": "Rockstar is building for the long run. 🛠️\n\nAccording to GTA BOOM, Rockstar says the tools it created for GTA 6 will help it produce content faster. The report doesn't give specifics on what those tools are or what content they'll speed up, so we'll wait for more detail. Still, it hints that the work going into GTA 6 is meant to pay off well beyond launch.\n\nWhat would you most like to see Rockstar deliver faster?\n\nSource: GTA BOOM\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTAOnline #GTANews #GamingNews #TheLeonidaDaily",
+      "alt_text": "News graphic with the headline that Rockstar says the tools built for GTA 6 will help it make content faster.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
+      "text_message_id": 1251
     }
   },
   "queue": [
@@ -4139,13 +4211,13 @@
     1796659838.8249567,
     1796659888.8398874,
     1796665419.0759177,
-    1796665430.7141004
+    1796665430.7141004,
+    1796668888.4821954,
+    1796668899.6396122
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
@@ -4173,6 +4245,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg"
   ]
 }
