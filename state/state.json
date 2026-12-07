@@ -2,21 +2,8 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796623716.649226,
+  "last_scout": 1796627314.6127784,
   "seen": {
-    "76ae144e3870a482": 1795417729.1264143,
-    "fc8addfcbfb91006": 1795417729.1264143,
-    "53d203bb3288f954": 1795417729.1264143,
-    "3f675a65a18ba866": 1795417729.1264143,
-    "d94b832b6e3ad057": 1795417729.1264143,
-    "2839d3831f6dbcb0": 1795417729.1264143,
-    "99919d77fe4fa6a3": 1795417729.1264143,
-    "d7f43d8f5c041276": 1795417729.1264143,
-    "28b10930e163acdc": 1795417729.1264143,
-    "44af8c4e79973d8e": 1795417729.1264143,
-    "d9309eb3e975cb8c": 1795417729.1264143,
-    "f091f1e1de8aa1f3": 1795417729.1264143,
-    "4493e70dbe90d83c": 1795417729.1264143,
     "9a1041028d1f0e04": 1795421326.0644727,
     "a493fd441d71400e": 1795421326.0644727,
     "153064ebf5c99536": 1795421326.0644727,
@@ -2994,7 +2981,17 @@
     "20adfa63992dda25": 1796623731.905915,
     "724fd9b87cad3971": 1796623731.905915,
     "8be4f0b6b028ada6": 1796623731.905915,
-    "cc908c7dec5df0bc": 1796623731.905915
+    "cc908c7dec5df0bc": 1796623731.905915,
+    "ea80b75910d1810b": 1796627321.6512978,
+    "c4cee92629d4a432": 1796627321.6512978,
+    "991da92666ae79aa": 1796627321.6512978,
+    "1682ee26ce61db9e": 1796627321.6512978,
+    "a87abfc7a0a8cd06": 1796627321.6512978,
+    "4acf02ad14083aac": 1796627321.6512978,
+    "bc4527d51487b585": 1796627321.6512978,
+    "8554197db194f7f6": 1796627321.6512978,
+    "e601c47202ce550f": 1796627321.6512978,
+    "1624266da01e8433": 1796627321.6512978
   },
   "drafts": {
     "5b92b03a32": {
@@ -3207,6 +3204,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
       "text_message_id": 1200
+    },
+    "b5173741e3": {
+      "id": "b5173741e3",
+      "created": 1796627341.4275746,
+      "headline": "Streamers Rack Up 41,000+ Years of GTA 6 Content in Two Days",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT21PaW5VMUVTZF9ocnF0X0FCQnp1MUVHVkx5alBHUWxSeWRrRlBLTzZNdDVSY29nYzMzdXhYaWtDMlAxbzJOU0lIcExCbm9rNUItazBIZ1BaamxHMVFUWTBaRXVhREZEQ1dHMGJVa3hwRklTNWVDVGZkQUhBZTVIcVA4Q0RyM0NXbmFheTIxMzFlODhndkFvSkJIWWxKdFJmajVKZWdMNi1RNUt0X1ZGei0ycw?oc=5",
+      "source": "Top Gear",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796627341/gta-bot/b5173741e3-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796627341/gta-bot/b5173741e3-0.jpg"
+      ],
+      "full_caption": "41,000 years of GTA 6 content. In just two days. 🤯\n\nAccording to a Top Gear headline, streamers have already produced more than 41,000 years of GTA 6 footage over a two-day stretch. That's a huge number, and it shows how much attention the game gets from creators and viewers alike.\n\nThe headline is all we have for now. We don't know how the figure was measured, so treat it as a reported stat rather than an official record.\n\nWhat's your guess: is GTA 6 the most-streamed game of all time? 👀\n\nSource: Top Gear\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTANews #Streamers #Twitch #GamingNews #VideoGames",
+      "alt_text": "Graphic with the headline that streamers have created over 41,000 years of GTA 6 content in two days.",
+      "score": 6,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg",
+      "text_message_id": 1202
     }
   },
   "queue": [],
@@ -4050,12 +4066,12 @@
     1796576962.0018198,
     1796584138.5978148,
     1796587769.849588,
-    1796587781.6938145
+    1796587781.6938145,
+    1796627347.0371304
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996743/Jason_and_Lucia_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Grassrivers_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
@@ -4084,6 +4100,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_20.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg"
   ]
 }
