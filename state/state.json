@@ -2,33 +2,8 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796648931.3674166,
+  "last_scout": 1796652569.584718,
   "seen": {
-    "9db71218dc452d55": 1795442975.5348306,
-    "799629de6524a168": 1795442975.5348306,
-    "911d4c6cf8f3d5c3": 1795442975.5348306,
-    "b0ecf20defccf7dc": 1795442975.5348306,
-    "3dd9a18929a6e32a": 1795442975.5348306,
-    "9c1fd19bf66d16ab": 1795442975.5348306,
-    "5eaed2fb3ff497aa": 1795442975.5348306,
-    "e41d22c7b5ff975c": 1795442975.5348306,
-    "28c0710fac677969": 1795442975.5348306,
-    "15fe8f6c8deaa11d": 1795442975.5348306,
-    "9ec371b418263eed": 1795442975.5348306,
-    "7fdcd81015ed1905": 1795442975.5348306,
-    "6e077ac8edb3c374": 1795442975.5348306,
-    "919a291e3281f0e7": 1795442975.5348306,
-    "6a79f688d01cf301": 1795442975.5348306,
-    "ac905a23ae920b61": 1795442975.5348306,
-    "05917c58cbc727e8": 1795442975.5348306,
-    "7dcf5670792cf6a1": 1795442975.5348306,
-    "69d96bbae36590cd": 1795442975.5348306,
-    "0eaba974c2c89f77": 1795442975.5348306,
-    "39b71ed5e45e6ab8": 1795442975.5348306,
-    "203911a9c9d03bd8": 1795442975.5348306,
-    "0246bc9bb9677304": 1795442975.5348306,
-    "9ca11588dc82e677": 1795442975.5348306,
-    "ba0036f8d840d569": 1795442975.5348306,
     "d7d8f712bc2a72fe": 1795446565.6146407,
     "5cd72e5535d780e7": 1795446565.6146407,
     "c39c99490f88be54": 1795446565.6146407,
@@ -2914,49 +2889,20 @@
     "70ab166cf8375bbc": 1796648938.3487968,
     "5fa3a5b25dbc6bd4": 1796648938.3487968,
     "b96dc787a3df5cc0": 1796648938.3487968,
-    "8018ebe847f709df": 1796648938.3487968
+    "8018ebe847f709df": 1796648938.3487968,
+    "ac33d3f7da4a39f1": 1796652578.4591787,
+    "c63ec8bfbb29c8f4": 1796652578.4591787,
+    "5835dbecf165666b": 1796652578.4591787,
+    "4368b1b8cab4956f": 1796652578.4591787,
+    "6c509005ae6dc4b3": 1796652578.4591787,
+    "1f8dfc9e7d413c07": 1796652578.4591787,
+    "81ff2d592cd5c51d": 1796652578.4591787,
+    "1bc59113626fa667": 1796652578.4591787,
+    "63404b0aa6b18b81": 1796652578.4591787,
+    "4785c5fd36b75e68": 1796652578.4591787,
+    "ecfdcd5d095da074": 1796652578.4591787
   },
   "drafts": {
-    "991fcf9b60": {
-      "id": "991fcf9b60",
-      "created": 1796566164.7269185,
-      "headline": "Rockstar: GTA 6 is still a power fantasy, with a twist",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-still-meant-to-be-a-power-fantasy-but-rockstar-also-wanted-to-give-players-an-objective-that-is-larger-than-yourself/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566160/gta-bot/991fcf9b60-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566160/gta-bot/991fcf9b60-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566161/gta-bot/991fcf9b60-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566162/gta-bot/991fcf9b60-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566163/gta-bot/991fcf9b60-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796566164/gta-bot/991fcf9b60-4.jpg"
-      ],
-      "full_caption": "GTA 6 is still a power fantasy, but Rockstar wants to add a little friction. 🎮\n\nIn a Washington Post interview, Rockstar North's Rob Nelson said the team asked what happens if players get an objective bigger than themselves. The writer says the focus was on lasting stakes that make you root for the leads.\n\nDo you want a GTA that tugs at your choices, or pure chaos and excess?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #JasonAndLucia #GTAOnline #GamingNews #VideoGames #OpenWorld",
-      "alt_text": "News graphic with the headline about Rockstar describing GTA 6 as a power fantasy with something extra, under The Leonida Daily branding.",
-      "score": 6,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "Still a power fantasy",
-          "text": "Rockstar still sees GTA 6 as an acquisitive power fantasy, like the crime sprees before it. The studio also wanted players to think beyond collecting fancier cars and more capable guns."
-        },
-        {
-          "title": "\"What if there's something else?\"",
-          "text": "Rob Nelson, Rockstar North studio head and co-lead, says a goal larger than yourself creates friction within the player. He asks how much you'd sacrifice for your characters and what they want."
-        },
-        {
-          "title": "Stakes that stick",
-          "text": "Writer Elizabeth Gauvery-Kern says the team built persistent, palpable stakes to ground the narrative and connect players to the characters. It is still very much GTA, she adds."
-        },
-        {
-          "title": "Why it matters",
-          "text": "GamesRadar+ says GTA 6 plays on this push and pull between excess and what the characters want. Gauvery-Kern hopes players feel the leads' determination and want them to make it."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/DreQuan_Priest_01.jpg",
-      "text_message_id": 1190
-    },
     "a577d271d8": {
       "id": "a577d271d8",
       "created": 1796576946.8103259,
@@ -3146,6 +3092,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996734/Jason_and_Lucia_01.jpg",
       "text_message_id": 1210
+    },
+    "f0c51335a3": {
+      "id": "f0c51335a3",
+      "created": 1796652607.1380646,
+      "headline": "GTA 6's CircoLoco Radio Is Heading to Streaming in 2027",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeThJSHBJZzVTNjNkc0JoclRtS2lzMDhwa2JLMFdPbVo5R1pKa3QyY1JTd2p5aDdveEEybFNxQmJHVTJtdnp1ZVVrSTZiT196Yk5UbmFienNSNGtxRHlIMlM3bUhiZHNhdVZRWTVZR3B5RE15dnpBTkZVeUR1RGFrdWZXVVVERE92dkEwcm1CendpNDV3OHlTdDVKa2Ftb3I2Z05rcWNzNDI2cE1pQXhrcUlPSDl6N19tOGc?oc=5",
+      "source": "NME",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796652606/gta-bot/f0c51335a3-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796652606/gta-bot/f0c51335a3-0.jpg"
+      ],
+      "full_caption": "Your GTA 6 soundtrack could soon follow you outside the game. 🎧\n\nAccording to NME, CircoLoco Radio from GTA 6 will be available to stream in 2027. The report doesn't give details on platforms, track lists or an exact date, so we'll wait for more info before getting too excited.\n\nStill, being able to listen to a Leonida station without booting up the game is a big win for music fans.\n\nWould you stream CircoLoco Radio on your daily commute?\n\nSource: NME\n\n#GTA6 #GTAVI #GrandTheftAutoVI #CircoLoco #GTA6Radio #GTA6Soundtrack #RockstarGames #Leonida #GamingNews #VideoGameMusic",
+      "alt_text": "News graphic announcing that GTA 6's CircoLoco Radio will be available to stream in 2027.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
+      "text_message_id": 1212
     }
   },
   "queue": [],
@@ -3971,7 +3936,6 @@
     }
   ],
   "drafts_sent": [
-    1796479733.2431564,
     1796483360.3144658,
     1796483381.992813,
     1796494140.7236984,
@@ -3992,12 +3956,12 @@
     1796630948.561336,
     1796630958.9922307,
     1796638176.912219,
-    1796645368.8184276
+    1796645368.8184276,
+    1796652608.8481348
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996739/Jason_and_Lucia_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
@@ -4026,6 +3990,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996734/Jason_and_Lucia_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996734/Jason_and_Lucia_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg"
   ]
 }
