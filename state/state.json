@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796668859.9980268,
+  "last_scout": 1796672382.219815,
   "seen": {
     "b95ba83b7c5faffd": 1795502326.6559682,
     "63435bc73ee85819": 1795502326.6559682,
@@ -2920,28 +2920,24 @@
     "f0dd041617d7f4a7": 1796668867.8490803,
     "ba0a49915a631f00": 1796668867.8490803,
     "21485ea02e1bce76": 1796668867.8490803,
-    "938b2681770ca285": 1796668867.8490803
+    "938b2681770ca285": 1796668867.8490803,
+    "2d9d5ce3cc37f215": 1796672389.6011367,
+    "feb8774d85c14028": 1796672389.6011367,
+    "4e67f9b52c56fd78": 1796672389.6011367,
+    "ecdf322a24727571": 1796672389.6011367,
+    "cbe04b1ebc882f76": 1796672389.6011367,
+    "1af8328aadda23f6": 1796672389.6011367,
+    "fce6a3fe478d99b4": 1796672389.6011367,
+    "a3327046fd7db93a": 1796672389.6011367,
+    "3d86c3dafa8c1912": 1796672389.6011367,
+    "b01b54cba9ebb3c6": 1796672389.6011367,
+    "1dfbfce8ffd59f0f": 1796672389.6011367,
+    "6b2acac349e3c0c0": 1796672389.6011367,
+    "f43344e396281e26": 1796672389.6011367,
+    "44323e4360cd1ef9": 1796672389.6011367,
+    "d00b6124f7580e3c": 1796672389.6011367
   },
   "drafts": {
-    "9dee05b8e6": {
-      "id": "9dee05b8e6",
-      "created": 1796584137.1916673,
-      "headline": "Emily Kinney says she voiced a character in GTA 6",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSW1uMkNoQWJROG11ZTdjZWlmREYwcFVlZzI0a2lGUklQeVFocy1FYTVCWHh0Nkh2WFI2bnBjNUd1M3Z6MHZHcFVXdWt3QXJUYXV4NnVtZzhHQUZpOWVsbGFWZDBVQmhpalRsZEFDamh3cDhLY2o0UDhVNS1ldVUyaDl6M1lVUmVOdDg3d3R5XzB3YmI5ZnpGSFJPc3BPdEpLTXZr?oc=5",
-      "source": "Nacionale",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796584136/gta-bot/9dee05b8e6-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796584136/gta-bot/9dee05b8e6-0.jpg"
-      ],
-      "full_caption": "Another familiar voice may be heading to Leonida. 🎙️\n\nEmily Kinney, known for her role in The Walking Dead, says she voiced a character in Grand Theft Auto VI. So far this is her own claim, as reported by Nacionale. We don't yet know who she plays, and we're not guessing.\n\nWe'll update the page if Rockstar confirms the casting. Until then, treat it as unconfirmed.\n\nDo you want to know more about the GTA VI cast before launch, or would you rather be surprised?\n\nSource: Nacionale\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTANews #EmilyKinney #GamingNews #VideoGames",
-      "alt_text": "News graphic with the headline saying Emily Kinney says she voiced a character in GTA 6.",
-      "score": 6,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg",
-      "text_message_id": 1196
-    },
     "6e9d27e5c6": {
       "id": "6e9d27e5c6",
       "created": 1796587766.8253508,
@@ -3310,53 +3306,28 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
       "text_message_id": 1251
+    },
+    "b928cd8f05": {
+      "id": "b928cd8f05",
+      "created": 1796672418.289666,
+      "headline": "Rockstar Takes Over the PlayStation Download Charts",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS0V1WUF2SW4yazUyVzJhUXA5cjlLZ1Y5d2E1dEdwa3RLcklXZ1lWNG1WV3prcjBKSHJoUnVFUHJWeXpIcXZuamo2UlZ5WGZxYUJ5Q2VnUlZZM3NZcDAxa1FMR1lPZWM3WXJrSkNvWFZqd2NaXzY0QnpoelJoR2tzeGp3TGNuQTBoeDlKdXpyeHk3WEJVeHQtbERxQkVTbUNJV3pPcEtka0JIWEZPdlVWTmxpLWN1M3dRT3J3?oc=5",
+      "source": "Push Square",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796672417/gta-bot/b928cd8f05-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796672417/gta-bot/b928cd8f05-0.jpg"
+      ],
+      "full_caption": "Rockstar is having a moment on PlayStation. 🚗\n\nPush Square reports that Rockstar titles are dominating the PS5 and PS4 download charts, with GTA 6 and Red Dead Redemption 2 both named in the headline. It shows how much pull the studio's games have on PlayStation right now.\n\nThe report doesn't give chart positions or the period covered, so we'll update when we know more.\n\nWhich Rockstar game are you playing or planning to download next?\n\nSource: Push Square\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #RedDeadRedemption2 #PS5 #PS4 #PlayStation #LeonidaDaily",
+      "alt_text": "News graphic for The Leonida Daily reading 'Rockstar Takes Over the PlayStation Download Charts' with GTA 6 and Red Dead Redemption 2 branding.",
+      "score": 6,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_16.jpg",
+      "text_message_id": 1254
     }
   },
-  "queue": [
-    {
-      "id": "7e2eddc155",
-      "created": 1796659885.350155,
-      "headline": "Two bulletproof rides to grab in GTA 6 Leonida",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bulletproof-cars/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659850/gta-bot/7e2eddc155-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659851/gta-bot/7e2eddc155-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659852/gta-bot/7e2eddc155-4.jpg"
-      ],
-      "full_caption": "Want to shrug off a hail of bullets in Leonida? 🚗 GamesRadar+ tracked down two bulletproof cars: the Bravado Devil's Rope Gauntlet and the Buckingham Bourbon Windsor. Both are hidden in gang hideouts, and you can register each at a Pay 'N' Spray. Swipe for locations, prices and weak spots. Which one would you pick for your garage?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #ViceCity #RockstarGames #GTA6Guide #GTA6Tips #Gaming #BulletproofCars",
-      "alt_text": "Graphic with the headline about two bulletproof cars to find in GTA 6, the Devil's Rope Gauntlet and the Bourbon Windsor.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796659883/gta-bot/7e2eddc155-reel.mp4",
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "Why go bulletproof?",
-          "text": "Driving through gunfire can wreck your engine or tires even if you survive. Bulletproof cars help, but they aren't invincible. Not even the Rhino tank stops every bullet."
-        },
-        {
-          "title": "Bravado Devil's Rope Gauntlet",
-          "text": "It's at the Final Chapter biker hideout in Ambrosia, in the Hog Stars garage behind Big Joe's Car Wash. It's fully bulletproof, tires included. Register it at the nearby Pay 'N' Spray for $8,500."
-        },
-        {
-          "title": "Buckingham Bourbon Windsor",
-          "text": "Find it in the Sound4Sound Studio gang hideout in the Stockyard area, north of Vice City. The body is bulletproof, but the soft top and tires aren't. Registering it costs $9,500."
-        },
-        {
-          "title": "Stay safer on the road",
-          "text": "Keep the windows closed and unequip sidearms so they don't open automatically when you aim. Watch your stats and use a Zombex if you start taking hits."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
-      "text_message_id": 1233,
-      "kind": "reel",
-      "post_now": false,
-      "approved_at": 1796668426.458097
-    }
-  ],
+  "queue": [],
   "published": [
     {
       "id": "cbc32ce4fc",
@@ -4184,10 +4155,17 @@
       "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bulletproof-cars/",
       "at": 1796668475.7557998,
       "media_id": "18348793957273340"
+    },
+    {
+      "id": "7e2eddc155",
+      "headline": "Two bulletproof rides to grab in GTA 6 Leonida",
+      "kind": "reel",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bulletproof-cars/",
+      "at": 1796672380.1152518,
+      "media_id": "18451667710131708"
     }
   ],
   "drafts_sent": [
-    1796497735.860703,
     1796501341.1223629,
     1796537339.8558924,
     1796544551.5722337,
@@ -4213,12 +4191,12 @@
     1796665419.0759177,
     1796665430.7141004,
     1796668888.4821954,
-    1796668899.6396122
+    1796668899.6396122,
+    1796672419.5529504
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
@@ -4247,6 +4225,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_16.jpg"
   ]
 }
