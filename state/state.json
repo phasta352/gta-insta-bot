@@ -1,5 +1,5 @@
 {
-  "telegram_offset": 889593735,
+  "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
   "last_scout": 1796665361.1011393,
@@ -3180,46 +3180,6 @@
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_11.jpg",
       "text_message_id": 1226
     },
-    "7e2eddc155": {
-      "id": "7e2eddc155",
-      "created": 1796659885.350155,
-      "headline": "Two bulletproof rides to grab in GTA 6 Leonida",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bulletproof-cars/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659850/gta-bot/7e2eddc155-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659851/gta-bot/7e2eddc155-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659852/gta-bot/7e2eddc155-4.jpg"
-      ],
-      "full_caption": "Want to shrug off a hail of bullets in Leonida? 🚗 GamesRadar+ tracked down two bulletproof cars: the Bravado Devil's Rope Gauntlet and the Buckingham Bourbon Windsor. Both are hidden in gang hideouts, and you can register each at a Pay 'N' Spray. Swipe for locations, prices and weak spots. Which one would you pick for your garage?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #ViceCity #RockstarGames #GTA6Guide #GTA6Tips #Gaming #BulletproofCars",
-      "alt_text": "Graphic with the headline about two bulletproof cars to find in GTA 6, the Devil's Rope Gauntlet and the Bourbon Windsor.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796659883/gta-bot/7e2eddc155-reel.mp4",
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "Why go bulletproof?",
-          "text": "Driving through gunfire can wreck your engine or tires even if you survive. Bulletproof cars help, but they aren't invincible. Not even the Rhino tank stops every bullet."
-        },
-        {
-          "title": "Bravado Devil's Rope Gauntlet",
-          "text": "It's at the Final Chapter biker hideout in Ambrosia, in the Hog Stars garage behind Big Joe's Car Wash. It's fully bulletproof, tires included. Register it at the nearby Pay 'N' Spray for $8,500."
-        },
-        {
-          "title": "Buckingham Bourbon Windsor",
-          "text": "Find it in the Sound4Sound Studio gang hideout in the Stockyard area, north of Vice City. The body is bulletproof, but the soft top and tires aren't. Registering it costs $9,500."
-        },
-        {
-          "title": "Stay safer on the road",
-          "text": "Keep the windows closed and unequip sidearms so they don't open automatically when you aim. Watch your stats and use a Zombex if you start taking hits."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
-      "text_message_id": 1233
-    },
     "afdfa71a91": {
       "id": "afdfa71a91",
       "created": 1796665413.71529,
@@ -3280,7 +3240,51 @@
       "text_message_id": 1242
     }
   },
-  "queue": [],
+  "queue": [
+    {
+      "id": "7e2eddc155",
+      "created": 1796659885.350155,
+      "headline": "Two bulletproof rides to grab in GTA 6 Leonida",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bulletproof-cars/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659849/gta-bot/7e2eddc155-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659850/gta-bot/7e2eddc155-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659851/gta-bot/7e2eddc155-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796659852/gta-bot/7e2eddc155-4.jpg"
+      ],
+      "full_caption": "Want to shrug off a hail of bullets in Leonida? 🚗 GamesRadar+ tracked down two bulletproof cars: the Bravado Devil's Rope Gauntlet and the Buckingham Bourbon Windsor. Both are hidden in gang hideouts, and you can register each at a Pay 'N' Spray. Swipe for locations, prices and weak spots. Which one would you pick for your garage?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #ViceCity #RockstarGames #GTA6Guide #GTA6Tips #Gaming #BulletproofCars",
+      "alt_text": "Graphic with the headline about two bulletproof cars to find in GTA 6, the Devil's Rope Gauntlet and the Bourbon Windsor.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796659883/gta-bot/7e2eddc155-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Why go bulletproof?",
+          "text": "Driving through gunfire can wreck your engine or tires even if you survive. Bulletproof cars help, but they aren't invincible. Not even the Rhino tank stops every bullet."
+        },
+        {
+          "title": "Bravado Devil's Rope Gauntlet",
+          "text": "It's at the Final Chapter biker hideout in Ambrosia, in the Hog Stars garage behind Big Joe's Car Wash. It's fully bulletproof, tires included. Register it at the nearby Pay 'N' Spray for $8,500."
+        },
+        {
+          "title": "Buckingham Bourbon Windsor",
+          "text": "Find it in the Sound4Sound Studio gang hideout in the Stockyard area, north of Vice City. The body is bulletproof, but the soft top and tires aren't. Registering it costs $9,500."
+        },
+        {
+          "title": "Stay safer on the road",
+          "text": "Keep the windows closed and unequip sidearms so they don't open automatically when you aim. Watch your stats and use a Zombex if you start taking hits."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
+      "text_message_id": 1233,
+      "kind": "reel",
+      "post_now": false,
+      "approved_at": 1796668426.458097
+    }
+  ],
   "published": [
     {
       "id": "cbc32ce4fc",
@@ -4100,10 +4104,17 @@
       "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
       "at": 1796474391.8405707,
       "media_id": "18129695494917950"
+    },
+    {
+      "id": "7e2eddc155",
+      "headline": "Two bulletproof rides to grab in GTA 6 Leonida",
+      "kind": "carousel",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-bulletproof-cars/",
+      "at": 1796668475.7557998,
+      "media_id": "18348793957273340"
     }
   ],
   "drafts_sent": [
-    1796494140.7236984,
     1796497735.860703,
     1796501341.1223629,
     1796537339.8558924,
