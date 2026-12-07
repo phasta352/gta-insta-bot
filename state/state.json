@@ -2,28 +2,8 @@
   "telegram_offset": 889593735,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796652569.584718,
+  "last_scout": 1796656227.6611342,
   "seen": {
-    "d7d8f712bc2a72fe": 1795446565.6146407,
-    "5cd72e5535d780e7": 1795446565.6146407,
-    "c39c99490f88be54": 1795446565.6146407,
-    "b3540526646ff51d": 1795446565.6146407,
-    "7dacedc442c5afa4": 1795446565.6146407,
-    "4b62ba67f2f678b9": 1795446565.6146407,
-    "2f756707b0a2b610": 1795446565.6146407,
-    "27da701988a59391": 1795446565.6146407,
-    "f26eee1449f736c1": 1795446565.6146407,
-    "590210064bbb88a2": 1795446565.6146407,
-    "890138b79828b2b3": 1795446565.6146407,
-    "2d0eaee2658f66fb": 1795446565.6146407,
-    "4ae1669830bbd4e0": 1795446565.6146407,
-    "dde60118e1f6d9b8": 1795446565.6146407,
-    "8e36808bdbef0e6c": 1795446565.6146407,
-    "809f7aff33738d33": 1795446565.6146407,
-    "7640b1e335a2f159": 1795446565.6146407,
-    "a75363f58b568076": 1795446565.6146407,
-    "d8122c7bbafae7af": 1795446565.6146407,
-    "7051c4bed0fee2e2": 1795446565.6146407,
     "0755ac3e12d8bcf6": 1795450225.461001,
     "c7f3cfb17a73eecb": 1795450225.461001,
     "4ad5808487b19325": 1795450225.461001,
@@ -2900,7 +2880,16 @@
     "1bc59113626fa667": 1796652578.4591787,
     "63404b0aa6b18b81": 1796652578.4591787,
     "4785c5fd36b75e68": 1796652578.4591787,
-    "ecfdcd5d095da074": 1796652578.4591787
+    "ecfdcd5d095da074": 1796652578.4591787,
+    "e217efb009bd2b7b": 1796656235.5168748,
+    "d474cab3e78eaaeb": 1796656235.5168748,
+    "9b0de0c2ea47303c": 1796656235.5168748,
+    "71bef117a048ea7d": 1796656235.5168748,
+    "b76b66a27b72c554": 1796656235.5168748,
+    "bb967be2817b43f5": 1796656235.5168748,
+    "beb3d5dddd233cc5": 1796656235.5168748,
+    "3fcdb01a44efa35f": 1796656235.5168748,
+    "5f53a6b17ef86f21": 1796656235.5168748
   },
   "drafts": {
     "a577d271d8": {
@@ -3111,6 +3100,86 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
       "text_message_id": 1212
+    },
+    "1f1186cc14": {
+      "id": "1f1186cc14",
+      "created": 1796656261.3289592,
+      "headline": "Why GTA 6's NPCs Are So Angry, According to Rockstar",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-gta-6-npcs-are-so-angry-because-theyre-a-funny-version-of-the-world-that-we-all-live-in-today/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656258/gta-bot/1f1186cc14-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656258/gta-bot/1f1186cc14-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656258/gta-bot/1f1186cc14-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656259/gta-bot/1f1186cc14-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656260/gta-bot/1f1186cc14-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656261/gta-bot/1f1186cc14-4.jpg"
+      ],
+      "full_caption": "Leonida's locals are NOT in a good mood, and that's on purpose. 😤\n\nRockstar's Rob Nelson told GamesBeat the short tempers are meant as a funny take on today's world, where people flare up fast. Expect some of that attitude to land on you if you cut someone off or act suspiciously.\n\nSwipe for how Rockstar builds these characters.\n\nWhich GTA 6 NPC moment are you most looking forward to provoking?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTA #GTANews #NPC #GamingNews",
+      "alt_text": "News graphic with the headline 'Why GTA 6's NPCs Are So Angry, According to Rockstar' for The Leonida Daily.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "Angry on purpose",
+          "text": "Rob Nelson, Rockstar's head of development and co-studio head, says the NPCs' short fuses are intentional. They're a funny version of today's world, where people are quick to get exasperated."
+        },
+        {
+          "title": "Tech rooted in RDR2",
+          "text": "Nelson says the tech goes back to work on Red Dead Redemption 2. The team builds the systems first, then works out what dialogue is needed and the many things these people could say."
+        },
+        {
+          "title": "Writers bring real life",
+          "text": "A team of writers from a wide range of backgrounds, mainly in the US, draws on their own lived experience to write these characters."
+        },
+        {
+          "title": "Everyone's the main character",
+          "text": "Nelson says each NPC is the main character of their own story, and you simply cross paths. Making that work takes collaboration across disciplines to create an illusion of intelligence."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
+      "text_message_id": 1218
+    },
+    "d504af9317": {
+      "id": "d504af9317",
+      "created": 1796656285.7651114,
+      "headline": "One GTA 6 Heist Night Shows How Wild Vice City Gets",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/jason-and-lucias-improvised-night-long-robbery-spree-across-vice-city-was-the-best-date-ive-had-in-gta-6-so-far/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656282/gta-bot/d504af9317-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656282/gta-bot/d504af9317-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656282/gta-bot/d504af9317-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656283/gta-bot/d504af9317-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656284/gta-bot/d504af9317-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796656285/gta-bot/d504af9317-4.jpg"
+      ],
+      "full_caption": "One night of robberies in Vice City spiraled into a five-star manhunt 🚨\n\nGamesRadar+ shared a hands-on account of a Jason and Lucia heist spree. It started with quiet pawn shop hits and ended with a bridge jump and a boat escape. It's one writer's playthrough, but it shows how much the heat and escape systems can throw at you.\n\nWould you go in quiet or loud?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #ViceCity #RockstarGames #GTA #Gaming #GamingNews #JasonAndLucia #OpenWorld",
+      "alt_text": "Graphic with the headline about a night-long robbery spree in GTA 6's Vice City, with the Leonida Daily branding.",
+      "score": 5,
+      "reel_url": null,
+      "category": "TIPS & TRICKS",
+      "slides": [
+        {
+          "title": "Start Quiet",
+          "text": "The writer hit the first pawn shops through back entrances. They destroyed the camera recordings and put anyone in the way to sleep non-lethally. The result was clean getaways, but the loot wasn't great."
+        },
+        {
+          "title": "Then Go Loud",
+          "text": "Next came a well-guarded jewelry store. Masks on, shotgun out: the front guard and the cashier dropped to their knees. A guard upstairs was missed, though, and the cops were waiting outside with three stars."
+        },
+        {
+          "title": "Heat Escalates Fast",
+          "text": "The chase pushed from four stars to five. A police helicopter went down and armored vehicles showed up. The writer's hijacked cop cars each lasted only around 30 seconds."
+        },
+        {
+          "title": "The Escape Trick",
+          "text": "The pair jumped off a big bridge, leaving some loot behind. Diving underwater and swimming to the nearest dock helped them shake the cops. An abandoned boat then got them to a clothing store in the Keys."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
+      "text_message_id": 1224
     }
   },
   "queue": [],
@@ -3936,8 +4005,6 @@
     }
   ],
   "drafts_sent": [
-    1796483360.3144658,
-    1796483381.992813,
     1796494140.7236984,
     1796497735.860703,
     1796501341.1223629,
@@ -3957,13 +4024,15 @@
     1796630958.9922307,
     1796638176.912219,
     1796645368.8184276,
-    1796652608.8481348
+    1796652608.8481348,
+    1796656262.997251,
+    1796656287.187295
   ],
-  "feed_errors": {},
+  "feed_errors": {
+    "Google News: Grand Theft Auto VI": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Grand+Theft+Auto+VI+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+  },
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996708/Raul_Bautista_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
@@ -3991,6 +4060,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996734/Jason_and_Lucia_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg"
   ]
 }
