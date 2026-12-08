@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796728115.9413168,
+  "last_scout": 1796731712.2636955,
   "seen": {
     "cd8a94111d265d3b": 1795523949.0782015,
     "e1c71056ef1d5b13": 1795523949.0782015,
@@ -2875,7 +2875,24 @@
     "395d3024c360a67d": 1796728123.496771,
     "c2ea302be142f61e": 1796728123.496771,
     "a6f81977581e700d": 1796728123.496771,
-    "af7aa7358dc70e99": 1796728123.496771
+    "af7aa7358dc70e99": 1796728123.496771,
+    "01fb0ec6587fdf52": 1796731720.6241755,
+    "1d230ff80b91c6bc": 1796731720.6241755,
+    "a421efb06e133bf9": 1796731720.6241755,
+    "bc490a5c674cac6a": 1796731720.6241755,
+    "d5bcf68a5728562f": 1796731720.6241755,
+    "17d226d81ba50713": 1796731720.6241755,
+    "fee92d2866a8771d": 1796731720.6241755,
+    "9a12a8e241e9bc00": 1796731720.6241755,
+    "f583bae07280f00d": 1796731720.6241755,
+    "0e5bbf69d667702e": 1796731720.6241755,
+    "d83d0a2e1345a953": 1796731720.6241755,
+    "df3fd347ce291662": 1796731720.6241755,
+    "86b3a4e883c630cd": 1796731720.6241755,
+    "35203209498e8efb": 1796731720.6241755,
+    "57783a84eb4107f3": 1796731720.6241755,
+    "023f7c8777b101cb": 1796731720.6241755,
+    "bdfbfd1229fe70a2": 1796731720.6241755
   },
   "drafts": {
     "474a0603d0": {
@@ -3246,6 +3263,46 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
       "text_message_id": 1264
+    },
+    "9899f1419a": {
+      "id": "9899f1419a",
+      "created": 1796731747.7764165,
+      "headline": "GTA 6 Watches: Can't Sell Them, But 34 Are Worth Finding",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-watches/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796731743/gta-bot/9899f1419a-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796731743/gta-bot/9899f1419a-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796731744/gta-bot/9899f1419a-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796731745/gta-bot/9899f1419a-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796731745/gta-bot/9899f1419a-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796731747/gta-bot/9899f1419a-4.jpg"
+      ],
+      "full_caption": "Found a designer watch in GTA 6? Don't expect a payday. ⌚\n\nThese luxury timepieces often show up as Key Valuables in Illegal Operations, but they can't be sold for cash. They're collectibles that Jason and Lucia can wear as part of their outfits. There are 34 to find, mostly around Vice City, plus several in the wealthy Capri area. Swipe for where to look and how to track your collection.\n\nAre you a completionist, or do you just grab whatever looks good? 👀\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAutoVI #GTAVI #ViceCity #Leonida #RockstarGames #GTA6Guide #GTA6Tips #Collectibles #Gaming",
+      "alt_text": "Graphic with the headline about GTA 6 collectible watches, showing that they can't be sold but can be worn by Jason and Lucia.",
+      "score": 6,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Not for sale",
+          "text": "Watches often appear as Key Valuables in Illegal Operations, but unlike cars or safe contraband, they can't be sold for cash. They're wearable collectibles for Jason and Lucia."
+        },
+        {
+          "title": "34 luxury watches to find",
+          "text": "Jason can find 18 and Lucia 16. Most are in the Vice City area, with several more in the especially affluent Capri area."
+        },
+        {
+          "title": "Where to look",
+          "text": "Some come from Illegal Operations as Key Valuables, but plenty are simply in houses and other buildings. Once picked up, a watch is unlocked for both characters in the wardrobe's Accessories tab."
+        },
+        {
+          "title": "Track your collection",
+          "text": "Open the map (Touch Pad on PS5, View on Xbox Series X), go to Progress, then Collections, then Exploration. Check the Discovered Styles collection for your watch progress."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
+      "text_message_id": 1270
     }
   },
   "queue": [],
@@ -4087,7 +4144,6 @@
     }
   ],
   "drafts_sent": [
-    1796558936.2644584,
     1796562539.4555955,
     1796566167.0408154,
     1796576949.5893304,
@@ -4114,12 +4170,12 @@
     1796713754.41782,
     1796713764.4476635,
     1796720933.6323986,
-    1796728145.7432747
+    1796728145.7432747,
+    1796731749.6277192
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
@@ -4148,6 +4204,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996704/Cal_Hampton_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg"
   ]
 }
