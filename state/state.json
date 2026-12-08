@@ -2,15 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796717317.1512072,
+  "last_scout": 1796720915.5835016,
   "seen": {
-    "10a7aa70a25a8d54": 1795509577.8484902,
-    "f205542cdbba5989": 1795509577.8484902,
-    "2cac0a3792551768": 1795509577.8484902,
-    "3a15babd164b907e": 1795509577.8484902,
-    "214539757a752e1c": 1795509577.8484902,
-    "b9c07cd3ba8e9109": 1795509577.8484902,
-    "8d96df195e327d44": 1795509577.8484902,
     "6dc1131cbf773a6a": 1795513121.2001834,
     "4702923fe5ff9a37": 1795513121.2001834,
     "3f7cb31f3784dcda": 1795513121.2001834,
@@ -2908,7 +2901,9 @@
     "49a76ebf6c5c763e": 1796717323.435852,
     "70899d4b93a90cad": 1796717323.435852,
     "0abe3e04dc964ee8": 1796717323.435852,
-    "0c3a732155be773b": 1796717323.435852
+    "0c3a732155be773b": 1796717323.435852,
+    "6ef701260720119d": 1796720921.7073526,
+    "a1f13be822253dbc": 1796720921.7073526
   },
   "drafts": {
     "1dd9b87a4f": {
@@ -3260,6 +3255,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
       "text_message_id": 1260
+    },
+    "ff7fb2349b": {
+      "id": "ff7fb2349b",
+      "created": 1796720932.273369,
+      "headline": "GTA VI Soundtrack Hits No. 1 for a Second Straight Week",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlJjeHlXTjc2al9yZWRKTWZObDNIdjJRYjFnOW1rWEtKbjhQYmRvWFBFUm5vWXIxeGNVQjJ2U1VrbmZoOWppaVY1bXlVQ3E0RzFtSWRNMkJOeV9URG1ILWxnRDA4WmVGQm1vNVpUZWpzUndPMVBIcEdlcm14M2N4blVlbVd1Y3VtdVBqcklNSmpLeXdZVnNNSHE3ZUdkM09XNjlCZHdGNHAyblpmaEpKUGFwaXlyVHJXTXFN?oc=5",
+      "source": "Power 106",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796720931/gta-bot/ff7fb2349b-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796720931/gta-bot/ff7fb2349b-0.jpg"
+      ],
+      "full_caption": "Two weeks in, and the Grand Theft Auto VI soundtrack is still sitting at No. 1. 🎶\n\nPower 106 reports that the soundtrack has extended its historic chart run with a second week on top. That's a big result for a game soundtrack, and it shows how far GTA VI's music is reaching beyond the game itself.\n\nWhich track from the soundtrack has been on repeat for you?\n\nSource: Power 106\n\n#GTAVI #GTA6 #GrandTheftAutoVI #Leonida #ViceCity #RockstarGames #GTASoundtrack #ChartNews #GamingNews #VideoGameMusic",
+      "alt_text": "Graphic with the text 'GTA VI Soundtrack Hits No. 1 for a Second Straight Week' on a GTA VI-style background.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
+      "text_message_id": 1262
     }
   },
   "queue": [],
@@ -4101,7 +4115,6 @@
     }
   ],
   "drafts_sent": [
-    1796548132.9893208,
     1796558936.2644584,
     1796562539.4555955,
     1796566167.0408154,
@@ -4127,12 +4140,12 @@
     1796672419.5529504,
     1796710166.417087,
     1796713754.41782,
-    1796713764.4476635
+    1796713764.4476635,
+    1796720933.6323986
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
@@ -4161,6 +4174,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996704/Cal_Hampton_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg"
   ]
 }
