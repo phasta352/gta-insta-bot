@@ -2,34 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796742515.6462219,
+  "last_scout": 1796746125.7189403,
   "seen": {
-    "d5355a45674efd2d": 1795534790.354552,
-    "38434c774e7d625a": 1795534790.354552,
-    "cf7d6e5dbfc34d14": 1795534790.354552,
-    "c926f8064596f164": 1795534790.354552,
-    "d419330ab7ca9945": 1795534790.354552,
-    "a07023272d73f5ec": 1795534790.354552,
-    "2524f327042ba215": 1795534790.354552,
-    "6555b63a067742bf": 1795534790.354552,
-    "d1c7e2429cd20b9a": 1795534790.354552,
-    "f911eb1c33bfd406": 1795534790.354552,
-    "1a202806dc47a39f": 1795534790.354552,
-    "d018679f15306fe5": 1795534790.354552,
-    "df9a8c3576c79097": 1795534790.354552,
-    "9edf2d7626fecad4": 1795534790.354552,
-    "a2dc03bcba0f490d": 1795534790.354552,
-    "98d27507de3d206c": 1795534790.354552,
-    "7e4cb38d7c4d055e": 1795534790.354552,
-    "61ebcd9f13f3aeab": 1795534790.354552,
-    "aecc86e2196bcf25": 1795534790.354552,
-    "90516b046b147a42": 1795534790.354552,
-    "bebd6c8b8e08ec95": 1795534790.354552,
-    "474649fd93061444": 1795534790.354552,
-    "8d6ea4b3d6a2cc40": 1795534790.354552,
-    "067cf5aa1a48ff14": 1795534790.354552,
-    "4cc10b5a36f2a4fe": 1795534790.354552,
-    "daaf71d9980d23cc": 1795534790.354552,
     "27ccd1609693b5c8": 1795538380.1280873,
     "2e390e8dc7b2c2fd": 1795538380.1280873,
     "7ccc97e4a20b97ec": 1795538380.1280873,
@@ -2889,7 +2863,25 @@
     "7e8d982a8737958a": 1796742526.1502638,
     "8f970761c954bb51": 1796742526.1502638,
     "a16c73022ef7e0c8": 1796742526.1502638,
-    "ccbf5925cc3ba322": 1796742526.1502638
+    "ccbf5925cc3ba322": 1796742526.1502638,
+    "1569a7e81fc1151c": 1796746135.4320407,
+    "451c4baf07662244": 1796746135.4320407,
+    "f5c01fd25cddf6ae": 1796746135.4320407,
+    "0126aea53ace976d": 1796746135.4320407,
+    "c4dd1990eb077941": 1796746135.4320407,
+    "e0fec9455be68d36": 1796746135.4320407,
+    "ff78e5bdff2f6ec8": 1796746135.4320407,
+    "e87c2a99795efd85": 1796746135.4320407,
+    "eb589f8219cafa1b": 1796746135.4320407,
+    "bff1d439ff416bd0": 1796746135.4320407,
+    "c28dea7b20c97da5": 1796746135.4320407,
+    "d904686c4c927d36": 1796746135.4320407,
+    "1afef74dd09acd4d": 1796746135.4320407,
+    "e6fb185230bbe673": 1796746135.4320407,
+    "b8392afa3d6ff152": 1796746135.4320407,
+    "cd8b8b5077be48ef": 1796746135.4320407,
+    "a05db92000f03685": 1796746135.4320407,
+    "561ab401324d8864": 1796746135.4320407
   },
   "drafts": {
     "207b1eedb8": {
@@ -3281,6 +3273,86 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
       "text_message_id": 1284
+    },
+    "1de0bd5c68": {
+      "id": "1de0bd5c68",
+      "created": 1796746173.5203156,
+      "headline": "How to Get the Pfister Gentrifier Comet in GTA 6",
+      "url": "https://www.polygon.com/gta-6-pfister-gentrifier-comet-location-how-to-get-easter-egg-grand-theft-auto/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746147/gta-bot/1de0bd5c68-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746147/gta-bot/1de0bd5c68-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746148/gta-bot/1de0bd5c68-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746149/gta-bot/1de0bd5c68-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746150/gta-bot/1de0bd5c68-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746150/gta-bot/1de0bd5c68-4.jpg"
+      ],
+      "full_caption": "Want every standout vehicle in GTA 6? This one starts with a very tall tower and a thrown egg. 🥚\n\nThe Pfister Gentrifier Comet is a fairly standard yellow sports car, but unlocking it takes a strange chain of steps across Bluegrass and Salton. Swipe through for the full route.\n\nHave you tracked down this one yet?\n\nSource: Polygon\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #GTA6Guide #GTA6Tips #RockstarGames #EasterEgg #GTA6Vehicles #Gaming",
+      "alt_text": "Graphic with the headline 'How to Get the Pfister Gentrifier Comet in GTA 6', marked as a guide for The Leonida Daily.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796746172/gta-bot/1de0bd5c68-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Climb the giant tower",
+          "text": "Head to the southern half of Bluegrass and find the tallest telephone tower in Leonida. Take the ladders to the top. It feels endless, but should take around five minutes."
+        },
+        {
+          "title": "Throw the egg",
+          "text": "Grab the easter egg from the bird's nest at the summit and throw it off. A cutscene shows it landing on the Gentrifier Comet, driven by a real estate agent. Parachutes and a base jump spot help you get down."
+        },
+        {
+          "title": "Destroy a kitty litter lab",
+          "text": "Go to the motel in south Salton, at the bottom of SW 7th Ave next to the Slator Towing Inc robbery opportunity. Destroy the lab in an upstairs apartment. This needs some story progress to unlock first."
+        },
+        {
+          "title": "Come back for the car",
+          "text": "Return the next day. The apartment will be burnt out and the Comet parked outside. Steal it to keep it, or open the WAiNK app to scan it for your progress."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_02.jpg",
+      "text_message_id": 1291
+    },
+    "e2cd3e2989": {
+      "id": "e2cd3e2989",
+      "created": 1796746191.8503683,
+      "headline": "Where to find the Baller ST-D for Randy's car list",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-gallivanter-baller-st-d/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746188/gta-bot/e2cd3e2989-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746188/gta-bot/e2cd3e2989-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746189/gta-bot/e2cd3e2989-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746190/gta-bot/e2cd3e2989-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746190/gta-bot/e2cd3e2989-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796746191/gta-bot/e2cd3e2989-4.jpg"
+      ],
+      "full_caption": "Stuck hunting the Gallivanter Baller ST-D? Here's where to look. 🚗\n\nThe best pick is the Big Shot Baller ST-D in Washington Beach. It sits in a walled, off-road car park, so it's easy to grab without being spotted. It also counts toward the Blinged Up collection. Other ST-Ds turn up on western Starfish Island and south of Waning Sands.\n\nWhich spot do you use first?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAuto6 #GTAVI #ViceCity #Leonida #GTA6Guide #GTA6Cars #GTAOnline #RockstarGames #GamingTips",
+      "alt_text": "Graphic with the headline about where to find the Gallivanter Baller ST-D in GTA 6 for Randy's car wishlist.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Know what you're after",
+          "text": "Randy's client wants the Baller ST-D specifically. The ST-D is a fairly new addition to the GTA series and returns from GTA Online. Standard Ballers won't count."
+        },
+        {
+          "title": "Best spot: Washington Beach",
+          "text": "The Big Shot Baller ST-D is parked in a small, walled, off-road car park in Washington Beach. That makes it easy to steal without being caught, and gives you a quick getaway."
+        },
+        {
+          "title": "Bonus: Blinged Up collection",
+          "text": "The Big Shot is part of the Blinged Up car collection. If you're aiming to complete every checklist, you'll need to find and scan this one at some point."
+        },
+        {
+          "title": "More spawn locations",
+          "text": "Try western Starfish Island, which is also good for other cars on Randy's list. You can also check outside a house in a suburban cul-de-sac south of Waning Sands. Confirm it's the ST-D with your WAiNK tool."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
+      "text_message_id": 1297
     }
   },
   "queue": [],
@@ -4150,13 +4222,13 @@
     1796731749.6277192,
     1796735350.8666036,
     1796742536.3276982,
-    1796742551.609385
+    1796742551.609385,
+    1796746178.15293,
+    1796746193.8963413
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/DreQuan_Priest_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_20.jpg",
@@ -4184,6 +4256,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg"
   ]
 }
