@@ -2,21 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796739028.4150193,
+  "last_scout": 1796742515.6462219,
   "seen": {
-    "cb967c6067c929aa": 1795531127.38606,
-    "5cb802cbd1c67ef1": 1795531127.38606,
-    "9b865e09a0a100da": 1795531127.38606,
-    "ed1af9ee6b7800da": 1795531127.38606,
-    "34ce26bce782e5c6": 1795531127.38606,
-    "bc25c03d4b8680ff": 1795531127.38606,
-    "4e5a00c7f056f31c": 1795531127.38606,
-    "3335e8c006e31423": 1795531127.38606,
-    "a4bf65159fd900c5": 1795531127.38606,
-    "036f3432af4bd3e4": 1795531127.38606,
-    "f3d1d3bdf6fdf052": 1795531127.38606,
-    "899d0854aedfba11": 1795531127.38606,
-    "d9b2b68228754c3d": 1795531127.38606,
     "d5355a45674efd2d": 1795534790.354552,
     "38434c774e7d625a": 1795534790.354552,
     "cf7d6e5dbfc34d14": 1795534790.354552,
@@ -2887,7 +2874,22 @@
     "c189e46092bafa06": 1796739036.518861,
     "833a5c020803f268": 1796739036.518861,
     "a0b1fb1d64556950": 1796739036.518861,
-    "51afe02826e481e7": 1796739036.518861
+    "51afe02826e481e7": 1796739036.518861,
+    "ff4011b3f9fd8b33": 1796742526.1502638,
+    "aaf7e0eee22ca09a": 1796742526.1502638,
+    "d15f0a98d1459796": 1796742526.1502638,
+    "938b8b48a330a687": 1796742526.1502638,
+    "65121f4cffaff270": 1796742526.1502638,
+    "6027e7f4020ef2b7": 1796742526.1502638,
+    "de182517d7a0fd8f": 1796742526.1502638,
+    "d4436af712c62068": 1796742526.1502638,
+    "06715db210910dd9": 1796742526.1502638,
+    "753a0fea3dc9b9d5": 1796742526.1502638,
+    "67aef8b6224cd6e0": 1796742526.1502638,
+    "7e8d982a8737958a": 1796742526.1502638,
+    "8f970761c954bb51": 1796742526.1502638,
+    "a16c73022ef7e0c8": 1796742526.1502638,
+    "ccbf5925cc3ba322": 1796742526.1502638
   },
   "drafts": {
     "1f1186cc14": {
@@ -3300,6 +3302,65 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
       "text_message_id": 1276
+    },
+    "c6269e834c": {
+      "id": "c6269e834c",
+      "created": 1796742535.2847042,
+      "headline": "GTA VI Update Fixes Mission, Autosave and Player Model Bugs",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQ3lJOXpXSmtjV2R0Y3VkVTJvRGNHRHgtc2RkdTYxUE04MXVsR1p3d2NVcFhKUzB3bFVXRF9pVVNlYWlyc1lPUjdPSXJaUnliaTE5Rkt4d2UzQWozOHM0U00xeFEtZmF4ZFAzSGhWX0hIRGlwSHVQNmtQbnkwNjdGb1M4VU9tSHdTa28tMVU2VlFRT3gwZTZXQzJObVlwbmIxdFRaaE0yVF9RTTBudXVnTHd4WVJDNGl3UWpRbXJ0SVE?oc=5",
+      "source": "Game Informer",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796742534/gta-bot/c6269e834c-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796742534/gta-bot/c6269e834c-0.jpg"
+      ],
+      "full_caption": "A fresh GTA VI update is here, and it's a bug-squashing one. 🛠️\n\nPer Game Informer, the latest patch fixes broken story missions, autosave problems and player model bugs, with more fixes on top. Mission and save issues are among the most frustrating bugs to hit, so these fixes should make play smoother. We're still waiting on the full patch notes, so check the official channels for the complete list.\n\nWhich bug were you most glad to see fixed?\n\nSource: Game Informer\n\n#GTAVI #GTA6 #GrandTheftAuto #GrandTheftAutoVI #RockstarGames #Leonida #PatchNotes #GameUpdate #GTANews #Gaming",
+      "alt_text": "News graphic announcing a new GTA VI update that fixes story mission, autosave and player model bugs.",
+      "score": 9,
+      "reel_url": null,
+      "category": "PATCH NOTES",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
+      "text_message_id": 1278
+    },
+    "3582c2eed0": {
+      "id": "3582c2eed0",
+      "created": 1796742550.2581341,
+      "headline": "GTA 6 Guide: Where to Find a Pfister Growler in Vice City",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-pfister-growler-vehicle-location/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796742546/gta-bot/3582c2eed0-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796742546/gta-bot/3582c2eed0-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796742547/gta-bot/3582c2eed0-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796742548/gta-bot/3582c2eed0-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796742549/gta-bot/3582c2eed0-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796742549/gta-bot/3582c2eed0-4.jpg"
+      ],
+      "full_caption": "Need a Pfister Growler? There are two used ones parked in Southside 🚗\n\nThis sleek sports car is on Randy's Wish List, so a spare is handy if you want to sell one. Head to the northern end of Southside in Vice City and find the Ron Stop'N'Snack gas station. The dealership across the road has two Growlers out front.\n\nWhich car are you hunting for next?\n\nSource: VGC\n\n#GTA6 #GrandTheftAuto6 #GTAVI #ViceCity #Leonida #PfisterGrowler #GTA6Guide #GTA6Tips #RockstarGames #Gaming",
+      "alt_text": "Graphic with the headline about where to find a Pfister Growler sports car in Southside, Vice City, in Grand Theft Auto 6.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Why the Growler?",
+          "text": "The Pfister Growler is a sleek, stylish sports car and one of the nicest rides in GTA 6. It's also on Randy's Wish List, so it's in demand."
+        },
+        {
+          "title": "Head to Southside",
+          "text": "Go to the Southside district of Vice City and travel to its northern point. Look for the Ron Stop'N'Snack gas station."
+        },
+        {
+          "title": "Check the used car lot",
+          "text": "Across the road from the gas station is a used car dealership, one of several nearby. Two used Growlers are parked in front of the building."
+        },
+        {
+          "title": "Grab one with the Key Cloner",
+          "text": "You can hop into one of the Growlers using the Key Cloner you get from Randy. That's handy if you want a second car to sell."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
+      "text_message_id": 1284
     }
   },
   "queue": [],
@@ -4167,13 +4228,13 @@
     1796720933.6323986,
     1796728145.7432747,
     1796731749.6277192,
-    1796735350.8666036
+    1796735350.8666036,
+    1796742536.3276982,
+    1796742551.609385
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/DreQuan_Priest_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_05.jpg",
@@ -4201,6 +4262,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg"
   ]
 }
