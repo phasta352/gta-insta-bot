@@ -2,33 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796731712.2636955,
+  "last_scout": 1796735315.4764762,
   "seen": {
-    "cd8a94111d265d3b": 1795523949.0782015,
-    "e1c71056ef1d5b13": 1795523949.0782015,
-    "9502469388d4a779": 1795523949.0782015,
-    "97284167929cf352": 1795523949.0782015,
-    "c45bad7d68b32842": 1795523949.0782015,
-    "9c30b7584e3e984f": 1795523949.0782015,
-    "72c6b4ce0b3e5582": 1795523949.0782015,
-    "99a13f9baf616590": 1795523949.0782015,
-    "c2e3fdaae04d19fe": 1795523949.0782015,
-    "d04dbe45fbd2ac01": 1795523949.0782015,
-    "dc8fd172d7ac571f": 1795523949.0782015,
-    "69daedeaea4a40d6": 1795523949.0782015,
-    "f039a4a367bd15a8": 1795523949.0782015,
-    "f2ff094092f0a09a": 1795523949.0782015,
-    "cd00d00c311843a3": 1795523949.0782015,
-    "e9e812ae7e398aca": 1795523949.0782015,
-    "03b2a6701b68139d": 1795523949.0782015,
-    "7a24b5cfa83bddd2": 1795523949.0782015,
-    "db4eb5172c31857f": 1795523949.0782015,
-    "f60c963302b605d1": 1795523949.0782015,
-    "d43c2e044969c08a": 1795523949.0782015,
-    "ee5551acbccd014d": 1795523949.0782015,
-    "c4436b6e54f2f414": 1795523949.0782015,
-    "23da71dc5a3be287": 1795523949.0782015,
-    "558e67e6ab228b75": 1795523949.0782015,
     "9808e73f05458c9b": 1795527525.9670446,
     "3db13a5b4b16a16c": 1795527525.9670446,
     "ea62d0668e5c6ed4": 1795527525.9670446,
@@ -2892,7 +2867,28 @@
     "35203209498e8efb": 1796731720.6241755,
     "57783a84eb4107f3": 1796731720.6241755,
     "023f7c8777b101cb": 1796731720.6241755,
-    "bdfbfd1229fe70a2": 1796731720.6241755
+    "bdfbfd1229fe70a2": 1796731720.6241755,
+    "4b862e7d8e33f45f": 1796735323.3592632,
+    "70a1e85ca5dec50a": 1796735323.3592632,
+    "ccf314652d5442ea": 1796735323.3592632,
+    "5fcd321a0774a3b1": 1796735323.3592632,
+    "a8c726b4548128bf": 1796735323.3592632,
+    "511b219e344f48e9": 1796735323.3592632,
+    "76f832539e05c0aa": 1796735323.3592632,
+    "3860d49b313251f3": 1796735323.3592632,
+    "7c115d9fd59ae071": 1796735323.3592632,
+    "4979fcc89eff7efa": 1796735323.3592632,
+    "dd41a9ec1c63cb07": 1796735323.3592632,
+    "e64d4357f1a1f827": 1796735323.3592632,
+    "b03c9f51ec618360": 1796735323.3592632,
+    "21d47ef19e99b775": 1796735323.3592632,
+    "3b5fe7494f6db881": 1796735323.3592632,
+    "aad58078b8dec836": 1796735323.3592632,
+    "cda571e408621f0b": 1796735323.3592632,
+    "2e183ce07a9ea581": 1796735323.3592632,
+    "ee119ac8f7c8e475": 1796735323.3592632,
+    "8692d94e98693d5b": 1796735323.3592632,
+    "b7c65063be18b907": 1796735323.3592632
   },
   "drafts": {
     "f0c51335a3": {
@@ -3284,6 +3280,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
       "text_message_id": 1270
+    },
+    "63d0314f39": {
+      "id": "63d0314f39",
+      "created": 1796735346.2377896,
+      "headline": "How to find GTA 6's Scarface easter eggs and Tony Montana gear",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-scarface-easter-eggs-references/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796735342/gta-bot/63d0314f39-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796735342/gta-bot/63d0314f39-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796735342/gta-bot/63d0314f39-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796735343/gta-bot/63d0314f39-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796735344/gta-bot/63d0314f39-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796735345/gta-bot/63d0314f39-4.jpg"
+      ],
+      "full_caption": "Say hello to your little friend in Vice City 🔫\n\nGTA 6 hides two Scarface easter eggs. One is a motel scene with a one-time exclusive SMG. The other is a Tony Montana-inspired car and shirt. Swipe for the timing, locations and rewards.\n\nHave you found them yet, and did the motel scene trigger on the first try?\n\nSource: VGC\n\n#GTA6 #GrandTheftAutoVI #GTAVI #ViceCity #Scarface #TonyMontana #EasterEggs #RockstarGames #GTAGuide #Leonida",
+      "alt_text": "Graphic with the headline 'How to find GTA 6's Scarface easter eggs and Tony Montana gear', a guide to two Scarface references in Vice City.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Before you start",
+          "text": "Play solo as Jason or Lucia, with no partner. The motel scene only triggers between roughly 12 PM and 1 PM in-game, which is just a few real minutes."
+        },
+        {
+          "title": "Find the Sunlite Motel",
+          "text": "It sits in an alley in the same building as Bobby Hurricane's bar, west of Muscle Sands. Upstairs, the first door on the right has a different doorknob and won't open. Come back at the right time, not before."
+        },
+        {
+          "title": "Trigger the scene",
+          "text": "Head down the rear staircase. The front stairs by the bar may break the egg. A shootout recreating a Scarface scene plays out, then the door opens. If it fails, leave by vehicle and return."
+        },
+        {
+          "title": "Rewards: SMG, car and shirt",
+          "text": "The room has cash, narcotics and the Little Friend W-10 SMG, a one-time pickup. Then go to the docks south of The Savannah on Waxman Island for a red Albany Cereza Manana with a Hawaiian shirt in the boot."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
+      "text_message_id": 1276
     }
   },
   "queue": [],
@@ -4125,7 +4161,6 @@
     }
   ],
   "drafts_sent": [
-    1796562539.4555955,
     1796566167.0408154,
     1796576949.5893304,
     1796576962.0018198,
@@ -4152,12 +4187,12 @@
     1796713764.4476635,
     1796720933.6323986,
     1796728145.7432747,
-    1796731749.6277192
+    1796731749.6277192,
+    1796735350.8666036
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/DreQuan_Priest_01.jpg",
@@ -4186,6 +4221,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg"
   ]
 }
