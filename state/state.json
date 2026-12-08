@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796755131.545557,
+  "last_scout": 1796758715.199369,
   "seen": {
     "1beda2ddbc2eb7a2": 1795549177.9953983,
     "55972970e34959ef": 1795549177.9953983,
@@ -2847,7 +2847,18 @@
     "d8592532e54ccca6": 1796755139.1502433,
     "a3cc27adc23304b9": 1796755139.1502433,
     "2b07fca54db98957": 1796755139.1502433,
-    "c249fd51ff23f10b": 1796755139.1502433
+    "c249fd51ff23f10b": 1796755139.1502433,
+    "714854db1962e917": 1796758727.3694797,
+    "c2abaf4f98ea8472": 1796758727.3694797,
+    "a2246cf968f6c9f1": 1796758727.3694797,
+    "c972be49cff95bc2": 1796758727.3694797,
+    "c6622681ae57eb18": 1796758727.3694797,
+    "f39de2737cb879f0": 1796758727.3694797,
+    "b34f1b419d56f95c": 1796758727.3694797,
+    "ad8ec4451b4e7912": 1796758727.3694797,
+    "1e81fe304521c53f": 1796758727.3694797,
+    "6ff0e9e3502a321f": 1796758727.3694797,
+    "fa67f877cb811b6d": 1796758727.3694797
   },
   "drafts": {
     "b928cd8f05": {
@@ -3260,6 +3271,46 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
       "text_message_id": 1308
+    },
+    "e583972f35": {
+      "id": "e583972f35",
+      "created": 1796758773.3094077,
+      "headline": "GTA 6 Techno Song Hides a Secret Message Players Are Chasing",
+      "url": "https://www.polygon.com/gta-6-rhythm-of-the-night-circoloco-mystery/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796758741/gta-bot/e583972f35-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796758741/gta-bot/e583972f35-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796758742/gta-bot/e583972f35-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796758743/gta-bot/e583972f35-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796758743/gta-bot/e583972f35-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796758745/gta-bot/e583972f35-4.jpg"
+      ],
+      "full_caption": "A techno track in GTA 6 has players hunting for a secret. 🎧\n\n'Rhythm of the Night' by Michael Bibi plays on the Circoloco Records station. Its long spoken section seems to point toward a hidden spot on the map. Nobody has solved it yet, and it's unclear what players are meant to find. Fan theories are flying, but none are confirmed by Rockstar.\n\nWhere do you think the song is pointing?\n\nSource: Polygon\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTA6Easter #EasterEggs #Circoloco #GTAcommunity #Gaming",
+      "alt_text": "Graphic for a GTA 6 news post about a mysterious techno song on the in-game Circoloco Records radio station that may hide a secret location clue.",
+      "score": 9,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796758772/gta-bot/e583972f35-reel.mp4",
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "The mystery track",
+          "text": "'Rhythm of the Night' by Michael Bibi plays on Circoloco Records, the in-game house and techno station. A long spoken section appears to direct players to a secret location on the map."
+        },
+        {
+          "title": "How to hear it",
+          "text": "The song plays randomly on the station. Tune in through a car radio, headphones or an in-house radio. Techno tracks run long, so expect a wait. A Redditor also shared footage on Dec. 7."
+        },
+        {
+          "title": "Where fans are looking",
+          "text": "One commenter links the lyrics to the area around Grayson in Lummox County. Many fans are focusing on the lyric about a lighthouse burning miles from shore, including a spooky one in Bonanza."
+        },
+        {
+          "title": "Still unsolved",
+          "text": "The spoken words are distorted and hard to parse, and the location is unconfirmed. Fans also hear a nod to the voiceover in Michael Jackson's 'Thriller'. Treat all of it as theory for now."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
+      "text_message_id": 1315
     }
   },
   "queue": [],
@@ -4101,7 +4152,6 @@
     }
   ],
   "drafts_sent": [
-    1796584138.5978148,
     1796587769.849588,
     1796587781.6938145,
     1796627347.0371304,
@@ -4132,12 +4182,12 @@
     1796746193.8963413,
     1796751534.985837,
     1796751583.4210942,
-    1796755167.3060782
+    1796755167.3060782,
+    1796758777.9362335
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Boobie_Ike_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
@@ -4166,6 +4216,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996750/Jason_and_Lucia_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg"
   ]
 }
