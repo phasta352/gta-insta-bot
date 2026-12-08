@@ -2,26 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796724556.9126797,
+  "last_scout": 1796728115.9413168,
   "seen": {
-    "5ad50e106abe9922": 1795516724.9867687,
-    "39ba9d3b69ee9df8": 1795516724.9867687,
-    "5565826519c05d49": 1795516724.9867687,
-    "5db27e129c1a1105": 1795516724.9867687,
-    "f7de919a985d1e90": 1795516724.9867687,
-    "cf32a3d26209ca34": 1795516724.9867687,
-    "5ee71e7b997be8c6": 1795516724.9867687,
-    "b04b9e8c628647ae": 1795516724.9867687,
-    "f95772c4b6ceb890": 1795516724.9867687,
-    "27057b1de4cd12a6": 1795516724.9867687,
-    "dc44138fcf777e80": 1795516724.9867687,
-    "789729a6855bf1f3": 1795516724.9867687,
-    "1da336233c76087f": 1795516724.9867687,
-    "c077e749929787c9": 1795516724.9867687,
-    "77b1c5032ea35eb5": 1795516724.9867687,
-    "8229dc65af102ab5": 1795516724.9867687,
-    "b2947786810dc19a": 1795516724.9867687,
-    "94b91a34f022ef81": 1795516724.9867687,
     "2e7fdfabdf64d115": 1795520327.4697933,
     "f6d085bb9f293d75": 1795520327.4697933,
     "2b261139a7c2a6ae": 1795520327.4697933,
@@ -2900,7 +2882,17 @@
     "997549c4b3ea5d79": 1796724563.580067,
     "9ab3908b6e9ba335": 1796724563.580067,
     "44a204edfdcc087a": 1796724563.580067,
-    "a56e158c3015096d": 1796724563.580067
+    "a56e158c3015096d": 1796724563.580067,
+    "bc888271bb0ff37f": 1796728123.496771,
+    "063b05c638a34415": 1796728123.496771,
+    "0e6e59b876727fd5": 1796728123.496771,
+    "7633c67b215f9620": 1796728123.496771,
+    "5f76abea613f752a": 1796728123.496771,
+    "5abdecaf490908ce": 1796728123.496771,
+    "395d3024c360a67d": 1796728123.496771,
+    "c2ea302be142f61e": 1796728123.496771,
+    "a6f81977581e700d": 1796728123.496771,
+    "af7aa7358dc70e99": 1796728123.496771
   },
   "drafts": {
     "474a0603d0": {
@@ -3252,6 +3244,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
       "text_message_id": 1262
+    },
+    "ed6bccad3e": {
+      "id": "ed6bccad3e",
+      "created": 1796728144.2090375,
+      "headline": "Rockstar Teases a GTA 6 Map That Could Grow With Updates",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1tZENzMXo0TlJHZUQ4azVncl84NUc0ZllWcUZTaGVaZFA0Szl2eWFOcDAxZG9oeHRRNFlOdVdJdnB1MV95YUFyVmEyNGRZbmdwRUtEbjVlWHVSdFNXbDBncExOeHhrTTRMcVFyTVBpdUw?oc=5",
+      "source": "NoobFeed",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796728143/gta-bot/ed6bccad3e-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796728143/gta-bot/ed6bccad3e-0.jpg"
+      ],
+      "full_caption": "Could the Leonida map get bigger after launch? 🗺️\n\nAccording to NoobFeed, Rockstar has teased that the GTA 6 map could expand through future updates. The report is based on a tease rather than a detailed announcement, so there's no word yet on what might be added, where, or when. If it holds up, the world could keep evolving long after release. We'll share more once Rockstar gives specifics.\n\nWhat would you most want to see added to the map first?\n\nSource: NoobFeed\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTAOnline #GTANews #GTA6Map #Gaming",
+      "alt_text": "News graphic with the headline about Rockstar teasing that the GTA 6 map could expand with future updates.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
+      "text_message_id": 1264
     }
   },
   "queue": [],
@@ -4119,12 +4130,12 @@
     1796710166.417087,
     1796713754.41782,
     1796713764.4476635,
-    1796720933.6323986
+    1796720933.6323986,
+    1796728145.7432747
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Vice_City_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_03.jpg",
@@ -4153,6 +4164,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996704/Cal_Hampton_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg"
   ]
 }
