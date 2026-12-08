@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796672382.219815,
+  "last_scout": 1796710121.619368,
   "seen": {
     "b95ba83b7c5faffd": 1795502326.6559682,
     "63435bc73ee85819": 1795502326.6559682,
@@ -2935,7 +2935,64 @@
     "6b2acac349e3c0c0": 1796672389.6011367,
     "f43344e396281e26": 1796672389.6011367,
     "44323e4360cd1ef9": 1796672389.6011367,
-    "d00b6124f7580e3c": 1796672389.6011367
+    "d00b6124f7580e3c": 1796672389.6011367,
+    "5437018d40a49373": 1796710132.6242404,
+    "da499dc532d1977f": 1796710132.6242404,
+    "956f0762d9cf64a8": 1796710132.6242404,
+    "18bf6a2238e0a76e": 1796710132.6242404,
+    "74b8490c809f88e0": 1796710132.6242404,
+    "4a8bff415bd259a1": 1796710132.6242404,
+    "659a88ab620de8d1": 1796710132.6242404,
+    "5feda4e263ada54e": 1796710132.6242404,
+    "9658a2a6fbafa10a": 1796710132.6242404,
+    "c13aecec1e596154": 1796710132.6242404,
+    "47854c0d4b76e425": 1796710132.6242404,
+    "00a6e9a3cc7f9970": 1796710132.6242404,
+    "31d0f217d910371b": 1796710132.6242404,
+    "1885c44bc27edd07": 1796710132.6242404,
+    "113a59bb962cfc1d": 1796710132.6242404,
+    "50be0a7a8ac7142e": 1796710132.6242404,
+    "de23f589c6a1fece": 1796710132.6242404,
+    "8cca353ffd876bbe": 1796710132.6242404,
+    "3e0ea054a552a1e0": 1796710132.6242404,
+    "e45a23d2dd2ea980": 1796710132.6242404,
+    "ea1da3376231c6f6": 1796710132.6242404,
+    "b7cec517967842b4": 1796710132.6242404,
+    "16830b5b1c8407a7": 1796710132.6242404,
+    "bd57135da92be64a": 1796710132.6242404,
+    "0b0ffaa2bd333cbb": 1796710132.6242404,
+    "5c4ac91a1dd163b5": 1796710132.6242404,
+    "13d8b80186b97185": 1796710132.6242404,
+    "30799057a0b84efd": 1796710132.6242404,
+    "3a2064e2330df7ca": 1796710132.6242404,
+    "7ff7471b040af840": 1796710132.6242404,
+    "62ddaad99b1df3cb": 1796710132.6242404,
+    "727717f165cbeb13": 1796710132.6242404,
+    "488b62c0c142660b": 1796710132.6242404,
+    "7ee7ef3de692d6e5": 1796710132.6242404,
+    "d7902fa2a3ac1a25": 1796710132.6242404,
+    "9df48757f42b6b15": 1796710132.6242404,
+    "08bd46c5a7840e7c": 1796710132.6242404,
+    "ec68babec39171ba": 1796710132.6242404,
+    "f8f5a0205ec11e52": 1796710132.6242404,
+    "0b92849e9d6678bd": 1796710132.6242404,
+    "93479bc711fe460e": 1796710132.6242404,
+    "a704e00fe345df4c": 1796710132.6242404,
+    "f1204ced95c91ce2": 1796710132.6242404,
+    "76f7c7fb13d779d6": 1796710132.6242404,
+    "3e17d39c593fadff": 1796710132.6242404,
+    "7a73be7b25ac02a7": 1796710132.6242404,
+    "1e4ffcee9b7ff8e8": 1796710132.6242404,
+    "e8e68297c09043e4": 1796710132.6242404,
+    "fa36d41014b833ac": 1796710132.6242404,
+    "f16b52b8f7f1e2c4": 1796710132.6242404,
+    "22c9c22bd1f834ff": 1796710132.6242404,
+    "014c00e4447137dd": 1796710132.6242404,
+    "79a91cf949e1d9e1": 1796710132.6242404,
+    "cd594f6ade720e2a": 1796710132.6242404,
+    "d009d2263be0f00e": 1796710132.6242404,
+    "0a6a7d5f67127f52": 1796710132.6242404,
+    "92ca587b667fcaea": 1796710132.6242404
   },
   "drafts": {
     "b5173741e3": {
@@ -3287,6 +3344,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_16.jpg",
       "text_message_id": 1254
+    },
+    "bf3f771f0b": {
+      "id": "bf3f771f0b",
+      "created": 1796710164.8189838,
+      "headline": "GTA 6 Dodges the 6-7 Meme on Purpose, Per Rockstar's Rob Nelson",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JWUc4VFAyVUV5cEk1bFVKYUFUZjFuOEwtaDF3S2JhZWdNbmM1QkRBb3ZhYlhaT0lIc0N2bUItSUd5YWtGR2gzcW9OdmQ0eFF4NXpaQU5GLUo4U2ctUGZWUEY0V3E5djA?oc=5",
+      "source": "GameRant",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796710164/gta-bot/bf3f771f0b-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796710164/gta-bot/bf3f771f0b-0.jpg"
+      ],
+      "full_caption": "GTA VI and the 6-7 meme? Apparently that's a deliberate no. 👀\n\nAccording to a GameRant report, Rockstar's Rob Nelson says the game skips the meme on purpose. We only have the headline so far, so the context and exact wording are still to come.\n\nIt's a small hint at the tone Rockstar wants for Leonida, and we'll update you when fuller details land.\n\nDo you want GTA VI to lean into internet trends, or stay timeless?\n\nSource: GameRant\n\n#GTA6 #GTAVI #RockstarGames #Leonida #ViceCity #GTAOnline #GTANews #GamingNews #Gaming #OpenWorld",
+      "alt_text": "News graphic with the headline that GTA VI deliberately skips the 6-7 meme, according to Rockstar's Rob Nelson.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
+      "text_message_id": 1256
     }
   },
   "queue": [],
@@ -4128,7 +4204,6 @@
     }
   ],
   "drafts_sent": [
-    1796537339.8558924,
     1796544551.5722337,
     1796548132.9893208,
     1796558936.2644584,
@@ -4153,12 +4228,12 @@
     1796665430.7141004,
     1796668888.4821954,
     1796668899.6396122,
-    1796672419.5529504
+    1796672419.5529504,
+    1796710166.417087
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996710/DreQuan_Priest_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
@@ -4187,6 +4262,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_16.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_16.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg"
   ]
 }
