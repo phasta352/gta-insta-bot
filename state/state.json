@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796825314.5764282,
+  "last_scout": 1796828924.9603295,
   "seen": {
     "1684b09ac96c76d8": 1795619389.2744455,
     "f881b58ebcb55cfd": 1795619389.2744455,
@@ -2799,7 +2799,26 @@
     "c86676dd02f5b18d": 1796825322.0315602,
     "3ae6638cb415321d": 1796825322.0315602,
     "003ad9f7a747375f": 1796825322.0315602,
-    "965a7981e30ea1bf": 1796825322.0315602
+    "965a7981e30ea1bf": 1796825322.0315602,
+    "262f0cb95b43232b": 1796828934.42324,
+    "40debfdd51cb74c9": 1796828934.42324,
+    "381fec9f47b092e4": 1796828934.42324,
+    "fc48e0f6674b97a3": 1796828934.42324,
+    "8b9df65537f2cf99": 1796828934.42324,
+    "c38c0a871d0a53d9": 1796828934.42324,
+    "ead34b82c975dc25": 1796828934.42324,
+    "9a7ae2961da91863": 1796828934.42324,
+    "352b1efbbe1da7c6": 1796828934.42324,
+    "d2a09e5e6ffb82fb": 1796828934.42324,
+    "783584eac40bfbe3": 1796828934.42324,
+    "6adf032a7776405c": 1796828934.42324,
+    "3dc91a06eff5a476": 1796828934.42324,
+    "4e4abc72174b71db": 1796828934.42324,
+    "d5812ebf66584b5b": 1796828934.42324,
+    "9bfe086efc02b339": 1796828934.42324,
+    "4c7c3461f4a321cc": 1796828934.42324,
+    "629ae98a3c88b558": 1796828934.42324,
+    "606b11edc5f7d8ee": 1796828934.42324
   },
   "drafts": {
     "c6269e834c": {
@@ -3313,6 +3332,44 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
       "text_message_id": 1351
+    },
+    "bef5e501de": {
+      "id": "bef5e501de",
+      "created": 1796828951.9578521,
+      "headline": "Rockstar's Rob Nelson: GTA 6 never had unlimited money",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR0tYelVFQVQ3NjY5SGFSMTJEY3NPV21kMUdGVnVlQnVpcXUtTm9HNlAwWEh1X1JDbHlOMDFyT2YwNTFxNWpqWXFaU1NLSFlPSXhnZk1LT1pKUGdCeDlBT1I4RncyMmVzVnZFY0FZb0xiTHFBZ2hTcVA1QzdxbDRIeURnRHg4S3M5X21V?oc=5",
+      "source": "eGamers.io",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796828951/gta-bot/bef5e501de-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796828951/gta-bot/bef5e501de-0.jpg"
+      ],
+      "full_caption": "Unlimited cash in GTA 6? Not according to Rockstar North. 💸\n\nRob Nelson of Rockstar North has reportedly said the game never had unlimited money. Only the headline has been reported so far, so we're waiting on the full context. If more details land, we'll share them.\n\nShould GTA 6 make money feel hard to earn, or should it be easy to come by?\n\nSource: eGamers.io\n\n#GTA6 #GTAVI #RockstarGames #RockstarNorth #GrandTheftAutoVI #GTANews #Leonida #GTAOnline #GamingNews #VideoGames",
+      "alt_text": "News graphic with the headline that Rockstar North's Rob Nelson says GTA 6 never had unlimited money.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
+      "text_message_id": 1354
+    },
+    "26e25080bf": {
+      "id": "26e25080bf",
+      "created": 1796828971.3111422,
+      "headline": "A GTA 6 PS5 bundle is $80 off at Walmart",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR2F0dmVsMjYxOEczQjQxb0VDZmV5NHgwNEtYOTNXNXAwdUdFNU94UW43ek5jLWxJd0NxbVJFTVJtNnNZS1dlZ3o2UDZIam92WnBKT1JPZVhXS2ZiWnBGUG1pQjVJQnBITW9hbFBSZ1ZlT2dIUWx4QWZMcHY3aWs3RXNCeXZ0TW93Yi1SdHJWSk05X1hEa21qbUJQRQ?oc=5",
+      "source": "New York Post",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796828970/gta-bot/26e25080bf-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796828970/gta-bot/26e25080bf-0.jpg"
+      ],
+      "full_caption": "Console deal alert: a GTA 6 PS5 bundle just got $80 cheaper at Walmart. 🎮\n\nNew York Post says it's one of the few GTA 6 PS5 bundles it has found so far, so options are limited. If you want to play on PlayStation 5, this is one to check out.\n\nThe report doesn't say how long the discount lasts. Check the Walmart listing for the final price, what's included and stock before you buy.\n\nWill you grab a bundle or stick with your current console?\n\nSource: New York Post\n\n#GTA6 #GTAVI #GrandTheftAutoVI #PS5 #PlayStation5 #PS5Bundle #GamingDeals #Walmart #RockstarGames #LeonidaDaily",
+      "alt_text": "Graphic with the text 'A GTA 6 PS5 bundle is $80 off at Walmart' in the style of a gaming news post.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
+      "text_message_id": 1356
     }
   },
   "queue": [],
@@ -4186,13 +4243,13 @@
     1796814572.0990336,
     1796818159.049143,
     1796821758.52734,
-    1796821797.5608282
+    1796821797.5608282,
+    1796828955.9616249,
+    1796828984.3652446
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_16.jpg",
@@ -4220,6 +4277,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg"
   ]
 }
