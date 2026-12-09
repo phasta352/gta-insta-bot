@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796828924.9603295,
+  "last_scout": 1796832526.398398,
   "seen": {
     "4185101dd0616745": 1795623121.5512562,
     "5a4bc7d94056ee65": 1795623121.5512562,
@@ -2794,7 +2794,19 @@
     "9bfe086efc02b339": 1796828934.42324,
     "4c7c3461f4a321cc": 1796828934.42324,
     "629ae98a3c88b558": 1796828934.42324,
-    "606b11edc5f7d8ee": 1796828934.42324
+    "606b11edc5f7d8ee": 1796828934.42324,
+    "735f13d7fec2149a": 1796832536.558784,
+    "640241e6e14d198a": 1796832536.558784,
+    "eedd6eaf0ecb3801": 1796832536.558784,
+    "e80258d4eb8ec283": 1796832536.558784,
+    "c5afe27b0c09c023": 1796832536.558784,
+    "85410948b9ba254e": 1796832536.558784,
+    "d44d4c2925b5efdd": 1796832536.558784,
+    "1fd968ab83ec9422": 1796832536.558784,
+    "598aa07f167fb02b": 1796832536.558784,
+    "9f17a9dde6df8638": 1796832536.558784,
+    "372a934d5bc7e169": 1796832536.558784,
+    "c79c5187e4bf9b0b": 1796832536.558784
   },
   "drafts": {
     "1de0bd5c68": {
@@ -3287,6 +3299,86 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
       "text_message_id": 1356
+    },
+    "b5680ce836": {
+      "id": "b5680ce836",
+      "created": 1796832590.7951012,
+      "headline": "GTA 6: Chatfield Storage safe code and loot locations",
+      "url": "https://www.polygon.com/gta-6-chatfield-storage-logistics-safe-code-location-grand-theft-auto/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832553/gta-bot/b5680ce836-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832553/gta-bot/b5680ce836-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832553/gta-bot/b5680ce836-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832554/gta-bot/b5680ce836-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832555/gta-bot/b5680ce836-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832557/gta-bot/b5680ce836-4.jpg"
+      ],
+      "full_caption": "Want to hit Chatfield Storage & Logistics quietly? Skip the explosives and crack the safe instead. 🔐\n\nThe dockyard on Waxman Island hides a laptop clue, a unique silenced pistol and a standout supercar. Swipe for the full walkthrough.\n\nHave you cleaned out this dockyard yet, and did you spot the laptop in the dark?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Leonida #GTA6Guide #GTA6Tips #RockstarGames #WaxmanIsland #Gaming #VideoGames",
+      "alt_text": "Graphic for a GTA 6 guide showing where to find the safe code at Chatfield Storage & Logistics on Waxman Island.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796832589/gta-bot/b5680ce836-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Where is Chatfield Storage?",
+          "text": "It's a dockyard on the western side of Waxman Island that moves high-end vehicles. The robbery can be done stealthily with a safe code. The only other way in is explosives."
+        },
+        {
+          "title": "Ignore the fake plates",
+          "text": "The safe sits in the raised office by the roadside. License plates around the yard show four-digit codes, but they're red herrings. None of them opens the safe."
+        },
+        {
+          "title": "Find the laptop clue",
+          "text": "Head to the red shipping container in the northeast corner, next to the crate with a green gazebo in front. A laptop at the back is easy to miss in the dark. Hold L2/LT to read the email."
+        },
+        {
+          "title": "The code and the loot",
+          "text": "The code is 5800, and the safe holds roughly $6,000. The Quarter Mile ES9 silenced pistol is on the office table. The Progen Purple Drank Emerus is in an open container facing the central exit."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_13.jpg",
+      "text_message_id": 1363
+    },
+    "297b4373fd": {
+      "id": "297b4373fd",
+      "created": 1796832613.8318024,
+      "headline": "GTA 6 Master of None: every activity you need to tick off",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-activities-master-of-none-trophy-achievement-guide/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832610/gta-bot/297b4373fd-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832610/gta-bot/297b4373fd-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832610/gta-bot/297b4373fd-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832611/gta-bot/297b4373fd-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832612/gta-bot/297b4373fd-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796832613/gta-bot/297b4373fd-4.jpg"
+      ],
+      "full_caption": "Chasing 100% in GTA 6? 🏆 Master of None is one of the easier trophies, but it can't be done in story missions alone.\n\nYou need to complete one challenge in each of nine activities in your own time. There are bonus trophies too: visit every Top Fun Drone Race location, or clear every level of the Bang for your Buck arcade game for Stick Fiddler.\n\nSwipe for the full checklist. Which activity are you saving for last?\n\nSource: VGC\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #TrophyGuide #Achievements #PlatinumTrophy #GamingTips #GTAGuide",
+      "alt_text": "Graphic with the headline about the GTA 6 Master of None trophy and the activities needed to unlock it.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "The Master of None rule",
+          "text": "Try every activity type in GTA 6 at least once. Story missions don't count: you must complete a challenge from each activity in your own time, and one challenge per activity is enough."
+        },
+        {
+          "title": "Pool, golf and basketball",
+          "text": "Pool: challenge an opponent at a table, like The Rusty Anchor's. Golf: mini golf at Frontier Adventure or King Gator Adventure is easiest. Basketball: sink some shots at any of 90 hoops."
+        },
+        {
+          "title": "Fishing, hunting, shooting",
+          "text": "Fishing: catch one fish. Hunting: complete a Hunting Deck. Shooting Range: finish any challenge at any range, such as Rodgers Ranch & Shooting Range north of Port Gellhorn."
+        },
+        {
+          "title": "Drones, video games, Base Jump",
+          "text": "Drones: find a Top Fun van and scan the QR code to rent one. Video games: play JoySystem at a home base. Base Jump: complete any one, like the Bluegrass Antenna Mast."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
+      "text_message_id": 1369
     }
   },
   "queue": [],
@@ -4160,13 +4252,13 @@
     1796821758.52734,
     1796821797.5608282,
     1796828955.9616249,
-    1796828984.3652446
+    1796828984.3652446,
+    1796832595.0877516,
+    1796832615.7267954
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996704/Cal_Hampton_03.jpg",
@@ -4194,6 +4286,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_13.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg"
   ]
 }
