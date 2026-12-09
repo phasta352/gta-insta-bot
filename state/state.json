@@ -2,21 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796810915.6478868,
+  "last_scout": 1796814532.4827797,
   "seen": {
-    "ee40616e11ea53b2": 1795604942.9480221,
-    "7426e171ba919b0b": 1795604942.9480221,
-    "a9f09c42b6f510cd": 1795604942.9480221,
-    "ab531402ea8f249f": 1795604942.9480221,
-    "f39489a2b170c3b2": 1795604942.9480221,
-    "e4f91f7dbc5ca4f2": 1795604942.9480221,
-    "bd6b9a2b35d59f3f": 1795604942.9480221,
-    "a727df508832f120": 1795604942.9480221,
-    "b27dfa9d6c1d910b": 1795604942.9480221,
-    "1b6797a4131b5280": 1795604942.9480221,
-    "0f5f0d4ac85d4840": 1795604942.9480221,
-    "d0b85f9a334522b2": 1795604942.9480221,
-    "e7d18ec51e33ed13": 1795604942.9480221,
     "4a3d560cd752145b": 1795608537.7351012,
     "45d032e69d1e5b96": 1795608537.7351012,
     "1d873bcddd1a9afd": 1795608537.7351012,
@@ -2815,7 +2802,18 @@
     "da0f2cb9f2a3b51f": 1796810922.0820684,
     "76e490b0d3981c64": 1796810922.0820684,
     "aab8b41b75af8bf8": 1796810922.0820684,
-    "ec071eb513ada29a": 1796810922.0820684
+    "ec071eb513ada29a": 1796810922.0820684,
+    "a667473f7e1fdf5b": 1796814540.5056021,
+    "edef424cef861222": 1796814540.5056021,
+    "5aa2ddfbea2f518a": 1796814540.5056021,
+    "394598486d3761ca": 1796814540.5056021,
+    "1591aa71660378b3": 1796814540.5056021,
+    "1387e86b1531a952": 1796814540.5056021,
+    "aad102dd87fcb74a": 1796814540.5056021,
+    "2d6f16ae41d26cbf": 1796814540.5056021,
+    "3ccb9118c1ebb852": 1796814540.5056021,
+    "db3c82f4c41aa5d2": 1796814540.5056021,
+    "985b6f9515d51d23": 1796814540.5056021
   },
   "drafts": {
     "ed6bccad3e": {
@@ -3270,6 +3268,44 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
       "text_message_id": 1327
+    },
+    "e319aa085a": {
+      "id": "e319aa085a",
+      "created": 1796814559.712385,
+      "headline": "GTA VI Reportedly Drives Record 33.03 Tbps of Internet Traffic",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1naHkwY0RLM1gyWUt5WFhUQ19PaDN0S1c4MXBEUk13ZEU0bk83TFdIMTdrRTlFRDlSTFJPTjZqdjB2OWNBU09yVkJrcFFHMkIycjRhbWNwc0JPYUU0ZTRTSXE2ZFdoVks2RTB4VWdsQVVuVmtkM2ZXanF1dG5mdG8?oc=5",
+      "source": "shattered.io",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796814559/gta-bot/e319aa085a-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796814559/gta-bot/e319aa085a-0.jpg"
+      ],
+      "full_caption": "33.03 Tbps. That's the record-setting number now being tied to GTA VI. 📡\n\nAccording to a report from Shattered, internet traffic linked to Grand Theft Auto VI has hit a new record of 33.03 terabits per second. The headline is all we have so far, so details like who measured it, when, and what exactly it covers aren't clear yet.\n\nIf the figure holds up, it shows just how much online demand Leonida is generating. We'll keep an eye out for more details.\n\nWhat do you think is behind a number like this? Tell us below.\n\nSource: Shattered\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #Leonida #GTAOnline #GamingNews #VideoGames #InternetTraffic #TheLeonidaDaily",
+      "alt_text": "News graphic with the headline about GTA VI internet traffic reportedly reaching a record 33.03 Tbps.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
+      "text_message_id": 1329
+    },
+    "883aad0dec": {
+      "id": "883aad0dec",
+      "created": 1796814570.276843,
+      "headline": "Iraq's Media Regulator Reportedly Bans GTA VI",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdGt6TTlmcjdxV19seEUyNkc1cWdaY0lWOVI1SFExbFphV21uTWUxazZCeGFrc3kxbVNyYUx4cjJLT2xsWmlUY0RsQnpaajY5SEowSzZlREdYWDd4M0NEd2swMGJrRklfZkN3V04xdE9PMXlFS3c3cFBhdExHSm94QVdhdWhFU3drQzVra2doeWlHNG1ZWXoza0ZDbmM2WjhEbmM4SHRuTkczcEczbFdzTnNIVW1POGE5YWFtZg?oc=5",
+      "source": "Reuters",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796814569/gta-bot/883aad0dec-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796814569/gta-bot/883aad0dec-0.jpg"
+      ],
+      "full_caption": "Grand Theft Auto VI has reportedly been banned in Iraq. 🚫\n\nAccording to Reuters, citing state media, Iraq's media regulator has banned the game. The headline is all we have so far. The reasons and the practical details of the ban haven't been laid out in the material, so we'll hold off on guessing.\n\nThis is a report from state media, not a statement from Rockstar Games. We'll update the page if more details are confirmed.\n\nHow do you think bans like this affect a global release? Tell us below.\n\nSource: Reuters\n\n#GTAVI #GTA6 #GrandTheftAuto #GrandTheftAutoVI #RockstarGames #Leonida #GamingNews #VideoGames #Iraq #GTANews",
+      "alt_text": "News graphic with the headline 'Iraq's Media Regulator Reportedly Bans GTA VI' under a NEWS label for The Leonida Daily.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
+      "text_message_id": 1331
     }
   },
   "queue": [],
@@ -4140,13 +4176,13 @@
     1796796549.7457857,
     1796800157.917954,
     1796800169.47114,
-    1796807384.5568697
+    1796807384.5568697,
+    1796814561.3881867,
+    1796814572.0990336
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996734/Jason_and_Lucia_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_11.jpg",
@@ -4174,6 +4210,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg"
   ]
 }
