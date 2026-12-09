@@ -2,23 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796818121.029723,
+  "last_scout": 1796821709.7307265,
   "seen": {
-    "9b9dcaaf3c152e6c": 1795612128.040134,
-    "0874be92e683fddc": 1795612128.040134,
-    "6fd8945d11b2afc8": 1795612128.040134,
-    "b49efffeb0d2d729": 1795612128.040134,
-    "dc05742c86a957bc": 1795612128.040134,
-    "7671143e15371a2f": 1795612128.040134,
-    "4f5ada248354847f": 1795612128.040134,
-    "7cd1dd09c0c6b62c": 1795612128.040134,
-    "47ca05691a2300f5": 1795612128.040134,
-    "019ef15fcbf58c0b": 1795612128.040134,
-    "977bfe9c9c97656f": 1795612128.040134,
-    "25db05121de40984": 1795612128.040134,
-    "4a3c8f7f5e0710a4": 1795612128.040134,
-    "9b6288c165306b73": 1795612128.040134,
-    "9b705a376d53bfb7": 1795612128.040134,
     "e32579644fd1d65f": 1795615732.8357203,
     "1dade4211ffcc601": 1795615732.8357203,
     "2abefa19b381b4e9": 1795615732.8357203,
@@ -2808,7 +2793,25 @@
     "167de1cdf48300d8": 1796818129.9583848,
     "f436620cde63161a": 1796818129.9583848,
     "122ab4869f6df588": 1796818129.9583848,
-    "04ba65937b1d2c44": 1796818129.9583848
+    "04ba65937b1d2c44": 1796818129.9583848,
+    "c54f40d3ea64c301": 1796821719.9491174,
+    "6ce3f73b443cc03f": 1796821719.9491174,
+    "5637b5b640d53d86": 1796821719.9491174,
+    "d6a8a47d7bd58f70": 1796821719.9491174,
+    "850d2a07dae95138": 1796821719.9491174,
+    "00cfb424dc3b1f68": 1796821719.9491174,
+    "8b6e9917af831214": 1796821719.9491174,
+    "cf68b937ecd11972": 1796821719.9491174,
+    "54bf9998b530ca5f": 1796821719.9491174,
+    "13a4ed56f78a289a": 1796821719.9491174,
+    "e30289cf81ae668c": 1796821719.9491174,
+    "0da56f06207dec61": 1796821719.9491174,
+    "5bc1fb9a854f4a69": 1796821719.9491174,
+    "18e3e50ffa81e5a8": 1796821719.9491174,
+    "e50c828eb8727365": 1796821719.9491174,
+    "b4490d62cfd784ca": 1796821719.9491174,
+    "5a8f8841372e1a92": 1796821719.9491174,
+    "c539edd188447114": 1796821719.9491174
   },
   "drafts": {
     "63d0314f39": {
@@ -3282,6 +3285,86 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
       "text_message_id": 1337
+    },
+    "ba80f6483f": {
+      "id": "ba80f6483f",
+      "created": 1796821754.4045932,
+      "headline": "GTA 6 Now Streams on Samsung Smart TVs via Xbox Cloud Gaming",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-samsung-tvs-xbox-cloud-gaming",
+      "source": "Eurogamer",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821731/gta-bot/ba80f6483f-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821731/gta-bot/ba80f6483f-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821731/gta-bot/ba80f6483f-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821732/gta-bot/ba80f6483f-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821733/gta-bot/ba80f6483f-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821733/gta-bot/ba80f6483f-4.jpg"
+      ],
+      "full_caption": "No console? Your Samsung TV can now run GTA 6 📺\n\nMicrosoft has extended Xbox Cloud Gaming support for the game to select Samsung smart TVs from 2021 onwards. If you already own GTA 6, you won't have to buy it again. You will need the Xbox App and some cloud playtime, though.\n\nWould you play GTA 6 on your TV?\n\nSource: Eurogamer\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #XboxCloudGaming #CloudGaming #Samsung #SamsungTV #XboxGamePass #GamingNews",
+      "alt_text": "Graphic showing a Samsung smart TV with the text that GTA 6 can now be streamed through Xbox Cloud Gaming.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796821753/gta-bot/ba80f6483f-reel.mp4",
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "GTA 6 comes to Samsung TVs",
+          "text": "Microsoft has extended Xbox Cloud Gaming support for GTA 6 to Samsung smart TVs. Until now, streaming was limited to Xbox consoles, including the Xbox One."
+        },
+        {
+          "title": "Who can play it?",
+          "text": "Streaming works on select Samsung smart TVs released from 2021 onwards, through the Xbox App. Current owners don't need to rebuy the game. New players can buy it in the Xbox Store or the TV's Xbox App."
+        },
+        {
+          "title": "Recommended setup",
+          "text": "Microsoft suggests an internet speed of at least 20Mbps. It also recommends a wired Ethernet connection or a 5GHz Wi-Fi network."
+        },
+        {
+          "title": "Cloud playtime still needed",
+          "text": "Game Pass includes monthly cloud hours that vary by tier. You can also buy playtime from $4 / £3 for 10 hours. A free ad-supported tier exists, but it may limit your sessions."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
+      "text_message_id": 1344
+    },
+    "3452eebe1b": {
+      "id": "3452eebe1b",
+      "created": 1796821793.5412376,
+      "headline": "GTA 6 leads The Game Awards 2026 with nine nominations",
+      "url": "https://www.gamesradar.com/games/events-conferences/how-to-watch-the-game-awards-2026-and-what-were-expecting-including-the-witcher-4-and-resident-evil-veronica/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821769/gta-bot/3452eebe1b-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821769/gta-bot/3452eebe1b-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821770/gta-bot/3452eebe1b-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821770/gta-bot/3452eebe1b-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821771/gta-bot/3452eebe1b-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796821772/gta-bot/3452eebe1b-4.jpg"
+      ],
+      "full_caption": "GTA 6 walks into The Game Awards 2026 with the most nominations: nine. 🏆\n\nIt's up for Game of the Year against 007 First Light, Control Resonant, Zelda: Ocarina of Time, Phantom Blade Zero and Resident Evil Requiem. The pre-show starts Thursday, Dec 10 at 4:30pm PT / 7:30pm ET, with the main show 30 minutes later.\n\nHow many of the nine do you think Rockstar takes home?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #TheGameAwards #TGA2026 #GameOfTheYear #Leonida #GamingNews #ViceCity",
+      "alt_text": "News graphic announcing that GTA 6 leads The Game Awards 2026 with nine nominations, including Game of the Year.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796821792/gta-bot/3452eebe1b-reel.mp4",
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "Nine nominations for GTA 6",
+          "text": "GTA 6 leads The Game Awards 2026 with nine nominations. GamesRadar+ calls it the favorite in pretty much all of them, though that is the outlet's opinion, not a result."
+        },
+        {
+          "title": "The Game of the Year field",
+          "text": "GTA 6 is up against 007 First Light, Control Resonant, The Legend of Zelda: Ocarina of Time, Phantom Blade Zero and Resident Evil Requiem."
+        },
+        {
+          "title": "Rivals in other categories",
+          "text": "Ace Combat 8 is a contender for Best Score and Music. Star Wars: Galactic Racer is one for Best Audio Design. Resident Evil Requiem's Angela Sant'Albano is up for Best Performance."
+        },
+        {
+          "title": "When and where to watch",
+          "text": "Pre-show: Thu, Dec 10, 4:30pm PT / 7:30pm ET. Main show: 5pm PT / 8pm ET. It streams on YouTube, Twitch, Disney Plus, Steam and Amazon Prime Video, and runs until about 8pm PT."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
+      "text_message_id": 1351
     }
   },
   "queue": [],
@@ -4154,13 +4237,13 @@
     1796807384.5568697,
     1796814561.3881867,
     1796814572.0990336,
-    1796818159.049143
+    1796818159.049143,
+    1796821758.52734,
+    1796821797.5608282
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996748/Jason_and_Lucia_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
@@ -4188,6 +4271,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg"
   ]
 }
