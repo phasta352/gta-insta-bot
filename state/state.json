@@ -2,14 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796803720.1782193,
+  "last_scout": 1796807355.6856427,
   "seen": {
-    "4db4ace181d689a3": 1795597729.6373775,
-    "348a4df380ce2649": 1795597729.6373775,
-    "b3a8ba25d02f95a4": 1795597729.6373775,
-    "8c9d97fc1f3bae92": 1795597729.6373775,
-    "aa80aabd3cd89d12": 1795597729.6373775,
-    "071a1b528f651ada": 1795597729.6373775,
     "5d7fb2e982b95d71": 1795601392.529912,
     "42905984e4cc0ea4": 1795601392.529912,
     "9881d305a117e1e4": 1795601392.529912,
@@ -2814,28 +2808,17 @@
     "cc14380e45de6bc6": 1796803726.863541,
     "7c9950ea44763881": 1796803726.863541,
     "2105c861823e19f9": 1796803726.863541,
-    "9ee4c811d6ab5dd7": 1796803726.863541
+    "9ee4c811d6ab5dd7": 1796803726.863541,
+    "376a3f0a0e7792ed": 1796807362.7494726,
+    "7c6d6267ea2f8f1f": 1796807362.7494726,
+    "e271529a61960784": 1796807362.7494726,
+    "4ad4d7075625c07d": 1796807362.7494726,
+    "8fdd80cf44251172": 1796807362.7494726,
+    "2748f55fa947cf8d": 1796807362.7494726,
+    "4e55d6870a4d2b9f": 1796807362.7494726,
+    "754b81fba4d400d5": 1796807362.7494726
   },
   "drafts": {
-    "ff7fb2349b": {
-      "id": "ff7fb2349b",
-      "created": 1796720932.273369,
-      "headline": "GTA VI Soundtrack Hits No. 1 for a Second Straight Week",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZlJjeHlXTjc2al9yZWRKTWZObDNIdjJRYjFnOW1rWEtKbjhQYmRvWFBFUm5vWXIxeGNVQjJ2U1VrbmZoOWppaVY1bXlVQ3E0RzFtSWRNMkJOeV9URG1ILWxnRDA4WmVGQm1vNVpUZWpzUndPMVBIcEdlcm14M2N4blVlbVd1Y3VtdVBqcklNSmpLeXdZVnNNSHE3ZUdkM09XNjlCZHdGNHAyblpmaEpKUGFwaXlyVHJXTXFN?oc=5",
-      "source": "Power 106",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796720931/gta-bot/ff7fb2349b-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796720931/gta-bot/ff7fb2349b-0.jpg"
-      ],
-      "full_caption": "Two weeks in, and the Grand Theft Auto VI soundtrack is still sitting at No. 1. 🎶\n\nPower 106 reports that the soundtrack has extended its historic chart run with a second week on top. That's a big result for a game soundtrack, and it shows how far GTA VI's music is reaching beyond the game itself.\n\nWhich track from the soundtrack has been on repeat for you?\n\nSource: Power 106\n\n#GTAVI #GTA6 #GrandTheftAutoVI #Leonida #ViceCity #RockstarGames #GTASoundtrack #ChartNews #GamingNews #VideoGameMusic",
-      "alt_text": "Graphic with the text 'GTA VI Soundtrack Hits No. 1 for a Second Straight Week' on a GTA VI-style background.",
-      "score": 7,
-      "reel_url": null,
-      "category": "RECORDS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
-      "text_message_id": 1262
-    },
     "ed6bccad3e": {
       "id": "ed6bccad3e",
       "created": 1796728144.2090375,
@@ -3269,6 +3252,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
       "text_message_id": 1325
+    },
+    "1cf475c318": {
+      "id": "1cf475c318",
+      "created": 1796807383.2215195,
+      "headline": "GTA 6 Reportedly Skipped Features to Avoid Too Much Realism",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNZ2NCMFMzWXJmQWlXWTdGa2FQakNLWHlhS0tQaE0xLWczVVJaanVKeHhiWnVrZ0dCcC0xOElMVkFiYTh6OWE2TWJVWm9VbzNxTzRkWVdrWjhla1JCMUtYMVlGR0Y2LXdhNTB0N2V0XzBzXzgtVDNqSlAtbWdPRUk3MWhtUVk?oc=5",
+      "source": "MP1st",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796807382/gta-bot/1cf475c318-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796807382/gta-bot/1cf475c318-0.jpg"
+      ],
+      "full_caption": "Realism has its limits, even in Leonida. 🌴\n\nAccording to MP1st, GTA 6 left out several features so the game wouldn't reach an \"annoying level of realism\". The report's headline doesn't say which features were cut, so we're not going to guess.\n\nIt points to a familiar balancing act for open-world games: how much detail adds immersion, and how much just gets in the way of the fun?\n\nWhere would you draw the line between realistic and annoying? Tell us below. 👇\n\nSource: MP1st\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTANews #GTAOnline #Gaming #GamingNews",
+      "alt_text": "Graphic with the headline that GTA 6 reportedly left out some features to avoid an annoying level of realism.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
+      "text_message_id": 1327
     }
   },
   "queue": [],
@@ -4139,12 +4141,12 @@
     1796758777.9362335,
     1796796549.7457857,
     1796800157.917954,
-    1796800169.47114
+    1796800169.47114,
+    1796807384.5568697
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996734/Jason_and_Lucia_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
@@ -4173,6 +4175,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg"
   ]
 }
