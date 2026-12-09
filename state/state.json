@@ -2,33 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796832526.398398,
+  "last_scout": 1796836133.611124,
   "seen": {
-    "34732c55cea26820": 1795626528.3270264,
-    "1ab2cd236787dc3e": 1795626528.3270264,
-    "3229f1a1d6ead22c": 1795626528.3270264,
-    "ec0f551417d1e442": 1795626528.3270264,
-    "079ab3fe7d9198fc": 1795626528.3270264,
-    "65b296c96a12fa96": 1795626528.3270264,
-    "75bffd65c05d8555": 1795626528.3270264,
-    "1a2eecbccf9ee907": 1795626528.3270264,
-    "7383f605af8b0dff": 1795626528.3270264,
-    "bac979fa7b2ae11b": 1795626528.3270264,
-    "d9100c45f275b724": 1795626528.3270264,
-    "05528630a2fc8cc9": 1795626528.3270264,
-    "ef1334462b66d088": 1795626528.3270264,
-    "06e58856fcddc820": 1795626528.3270264,
-    "725499e59c4849db": 1795626528.3270264,
-    "5b9f36dddb91bae5": 1795626528.3270264,
-    "38d6699044468e81": 1795626528.3270264,
-    "2199c579bc58149c": 1795626528.3270264,
-    "3743a0898a85c791": 1795626528.3270264,
-    "ce062f20187e3efa": 1795626528.3270264,
-    "8cf46273d9391586": 1795626528.3270264,
-    "3b89962b1b5b85ef": 1795626528.3270264,
-    "1cc01b59deb37356": 1795626528.3270264,
-    "7e263075211f7dc2": 1795626528.3270264,
-    "046cc98c817153a3": 1795626528.3270264,
     "411caeda9fdafdc7": 1795673422.0552917,
     "bd2c75909129d836": 1795673422.0552917,
     "b4af7efc06bb4b10": 1795673422.0552917,
@@ -2775,7 +2750,18 @@
     "598aa07f167fb02b": 1796832536.558784,
     "9f17a9dde6df8638": 1796832536.558784,
     "372a934d5bc7e169": 1796832536.558784,
-    "c79c5187e4bf9b0b": 1796832536.558784
+    "c79c5187e4bf9b0b": 1796832536.558784,
+    "438cbd33763615b4": 1796836143.6983943,
+    "4aac58deddc03fdd": 1796836143.6983943,
+    "4722201759cf8918": 1796836143.6983943,
+    "b4e010fc1364dd4b": 1796836143.6983943,
+    "c155cd841bd3ce5d": 1796836143.6983943,
+    "d3694b70254c2091": 1796836143.6983943,
+    "c5a9b1da0227d728": 1796836143.6983943,
+    "751749c835028a20": 1796836143.6983943,
+    "7d8733c3ea072d0f": 1796836143.6983943,
+    "28b50413248c3649": 1796836143.6983943,
+    "72afd3169ac6ae12": 1796836143.6983943
   },
   "drafts": {
     "dae7b15bc0": {
@@ -3268,6 +3254,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
       "text_message_id": 1369
+    },
+    "9e924b8e7d": {
+      "id": "9e924b8e7d",
+      "created": 1796836187.0617492,
+      "headline": "How to unlock the Catch Me If You Can trophy in GTA 6",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-catch-me-if-you-can-trophy-achievement-guide/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836182/gta-bot/9e924b8e7d-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836182/gta-bot/9e924b8e7d-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836183/gta-bot/9e924b8e7d-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836184/gta-bot/9e924b8e7d-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836185/gta-bot/9e924b8e7d-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836186/gta-bot/9e924b8e7d-4.jpg"
+      ],
+      "full_caption": "Want a trophy that's pure chaos? Catch Me If You Can has you stealing a jumbo-sized getaway ride from VCIA. ✈️\n\nThe catch is that it has to be the biggest plane at the airport, and you have to board it while it's parked at a gate. Swipe for the step-by-step route and a warning about what comes next.\n\nWould you attempt this one first, or save it for last?\n\nSource: VGC\n\n#GTA6 #GTAVI #GrandTheftAutoVI #LeonidaDaily #ViceCity #Trophy #Achievement #GamingGuide #PlayStation #Xbox",
+      "alt_text": "Graphic with the title of a GTA 6 guide on how to unlock the Catch Me If You Can trophy and achievement at the VCIA airport.",
+      "score": 6,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "The trophy goal",
+          "text": "The trophy description reads \"Make an unscheduled departure at VCIA.\" The catch: you must take the biggest plane at the airport, and you must board it while it's at a gate."
+        },
+        {
+          "title": "Get onto the airfield",
+          "text": "There's a security checkpoint on the airport's south side. VGC says you can break through it with a vehicle and drive onto the runway, which beats fighting through the terminal."
+        },
+        {
+          "title": "Find and board the jet",
+          "text": "Head to the gates on the southwest side. A large jet usually sits in the middle gate with a staircase on its left. You'll know it's the right one if you go upstairs before reaching the cockpit."
+        },
+        {
+          "title": "Take off and survive",
+          "text": "Do a three-point turn, then head for the runway. Expect an instant four-star wanted level. The trophy unlocks once you're far from the airport, but military jets follow, so have a parachute ready."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
+      "text_message_id": 1375
     }
   },
   "queue": [],
@@ -4141,13 +4167,12 @@
     1796828955.9616249,
     1796828984.3652446,
     1796832595.0877516,
-    1796832615.7267954
+    1796832615.7267954,
+    1796836189.0798984
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_16.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996704/Cal_Hampton_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
@@ -4175,6 +4200,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_13.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg"
   ]
 }
