@@ -2,30 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796821709.7307265,
+  "last_scout": 1796825314.5764282,
   "seen": {
-    "e32579644fd1d65f": 1795615732.8357203,
-    "1dade4211ffcc601": 1795615732.8357203,
-    "2abefa19b381b4e9": 1795615732.8357203,
-    "49f7b5438e1fae01": 1795615732.8357203,
-    "95d46f2552d7ef6f": 1795615732.8357203,
-    "fdfd9fb93592b16e": 1795615732.8357203,
-    "cfd3b90c60f860b4": 1795615732.8357203,
-    "ddfb9e1eaf4808d1": 1795615732.8357203,
-    "7c0fae46cd2f08f3": 1795615732.8357203,
-    "187e96f0fc685662": 1795615732.8357203,
-    "54a1c4f75764e1ce": 1795615732.8357203,
-    "2ab26d5768511861": 1795615732.8357203,
-    "889137db8fc84ad2": 1795615732.8357203,
-    "26e766dcfb10a96f": 1795615732.8357203,
-    "9b2624b67114d765": 1795615732.8357203,
-    "b555278071197e6f": 1795615732.8357203,
-    "e6bc3d1ca9bc1fe5": 1795615732.8357203,
-    "81706ff2ae261477": 1795615732.8357203,
-    "0aca0adc0500c1c4": 1795615732.8357203,
-    "317000839eca2127": 1795615732.8357203,
-    "e51b57ed7afd1a7b": 1795615732.8357203,
-    "fb5a9fc412be2ea2": 1795615732.8357203,
     "1684b09ac96c76d8": 1795619389.2744455,
     "f881b58ebcb55cfd": 1795619389.2744455,
     "84eb6ac8bb47b37b": 1795619389.2744455,
@@ -2811,7 +2789,17 @@
     "e50c828eb8727365": 1796821719.9491174,
     "b4490d62cfd784ca": 1796821719.9491174,
     "5a8f8841372e1a92": 1796821719.9491174,
-    "c539edd188447114": 1796821719.9491174
+    "c539edd188447114": 1796821719.9491174,
+    "f02f14831aa7cbd3": 1796825322.0315602,
+    "53b7122a023a07c4": 1796825322.0315602,
+    "5b91464cd74ee15e": 1796825322.0315602,
+    "9fbb65647e58ec44": 1796825322.0315602,
+    "78b26207388e2f71": 1796825322.0315602,
+    "dcb024998b21ff62": 1796825322.0315602,
+    "c86676dd02f5b18d": 1796825322.0315602,
+    "3ae6638cb415321d": 1796825322.0315602,
+    "003ad9f7a747375f": 1796825322.0315602,
+    "965a7981e30ea1bf": 1796825322.0315602
   },
   "drafts": {
     "c6269e834c": {
@@ -4204,7 +4192,6 @@
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996675/Jason_Duval_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_14.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_14.jpg",
@@ -4233,6 +4220,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg"
   ]
 }
