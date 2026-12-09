@@ -2,14 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796796514.5014832,
+  "last_scout": 1796800114.882097,
   "seen": {
-    "c9ad96fc8d80bfcd": 1795590520.671623,
-    "cfa661ad29bf4bb1": 1795590520.671623,
-    "97f28b9fa0076828": 1795590520.671623,
-    "faf14912a915a3b8": 1795590520.671623,
-    "06921fc0c9c65d54": 1795590520.671623,
-    "92647be8fc46910f": 1795590520.671623,
     "f7e8160685c2d6d0": 1795594141.2739854,
     "4c3460d7b8f80747": 1795594141.2739854,
     "1770de8e6996fa0f": 1795594141.2739854,
@@ -2809,7 +2803,22 @@
     "286421c5ccc8178f": 1796796525.3369586,
     "b18612921618a355": 1796796525.3369586,
     "05f8f59431087582": 1796796525.3369586,
-    "182415acdb7a9f4b": 1796796525.3369586
+    "182415acdb7a9f4b": 1796796525.3369586,
+    "ccc015ee88162700": 1796800126.2647007,
+    "e5f46e06dd626069": 1796800126.2647007,
+    "6ebdf9ddd0d2c884": 1796800126.2647007,
+    "88a805ef11402ae8": 1796800126.2647007,
+    "09a39ddda9f4be82": 1796800126.2647007,
+    "ffdca08d1b0109d0": 1796800126.2647007,
+    "b9ebbe22678c7002": 1796800126.2647007,
+    "cb4e09ba7afb7ad6": 1796800126.2647007,
+    "c5c580c5d5a4bbdc": 1796800126.2647007,
+    "da7fba35e0d6179b": 1796800126.2647007,
+    "51c8f2d37387da02": 1796800126.2647007,
+    "5d24818ff48c42a4": 1796800126.2647007,
+    "4e96a868ca603344": 1796800126.2647007,
+    "1ad15ea8579f744b": 1796800126.2647007,
+    "c69e6f7b3549bfe0": 1796800126.2647007
   },
   "drafts": {
     "39a82762de": {
@@ -3264,6 +3273,44 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
       "text_message_id": 1321
+    },
+    "0861feaca4": {
+      "id": "0861feaca4",
+      "created": 1796800156.3623645,
+      "headline": "New study says GTA VI is pulling viewers away from the NFL",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVE5OYXZCZ0ZRel9hVGFjR0ZaQ09pY2pISW5HSW04R3pVOWZjM0tiSVN2ZmwxRTREWmxiNzhUSXFMeklDNmlJYVlnMFo0enU0emNlUWRzcGNGV1pSZkhBZ3BUSERLVzczUU9OYU1KOV9Nb2pnOHY2YmJyRU14Qm0wbDVrRjBrN3N3?oc=5",
+      "source": "Fox News",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796800155/gta-bot/0861feaca4-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796800155/gta-bot/0861feaca4-0.jpg"
+      ],
+      "full_caption": "GTA VI is making headlines far outside the gaming world. 🏈\n\nFox News reports that a new study links the game's popularity to lower NFL viewership. The headline is the only detail we have so far. We don't yet know how the study was run or what the numbers are, so treat this as a study's claim rather than an official statement from Rockstar or the league.\n\nIt shows how much attention the game commands, even when it's competing with one of the biggest sports leagues around.\n\nDo you think a game can really pull people away from live sports, or is this a stretch?\n\nSource: Fox News\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GamingNews #NFL #VideoGames #GTAcommunity",
+      "alt_text": "News graphic with the headline 'New study says GTA VI is pulling viewers away from the NFL' in the style of a gaming news page.",
+      "score": 6,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
+      "text_message_id": 1323
+    },
+    "4016bf7812": {
+      "id": "4016bf7812",
+      "created": 1796800167.8497117,
+      "headline": "GTA VI's In-Game Fashion Is Influencing Real-Life Style",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWJfVE1EYVJCODJrWXJVY3d5Ny1TdFhkVk5QelR5Szk4Y3YzUVdRWkkwX3RlODY2VkwwOUZkWV9RN0VuWlZqWTg4NzJxU0FSaUJFWTR4ZXF6OXpTLVhISDZJb2RQdFRIYmE3ZkRUUFFiUEIyYkJvN1dXcGtMMWNYenZ2RmQ4S05xSWR0ajNLZ2F2SmxkMDhZaHpuQkFmamRhdnJWLTBJT2ZTak0?oc=5",
+      "source": "Modern Retail",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796800167/gta-bot/4016bf7812-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796800167/gta-bot/4016bf7812-0.jpg"
+      ],
+      "full_caption": "Leonida style is stepping out of the screen. 👗\n\nModern Retail reports that the in-game fashion of Grand Theft Auto VI is starting to influence real-life style. It's a sign of how far the game's look is reaching beyond gaming.\n\nThis is a trade-press report, not an announcement from Rockstar.\n\nHave you spotted GTA VI-inspired looks in the wild, or would you wear them?\n\nSource: Modern Retail\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTANews #Gaming #GamingNews #Fashion #GamingCulture",
+      "alt_text": "News graphic with the headline 'GTA VI's In-Game Fashion Is Influencing Real-Life Style' in the Leonida Daily style.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
+      "text_message_id": 1325
     }
   },
   "queue": [],
@@ -4105,7 +4152,6 @@
     }
   ],
   "drafts_sent": [
-    1796627347.0371304,
     1796630948.561336,
     1796630958.9922307,
     1796638176.912219,
@@ -4135,15 +4181,13 @@
     1796751583.4210942,
     1796755167.3060782,
     1796758777.9362335,
-    1796796549.7457857
+    1796796549.7457857,
+    1796800157.917954,
+    1796800169.47114
   ],
-  "feed_errors": {
-    "Google News: Grand Theft Auto VI": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=Grand+Theft+Auto+VI+when%3A1d&hl=en-US&gl=US&ceid=US:en"
-  },
+  "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996601/Ambrosia_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996734/Jason_and_Lucia_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
@@ -4171,6 +4215,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg"
   ]
 }
