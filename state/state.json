@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796836133.611124,
+  "last_scout": 1796839721.3797932,
   "seen": {
     "411caeda9fdafdc7": 1795673422.0552917,
     "bd2c75909129d836": 1795673422.0552917,
@@ -2761,49 +2761,16 @@
     "751749c835028a20": 1796836143.6983943,
     "7d8733c3ea072d0f": 1796836143.6983943,
     "28b50413248c3649": 1796836143.6983943,
-    "72afd3169ac6ae12": 1796836143.6983943
+    "72afd3169ac6ae12": 1796836143.6983943,
+    "ee08b92c09ea5eca": 1796839729.6638296,
+    "09a6bf2647d2df84": 1796839729.6638296,
+    "c534051b362317c0": 1796839729.6638296,
+    "f3f507d8dfacf0b4": 1796839729.6638296,
+    "af076a323d871932": 1796839729.6638296,
+    "d24e99640345f48f": 1796839729.6638296,
+    "2b08c689f47ed605": 1796839729.6638296
   },
   "drafts": {
-    "70969c3d44": {
-      "id": "70969c3d44",
-      "created": 1796751579.703211,
-      "headline": "GTA 6 leads BAFTA Games Awards 2027 longlist with 12 entries",
-      "url": "https://www.videogameschronicle.com/news/gta-6-leads-bafta-games-awards-2027-longlist-with-12-nominations/",
-      "source": "VGC",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796751548/gta-bot/70969c3d44-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796751548/gta-bot/70969c3d44-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796751549/gta-bot/70969c3d44-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796751550/gta-bot/70969c3d44-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796751551/gta-bot/70969c3d44-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796751552/gta-bot/70969c3d44-4.jpg"
-      ],
-      "full_caption": "Grand Theft Auto VI is out in front on the BAFTA Games Awards 2027 longlist. 🏆\n\nThe game has 12 entries, the most of any title. They include Best Game and British Game, plus craft and performance categories. This is a longlist, not the final nominations, so the shortlist is still to come. Winners are due on Wednesday 14 April.\n\nWhich GTA VI category do you think it takes home?\n\nSource: VGC\n\n#GTA6 #GTAVI #GrandTheftAuto #RockstarGames #BAFTA #BAFTAGames #GamingNews #GameAwards #Leonida #ViceCity",
-      "alt_text": "News graphic announcing that Grand Theft Auto VI leads the BAFTA Games Awards 2027 longlist with 12 entries.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796751578/gta-bot/70969c3d44-reel.mp4",
-      "category": "RECORDS",
-      "slides": [
-        {
-          "title": "12 longlist spots for GTA VI",
-          "text": "GTA VI leads the BAFTA Games Awards 2027 longlist. It appears in Best Game, British Game, Animation, Artistic Achievement, Audio, Game Design, Music, Narrative and Technical Achievement."
-        },
-        {
-          "title": "Performances make the list too",
-          "text": "Dylan Rourke and Manni L. Perez are longlisted for Performer in a Leading Role. Bobby Moynihan is in the Supporting Role category."
-        },
-        {
-          "title": "Longlist, not final nominations",
-          "text": "BAFTA members considered 252 games released between 15 November 2025 and 19 November 2026. Voting for the Best Game and British Game nominations starts in February 2027. Specialist juries decide the other categories."
-        },
-        {
-          "title": "Rivals and the big date",
-          "text": "Microsoft's publishers also get 12 nods, led by Forza Horizon 6 and Call of Duty: Modern Warfare 4. Winners will be announced on Wednesday 14 April."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg",
-      "text_message_id": 1306
-    },
     "eb5fb4223d": {
       "id": "eb5fb4223d",
       "created": 1796755166.3326528,
@@ -3275,6 +3242,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
       "text_message_id": 1375
+    },
+    "48259a9115": {
+      "id": "48259a9115",
+      "created": 1796839769.0076718,
+      "headline": "Rockstar: Play GTA 6 \"exactly the way\" you played the old games",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/rockstar-boss-says-you-can-play-gta-6-exactly-the-way-you-played-older-grand-theft-auto-games-the-new-stuff-is-meant-to-ask-do-you-care/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796839765/gta-bot/48259a9115-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796839765/gta-bot/48259a9115-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796839765/gta-bot/48259a9115-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796839766/gta-bot/48259a9115-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796839767/gta-bot/48259a9115-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796839768/gta-bot/48259a9115-4.jpg"
+      ],
+      "full_caption": "Old-school GTA chaos is still on the menu in Leonida. 🌴\n\nRockstar's Rob Nelson told Eurogamer you can approach GTA 6 just like earlier games, but there's a new way to play too. It asks whether you care about the characters around you, and spending on yourself can now come at a cost.\n\nWill you play it the classic way or the caring way?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTA #GTANews #Gaming #GamingNews",
+      "alt_text": "Graphic with the headline about a Rockstar boss saying GTA 6 can still be played the way older Grand Theft Auto games were.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "The classic way still works",
+          "text": "Rob Nelson, Rockstar's co-studio head and head of development, told Eurogamer you can still play GTA 6 \"exactly the way\" you played earlier games."
+        },
+        {
+          "title": "A new layer on top",
+          "text": "There's also a new way to play. Chores and everyday moments with other characters ask whether you care about them, what they want and even their savings."
+        },
+        {
+          "title": "Spending has a cost",
+          "text": "Cars and outfits are still there, but funding them can mean other things suffer. Nelson described it as a tension between treating yourself and doing right by others."
+        },
+        {
+          "title": "Rockstar won't explain it all",
+          "text": "You can pay money into a bank account without being told why. Nelson said Rockstar deliberately doesn't tell you, so your choices feel more immediate."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
+      "text_message_id": 1386
     }
   },
   "queue": [],
@@ -4116,8 +4123,6 @@
     }
   ],
   "drafts_sent": [
-    1796665419.0759177,
-    1796665430.7141004,
     1796668888.4821954,
     1796668899.6396122,
     1796672419.5529504,
@@ -4149,13 +4154,12 @@
     1796828984.3652446,
     1796832595.0877516,
     1796832615.7267954,
-    1796836189.0798984
+    1796836189.0798984,
+    1796839770.7861848
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996704/Cal_Hampton_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
@@ -4183,6 +4187,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_12.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg"
   ]
 }
