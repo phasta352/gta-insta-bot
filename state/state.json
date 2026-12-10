@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796920717.046498,
+  "last_scout": 1796926118.282651,
   "seen": {
     "fa3c3e75c886ce7e": 1795759757.1138916,
     "8d8975cee81dc4c7": 1795759757.1138916,
@@ -2725,49 +2725,30 @@
     "5e7eaa7497a9178a": 1796920727.0163581,
     "8244ad7df921efc3": 1796920727.0163581,
     "c5ac7a94e2d214c8": 1796920727.0163581,
-    "fe5abe7271c2d815": 1796920727.0163581
+    "fe5abe7271c2d815": 1796920727.0163581,
+    "73b37e41aeaa1c4d": 1796926127.6284835,
+    "f71ee61b63473c15": 1796926127.6284835,
+    "10674893b93fab74": 1796926127.6284835,
+    "5c98ac8522763c80": 1796926127.6284835,
+    "d9329d14bc388774": 1796926127.6284835,
+    "755d3e85fac4a5c1": 1796926127.6284835,
+    "169f7e7c45b1a668": 1796926127.6284835,
+    "fdf275f24958b0d4": 1796926127.6284835,
+    "b46ffafa7f5271cc": 1796926127.6284835,
+    "49de56db4b8a346f": 1796926127.6284835,
+    "e15be9e1ccba0b9d": 1796926127.6284835,
+    "e044d9014786bdad": 1796926127.6284835,
+    "f4ef33ac593eb39e": 1796926127.6284835,
+    "50c09d7d4dc91cf8": 1796926127.6284835,
+    "1995797e06563ba4": 1796926127.6284835,
+    "18d4caac56a90655": 1796926127.6284835,
+    "02410cc4e3103bca": 1796926127.6284835,
+    "d89d46c36789e41a": 1796926127.6284835,
+    "dc7759f11ac369aa": 1796926127.6284835,
+    "0e73f262f247ea14": 1796926127.6284835,
+    "88882617f504d26d": 1796926127.6284835
   },
   "drafts": {
-    "9e924b8e7d": {
-      "id": "9e924b8e7d",
-      "created": 1796836187.0617492,
-      "headline": "How to unlock the Catch Me If You Can trophy in GTA 6",
-      "url": "https://www.videogameschronicle.com/guide/gta-6-catch-me-if-you-can-trophy-achievement-guide/",
-      "source": "VGC",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836182/gta-bot/9e924b8e7d-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836182/gta-bot/9e924b8e7d-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836183/gta-bot/9e924b8e7d-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836184/gta-bot/9e924b8e7d-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836185/gta-bot/9e924b8e7d-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796836186/gta-bot/9e924b8e7d-4.jpg"
-      ],
-      "full_caption": "Want a trophy that's pure chaos? Catch Me If You Can has you stealing a jumbo-sized getaway ride from VCIA. ✈️\n\nThe catch is that it has to be the biggest plane at the airport, and you have to board it while it's parked at a gate. Swipe for the step-by-step route and a warning about what comes next.\n\nWould you attempt this one first, or save it for last?\n\nSource: VGC\n\n#GTA6 #GTAVI #GrandTheftAutoVI #LeonidaDaily #ViceCity #Trophy #Achievement #GamingGuide #PlayStation #Xbox",
-      "alt_text": "Graphic with the title of a GTA 6 guide on how to unlock the Catch Me If You Can trophy and achievement at the VCIA airport.",
-      "score": 6,
-      "reel_url": null,
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "The trophy goal",
-          "text": "The trophy description reads \"Make an unscheduled departure at VCIA.\" The catch: you must take the biggest plane at the airport, and you must board it while it's at a gate."
-        },
-        {
-          "title": "Get onto the airfield",
-          "text": "There's a security checkpoint on the airport's south side. VGC says you can break through it with a vehicle and drive onto the runway, which beats fighting through the terminal."
-        },
-        {
-          "title": "Find and board the jet",
-          "text": "Head to the gates on the southwest side. A large jet usually sits in the middle gate with a staircase on its left. You'll know it's the right one if you go upstairs before reaching the cockpit."
-        },
-        {
-          "title": "Take off and survive",
-          "text": "Do a three-point turn, then head for the runway. Expect an instant four-star wanted level. The trophy unlocks once you're far from the airport, but military jets follow, so have a parachute ready."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
-      "text_message_id": 1375
-    },
     "48259a9115": {
       "id": "48259a9115",
       "created": 1796839769.0076718,
@@ -3178,6 +3159,25 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
       "text_message_id": 1439
+    },
+    "fc79bbbd83": {
+      "id": "fc79bbbd83",
+      "created": 1796926151.5076742,
+      "headline": "GTA 6 Wins Best Overall Marketing Campaign at Game Business Awards",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TaE9JWGNlbnl6VFlaZk56ZDZVdlRBTnROVGE5TGxBT1Q3aEVnUjlhRXQtY2NZTzJCWEdlcHJHLW84dEJFMFBoY2czOGxUaDIyRVZoZnhQdkdvY0pnYmpDeVlPUEJJay13LXUzdGwzdVN3Z0lM?oc=5",
+      "source": "PlayDayOne",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796926151/gta-bot/fc79bbbd83-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796926151/gta-bot/fc79bbbd83-0.jpg"
+      ],
+      "full_caption": "GTA 6 has picked up an award for its marketing. 🏆\n\nGrand Theft Auto VI was named Best Overall Marketing Campaign at The Game Business Awards. The prize recognises how the game has been promoted, not its gameplay. It shows how much attention the campaign has drawn across the industry.\n\nWhich moment from the GTA 6 campaign has stuck with you most?\n\nSource: PlayDayOne\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTAOnline #GamingNews #GameBusinessAwards #VideoGames #Gaming",
+      "alt_text": "Graphic announcing that Grand Theft Auto VI won Best Overall Marketing Campaign at The Game Business Awards.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
+      "text_message_id": 1443
     }
   },
   "queue": [],
@@ -4019,8 +4019,6 @@
     }
   ],
   "drafts_sent": [
-    1796751534.985837,
-    1796751583.4210942,
     1796755167.3060782,
     1796758777.9362335,
     1796796549.7457857,
@@ -4051,12 +4049,12 @@
     1796915336.9479501,
     1796915348.7640498,
     1796920738.519625,
-    1796920792.8850946
+    1796920792.8850946,
+    1796926153.40507
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
@@ -4085,6 +4083,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg"
   ]
 }
