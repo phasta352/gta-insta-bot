@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796839721.3797932,
+  "last_scout": 1796882925.635736,
   "seen": {
     "411caeda9fdafdc7": 1795673422.0552917,
     "bd2c75909129d836": 1795673422.0552917,
@@ -2768,7 +2768,64 @@
     "f3f507d8dfacf0b4": 1796839729.6638296,
     "af076a323d871932": 1796839729.6638296,
     "d24e99640345f48f": 1796839729.6638296,
-    "2b08c689f47ed605": 1796839729.6638296
+    "2b08c689f47ed605": 1796839729.6638296,
+    "acda7ebbf80eaa7f": 1796882936.92297,
+    "a3b80491a36e73ad": 1796882936.92297,
+    "7ee4d806eda9918b": 1796882936.92297,
+    "09893fbd5081dcf0": 1796882936.92297,
+    "060e84d5ae378389": 1796882936.92297,
+    "c083391ba45ab170": 1796882936.92297,
+    "73a20de95ee7d94b": 1796882936.92297,
+    "ff8e4f347b7a2415": 1796882936.92297,
+    "f780ae5327837207": 1796882936.92297,
+    "e9bd12dbb382a026": 1796882936.92297,
+    "6b8e88d5bb4a0f8a": 1796882936.92297,
+    "006486889c7d1f76": 1796882936.92297,
+    "61a93087a8d4e9e5": 1796882936.92297,
+    "c26708a8f1a00412": 1796882936.92297,
+    "fe1d262e30a42e7c": 1796882936.92297,
+    "4c4cb21748a70fc2": 1796882936.92297,
+    "3b7ad78de4e4136d": 1796882936.92297,
+    "fc2cd3d643e33049": 1796882936.92297,
+    "535f75e583e5acfd": 1796882936.92297,
+    "05050d93951ba9e6": 1796882936.92297,
+    "5b6ec8c1f20676e1": 1796882936.92297,
+    "c21b1b59f192b7c8": 1796882936.92297,
+    "4739c5e51f4ce8dc": 1796882936.92297,
+    "0ff57ce5bab9cbc9": 1796882936.92297,
+    "5b7d769aacc6f6a0": 1796882936.92297,
+    "8519bddd7d49085e": 1796882936.92297,
+    "8c52a6f3e42df7d1": 1796882936.92297,
+    "3cb637a06e43b706": 1796882936.92297,
+    "31e63cbf524a194c": 1796882936.92297,
+    "97121a23ddfeb9d0": 1796882936.92297,
+    "f4cf29220a318beb": 1796882936.92297,
+    "49044c2ab55df53e": 1796882936.92297,
+    "a58f3ed00d13cf6c": 1796882936.92297,
+    "9d7e3109f91cc31a": 1796882936.92297,
+    "1a3bb78578329ce3": 1796882936.92297,
+    "50a77d83ec8e614e": 1796882936.92297,
+    "728d031955232d90": 1796882936.92297,
+    "73e1ca06d6763f6c": 1796882936.92297,
+    "a1c1e547b67db06a": 1796882936.92297,
+    "759b9fa564833c97": 1796882936.92297,
+    "805e66e6df157867": 1796882936.92297,
+    "dc7b6cf4c349f65e": 1796882936.92297,
+    "0ab93d3e4c44b211": 1796882936.92297,
+    "1513713a5772762f": 1796882936.92297,
+    "ef47ab6da604372d": 1796882936.92297,
+    "94091d7c9de04eb6": 1796882936.92297,
+    "5f05cdae99a4b565": 1796882936.92297,
+    "dd81acd71ff304bd": 1796882936.92297,
+    "99a4d4dd5d17b504": 1796882936.92297,
+    "d25e145e33304482": 1796882936.92297,
+    "5d6408a59eed6203": 1796882936.92297,
+    "b6ca1b47391f4647": 1796882936.92297,
+    "49cbaf5588b45637": 1796882936.92297,
+    "86a866973bef515f": 1796882936.92297,
+    "673d72b2e1c98201": 1796882936.92297,
+    "7fb480c653bfa3c4": 1796882936.92297,
+    "5b1164b46c1f19e9": 1796882936.92297
   },
   "drafts": {
     "0892c07b7c": {
@@ -3223,6 +3280,25 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
       "text_message_id": 1386
+    },
+    "2ab73195fd": {
+      "id": "2ab73195fd",
+      "created": 1796882946.136249,
+      "headline": "Report: GTA 6 Online Not Expected Before Summer 2027",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ZMjM1dkVsaE5ENk9VRUdWQl93X25NdTlMdDNxWTNoRFY1bFota3lwUVNQODlaRlJUVGVWTF9ESE5xRl9pNUVtVVdZTkgxM25MR1RnT3BNYjl0MDZpQXNkcjcwNmNjV1pBRmZMWg?oc=5",
+      "source": "Tbreak UAE",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796882945/gta-bot/2ab73195fd-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796882945/gta-bot/2ab73195fd-0.jpg"
+      ],
+      "full_caption": "A new report says GTA 6 Online may not show up before summer 2027. 👀\n\nThe claim comes from a Tbreak UAE headline, and it's a report, not an official announcement. Rockstar hasn't confirmed anything in the material we have, so treat the timing as unconfirmed for now.\n\nIf it turns out to be accurate, the online side of Leonida could arrive well after the main game. We'll update you as soon as there's anything official.\n\nWould you be happy to wait that long for GTA 6 Online, or is that too far away?\n\nSource: Tbreak UAE\n\n#GTA6 #GTAVI #GTAOnline #RockstarGames #Leonida #ViceCity #GTANews #Gaming #GamingNews #VideoGames",
+      "alt_text": "News graphic with the headline 'Report: GTA 6 Online Not Expected Before Summer 2027' in the style of the Leonida Daily.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
+      "text_message_id": 1388
     }
   },
   "queue": [],
@@ -4064,7 +4140,6 @@
     }
   ],
   "drafts_sent": [
-    1796710166.417087,
     1796713754.41782,
     1796713764.4476635,
     1796720933.6323986,
@@ -4093,12 +4168,12 @@
     1796832595.0877516,
     1796832615.7267954,
     1796836189.0798984,
-    1796839770.7861848
+    1796839770.7861848,
+    1796882947.5091329
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
@@ -4127,6 +4202,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_12.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg"
   ]
 }
