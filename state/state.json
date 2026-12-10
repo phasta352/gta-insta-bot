@@ -2775,44 +2775,6 @@
     "fe9b09f9cffba801": 1796886512.7755823
   },
   "drafts": {
-    "0861feaca4": {
-      "id": "0861feaca4",
-      "created": 1796800156.3623645,
-      "headline": "New study says GTA VI is pulling viewers away from the NFL",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVE5OYXZCZ0ZRel9hVGFjR0ZaQ09pY2pISW5HSW04R3pVOWZjM0tiSVN2ZmwxRTREWmxiNzhUSXFMeklDNmlJYVlnMFo0enU0emNlUWRzcGNGV1pSZkhBZ3BUSERLVzczUU9OYU1KOV9Nb2pnOHY2YmJyRU14Qm0wbDVrRjBrN3N3?oc=5",
-      "source": "Fox News",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796800155/gta-bot/0861feaca4-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796800155/gta-bot/0861feaca4-0.jpg"
-      ],
-      "full_caption": "GTA VI is making headlines far outside the gaming world. 🏈\n\nFox News reports that a new study links the game's popularity to lower NFL viewership. The headline is the only detail we have so far. We don't yet know how the study was run or what the numbers are, so treat this as a study's claim rather than an official statement from Rockstar or the league.\n\nIt shows how much attention the game commands, even when it's competing with one of the biggest sports leagues around.\n\nDo you think a game can really pull people away from live sports, or is this a stretch?\n\nSource: Fox News\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GamingNews #NFL #VideoGames #GTAcommunity",
-      "alt_text": "News graphic with the headline 'New study says GTA VI is pulling viewers away from the NFL' in the style of a gaming news page.",
-      "score": 6,
-      "reel_url": null,
-      "category": "RECORDS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
-      "text_message_id": 1323
-    },
-    "4016bf7812": {
-      "id": "4016bf7812",
-      "created": 1796800167.8497117,
-      "headline": "GTA VI's In-Game Fashion Is Influencing Real-Life Style",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWJfVE1EYVJCODJrWXJVY3d5Ny1TdFhkVk5QelR5Szk4Y3YzUVdRWkkwX3RlODY2VkwwOUZkWV9RN0VuWlZqWTg4NzJxU0FSaUJFWTR4ZXF6OXpTLVhISDZJb2RQdFRIYmE3ZkRUUFFiUEIyYkJvN1dXcGtMMWNYenZ2RmQ4S05xSWR0ajNLZ2F2SmxkMDhZaHpuQkFmamRhdnJWLTBJT2ZTak0?oc=5",
-      "source": "Modern Retail",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796800167/gta-bot/4016bf7812-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796800167/gta-bot/4016bf7812-0.jpg"
-      ],
-      "full_caption": "Leonida style is stepping out of the screen. 👗\n\nModern Retail reports that the in-game fashion of Grand Theft Auto VI is starting to influence real-life style. It's a sign of how far the game's look is reaching beyond gaming.\n\nThis is a trade-press report, not an announcement from Rockstar.\n\nHave you spotted GTA VI-inspired looks in the wild, or would you wear them?\n\nSource: Modern Retail\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTANews #Gaming #GamingNews #Fashion #GamingCulture",
-      "alt_text": "News graphic with the headline 'GTA VI's In-Game Fashion Is Influencing Real-Life Style' in the Leonida Daily style.",
-      "score": 5,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
-      "text_message_id": 1325
-    },
     "1cf475c318": {
       "id": "1cf475c318",
       "created": 1796807383.2215195,
@@ -4066,8 +4028,6 @@
     }
   ],
   "drafts_sent": [
-    1796713754.41782,
-    1796713764.4476635,
     1796720933.6323986,
     1796728145.7432747,
     1796731749.6277192,
