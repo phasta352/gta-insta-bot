@@ -2,26 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796908108.9884708,
+  "last_scout": 1796911747.1952763,
   "seen": {
-    "bd4a6b119ac3a293": 1795702128.7743025,
-    "c993290b5c3967c5": 1795702128.7743025,
-    "1e19500e8aaa8805": 1795702128.7743025,
-    "701cdcfd6da4d11a": 1795702128.7743025,
-    "0a980696c8000583": 1795702128.7743025,
-    "3b4f9bc7ea881a86": 1795702128.7743025,
-    "09e4aedb7a309159": 1795702128.7743025,
-    "b555cf114df23792": 1795702128.7743025,
-    "2813efeefb770036": 1795702128.7743025,
-    "1253d8cd81da552f": 1795702128.7743025,
-    "e4dcd8904cc72e01": 1795702128.7743025,
-    "01bd74b9cf276155": 1795702128.7743025,
-    "0a5b4fc175638f43": 1795702128.7743025,
-    "b19b13abb2556be9": 1795702128.7743025,
-    "ba519dd564777a99": 1795702128.7743025,
-    "ce19636e12e6853f": 1795702128.7743025,
-    "f1093a0e6c18ea2b": 1795702128.7743025,
-    "1899c06201fa14fc": 1795702128.7743025,
     "afb507b1239589c1": 1795705723.4584365,
     "0de884b48bbb1def": 1795705723.4584365,
     "dd6c76755f8c04de": 1795705723.4584365,
@@ -2754,7 +2736,18 @@
     "6415acccda050146": 1796908116.8835294,
     "fe6e8d33ec80daac": 1796908116.8835294,
     "c2d5db5477a199ee": 1796908116.8835294,
-    "ace24eb80aaae0ed": 1796908116.8835294
+    "ace24eb80aaae0ed": 1796908116.8835294,
+    "d9d5edde2e9c7673": 1796911754.6743143,
+    "0ac580527e6a51cc": 1796911754.6743143,
+    "6d30266ce872c69e": 1796911754.6743143,
+    "a8b21c18ace16a4f": 1796911754.6743143,
+    "505c6d25895001f1": 1796911754.6743143,
+    "4a809691337eb3ba": 1796911754.6743143,
+    "f4df2269a151315c": 1796911754.6743143,
+    "ad5639a8a85aeb2d": 1796911754.6743143,
+    "f39831e705cf02d7": 1796911754.6743143,
+    "d13f8cfde1faa3d4": 1796911754.6743143,
+    "21959dbadf0532ab": 1796911754.6743143
   },
   "drafts": {
     "bef5e501de": {
@@ -3169,6 +3162,65 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
       "text_message_id": 1416
+    },
+    "ea6a699182": {
+      "id": "ea6a699182",
+      "created": 1796911794.0012898,
+      "headline": "Where to find the custom Benefactor Schafter S in GTA 6",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-benefactor-schafter-s-vehicle-location/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796911766/gta-bot/ea6a699182-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796911766/gta-bot/ea6a699182-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796911767/gta-bot/ea6a699182-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796911767/gta-bot/ea6a699182-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796911768/gta-bot/ea6a699182-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796911769/gta-bot/ea6a699182-4.jpg"
+      ],
+      "full_caption": "Want a Mercedes-style sports saloon with nitrous already fitted? 🚗 There's a custom Benefactor Schafter S waiting in a yellow SCOOP container north of Ocean Beach in Vice Beach. Grab the angle grinder, crack it open, then get it to a Pay 'n' Spray quickly to register it. You can only take it from this spot once, so don't lose it! Which car is the pride of your garage?\n\nSource: VGC\n\n#GTA6 #GrandTheftAutoVI #GTAVI #RockstarGames #ViceCity #Leonida #GTA6Guide #GTA6Cars #BenefactorSchafter #GamingTips",
+      "alt_text": "Graphic with the headline about finding the custom Benefactor Schafter S car in Grand Theft Auto 6.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796911793/gta-bot/ea6a699182-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Meet the Schafter S",
+          "text": "The Benefactor Schafter S is modelled on the Mercedes-Benz C63s AMG. It's fast but not the quickest car in GTA 6, and it isn't on Randy's Wish List. This one is for your collection."
+        },
+        {
+          "title": "Where to look",
+          "text": "Head north of the Ocean Beach district in Vice Beach. Find the large green field, just south of WHS – Ocean Beach. On its north side, past the car park, is a row of shipping containers."
+        },
+        {
+          "title": "Crack open the container",
+          "text": "Use the angle grinder on the only yellow SCOOP container. Inside is the Benefactor Lagoon Schafter, a custom Schafter S with a unique livery and nitrous boost pre-installed."
+        },
+        {
+          "title": "Secure it fast",
+          "text": "The car has a tracker that won't activate while you drive. Still, take it to a Pay 'n' Spray ASAP to register it, since you can only take it from here once. Upgrade it at Vice Auto Customs."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
+      "text_message_id": 1423
+    },
+    "f013130d4e": {
+      "id": "f013130d4e",
+      "created": 1796911808.133537,
+      "headline": "350,000+ PS4 Players Upgraded to PS5 After GTA 6, Analyst Says",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNkRHc1BuN0lwRWt4bTlyYUttZVZjTm9aSjNKOVV4V0RVYzVMVmpnRlRfSmU3MFVvajVtSWY2YUJvYmFzanBUSGhiNDFpRE13elhudGZwM09VVUZ6YW1ST05UUHJ2bEM1dlhUZXoybjA1amR0NXVPRlpvRDJZbDdRZklDd2E1c0ZrcWhyMXdRQVFWbDVjenFtem1GTGFYTVhiVVdXNS1QTmRsNlcxNUxDLUFLdDJGaS13bC0yQw?oc=5",
+      "source": "GamesIndustry.biz",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796911807/gta-bot/f013130d4e-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796911807/gta-bot/f013130d4e-0.jpg"
+      ],
+      "full_caption": "GTA 6 may be pushing players onto new hardware. 🎮\n\nAccording to Ampere Analysis, more than 350,000 PS4 owners upgraded to a PS5 within two weeks of the GTA 6 launch. That figure is an analyst estimate, not an official number from Rockstar or Sony. Still, it suggests a big release can persuade players to finally make the jump to current-gen.\n\nDid GTA 6 push you to upgrade, or were you already on PS5?\n\nSource: GamesIndustry.biz\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #PS5 #PS4 #PlayStation #GamingNews #LeonidaDaily",
+      "alt_text": "News graphic with the headline that over 350,000 PS4 owners upgraded to PS5 within two weeks of the GTA 6 launch, according to Ampere Analysis.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_04.jpg",
+      "text_message_id": 1425
     }
   },
   "queue": [],
@@ -4040,13 +4092,13 @@
     1796900957.6579537,
     1796904571.3520882,
     1796908163.9702826,
-    1796908194.49685
+    1796908194.49685,
+    1796911799.7938414,
+    1796911809.9890382
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996750/Jason_and_Lucia_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
@@ -4074,6 +4126,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_04.jpg"
   ]
 }
