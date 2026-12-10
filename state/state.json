@@ -2,24 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796897337.7634273,
+  "last_scout": 1796900926.9994342,
   "seen": {
-    "0bbeef125698dd5b": 1795691330.7216005,
-    "96b078447aa2fd4c": 1795691330.7216005,
-    "eda1ed1d3d460bb7": 1795691330.7216005,
-    "787d5c684f9ce85e": 1795691330.7216005,
-    "8a4485eebc2943e9": 1795691330.7216005,
-    "df575ff336eb401e": 1795691330.7216005,
-    "5e60fd9ba76d5f08": 1795691330.7216005,
-    "d02c071049bd28cc": 1795691330.7216005,
-    "3a483a96c5159878": 1795691330.7216005,
-    "622174804aebcc33": 1795691330.7216005,
-    "f398ccc7f0fc6da2": 1795691330.7216005,
-    "f8d60c4579ffb888": 1795691330.7216005,
-    "d6ded6e276ae5f1b": 1795691330.7216005,
-    "ed23bf9f60cacd70": 1795691330.7216005,
-    "f35d76e529c37d2d": 1795691330.7216005,
-    "5b38c8fdf3e999cc": 1795691330.7216005,
     "ae76db3b06f484bc": 1795694976.3917856,
     "1e0c839fec8b1dbe": 1795694976.3917856,
     "269a5954b1070327": 1795694976.3917856,
@@ -2768,7 +2752,17 @@
     "3b89962b1b5b85ef": 1796897345.7023554,
     "be8f507ef69db8fd": 1796897345.7023554,
     "af02f6ba1009981c": 1796897345.7023554,
-    "ed7233aa9cfe0ce5": 1796897345.7023554
+    "ed7233aa9cfe0ce5": 1796897345.7023554,
+    "b89aabba82533e84": 1796900935.6871622,
+    "1e3dba6f913ece99": 1796900935.6871622,
+    "5c20beb92fb50f3f": 1796900935.6871622,
+    "5a9e0e3ac582da7c": 1796900935.6871622,
+    "5636bce04ec1cc3a": 1796900935.6871622,
+    "b6765911cf78cc56": 1796900935.6871622,
+    "46442e68de4f2a0f": 1796900935.6871622,
+    "73a11367a9db3553": 1796900935.6871622,
+    "cd3dc6e290e503f1": 1796900935.6871622,
+    "6ea42e79c61182ff": 1796900935.6871622
   },
   "drafts": {
     "e319aa085a": {
@@ -3183,6 +3177,44 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
       "text_message_id": 1392
+    },
+    "700bc8f57a": {
+      "id": "700bc8f57a",
+      "created": 1796900946.2815752,
+      "headline": "A French retirement home has fallen for GTA 6's Jason",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNnJCUjQyVHNTN3d4YzFkdnFqQnV5SFNKa0RjMVJLZXZ5Qzk0Mk5DUERlUEJ1RUpkXzJIaUNkN1BWMmdPdER4anYtS3B1NnhUX1BSWElEMTFDd1VEQXJMc20zNUlON2hfdFFkMTlhel9VeHhJc3RoNHRJdFBqZFBRQ05yWEpHYlVBb1Y2TjNNbWdydExjd1pLQjJTcGZCZWtRaXRBWnZac2VMX0NxaUdad19IcnVTNEtya2sxNGFweVcyTkhwRUhWMFdqbVNScHlGTktKLWRkOGZLS0x5UmdOR2FTVnY?oc=5",
+      "source": "IGN Nordic",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796900945/gta-bot/700bc8f57a-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796900945/gta-bot/700bc8f57a-0.jpg"
+      ],
+      "full_caption": "GTA 6 just found an unlikely fanbase 🏡\n\nAccording to IGN Nordic, a retirement home in France has become a surprise hotspot for GTA 6 fans, and the residents have apparently all fallen for Jason. It's a wholesome reminder of how far the game's appeal reaches beyond the usual crowd.\n\nWe'll share more details as they become available.\n\nWhat's your favourite thing about Jason so far?\n\nSource: IGN Nordic\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #Jason #Leonida #GTAcommunity #Gaming #GamingNews",
+      "alt_text": "News graphic with the headline that a French retirement home has fallen for GTA 6's Jason.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_25.jpg",
+      "text_message_id": 1394
+    },
+    "9329d28567": {
+      "id": "9329d28567",
+      "created": 1796900956.2956986,
+      "headline": "GTA Online: Double Money and RP on Air Freight Cargo Sales",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd3RVWGszbmd6QzlfQVFoeWpiclNGMmFqSEpTVVFzVEVScUtxVWhhMS1nNDN6VW4tR1BaSmxMT1FoV0ViOW9TVFp2LTZJT2lma08tQVlJbjgwcUtneEdKY0JzUnEwZDgzX01qVWYtLUoxaXZ1QUZvN2VUUVg5MXNFWlpBa25GMzBoV2hnYnR2YVdEZVkwNW13VkhlcTBTSUxxeWxZdFRDNWR4SEIzb0Z6R0xYcEhNUkp1NWktNEp2T0Z5SU1XR2dtY2VrV2k3bHJCWG1VZ0xOM1NoTGhRY3l1X3NmUQ?oc=5",
+      "source": "IGN India",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796900955/gta-bot/9329d28567-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796900955/gta-bot/9329d28567-0.jpg"
+      ],
+      "full_caption": "Your hangar just became the place to be this week. ✈️\n\nThe latest GTA Online weekly update brings double money and RP on Air Freight Cargo sell missions. There are also discounts on weapons, plus more bonuses in the full rundown.\n\nIf you already run a cargo business, this is a good week to move your stock. Check the in-game newswire for the exact bonuses, discounts and end date.\n\nWill you be flying cargo this week, or shopping for new weapons?\n\nSource: IGN India\n\n#GTAOnline #GTA #GrandTheftAutoOnline #RockstarGames #GTAOnlineWeeklyUpdate #AirFreight #DoubleMoney #GTAV #GamingNews #LeonidaDaily",
+      "alt_text": "News graphic announcing double money and RP on Air Freight Cargo sell missions in the GTA Online weekly update.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GTA ONLINE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
+      "text_message_id": 1396
     }
   },
   "queue": [],
@@ -4024,7 +4056,6 @@
     }
   ],
   "drafts_sent": [
-    1796728145.7432747,
     1796731749.6277192,
     1796735350.8666036,
     1796742536.3276982,
@@ -4052,13 +4083,13 @@
     1796839770.7861848,
     1796882947.5091329,
     1796886524.0754116,
-    1796890139.866678
+    1796890139.866678,
+    1796900947.763799,
+    1796900957.6579537
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
@@ -4086,6 +4117,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_25.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg"
   ]
 }
