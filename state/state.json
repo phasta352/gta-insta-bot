@@ -2,20 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796886507.0179977,
+  "last_scout": 1796890119.3131764,
   "seen": {
-    "8663f627c3c6d15b": 1795678796.2254696,
-    "f752d8937b32249e": 1795678796.2254696,
-    "1c20e49102a3947f": 1795678796.2254696,
-    "679b39a310c4eb0c": 1795678796.2254696,
-    "fa13b9fe521af4a2": 1795678796.2254696,
-    "6fc4acf64b8893cf": 1795678796.2254696,
-    "8ca4a9e9ef4692a4": 1795678796.2254696,
-    "2de3fb2d1bd333c8": 1795678796.2254696,
-    "87b9a09ebd7d34f9": 1795678796.2254696,
-    "daa9fa7695edac2a": 1795678796.2254696,
-    "fa05587771cc98c6": 1795678796.2254696,
-    "7311f46f45cd9521": 1795678796.2254696,
     "339d3cfd93e85511": 1795682318.602638,
     "fb99b058e6a32990": 1795682318.602638,
     "986348d283162b1e": 1795682318.602638,
@@ -2772,7 +2760,14 @@
     "986b211c0abf5417": 1796886512.7755823,
     "78369f59120252b3": 1796886512.7755823,
     "544258612532d38a": 1796886512.7755823,
-    "fe9b09f9cffba801": 1796886512.7755823
+    "fe9b09f9cffba801": 1796886512.7755823,
+    "92d67ec6b4f6fd62": 1796890127.2209601,
+    "c19555ed13bb2a15": 1796890127.2209601,
+    "a5f1a3e714123fe0": 1796890127.2209601,
+    "9129c8cf388f57c4": 1796890127.2209601,
+    "de49e47694db4516": 1796890127.2209601,
+    "b621f6fe7e27d965": 1796890127.2209601,
+    "bdef82a5d147a06d": 1796890127.2209601
   },
   "drafts": {
     "1cf475c318": {
@@ -3187,6 +3182,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
       "text_message_id": 1390
+    },
+    "08d7cc8b67": {
+      "id": "08d7cc8b67",
+      "created": 1796890138.059472,
+      "headline": "Travis Scott and Lucia's Actress Team Up for a GTA VI Video",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTVNCeERuUzRtZGtmenVKTEFTVlFqNXBOeWtEbjhUR3B2bF9zUVl5Y1RsYmVsanlrNHpiYTA2QkRPLXFEaDZ1SXJTUGY0bzdCTFFlM1JQcnEycm5pdGlWN2JNdVNMS3FOeUtWeThfVlVXakh5d28xa3BZR2ZuSURKWkNmYlZ1aHRmd1J2QnNtV1VsMFNXTzV5b3BvSVQ5ZXRHT2lTTUg3ZmlaYlJscXJB?oc=5",
+      "source": "Hypebeast",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796890137/gta-bot/08d7cc8b67-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796890137/gta-bot/08d7cc8b67-0.jpg"
+      ],
+      "full_caption": "Travis Scott and the actress behind Lucia are reportedly in the same music video. 🎬\n\nAccording to Hypebeast, Travis Scott has linked up with Manni L. Perez, who plays Lucia in Grand Theft Auto VI, for a music video with a GTA VI connection. The headline is all we have so far, so details like the song, the release and Rockstar's involvement aren't confirmed here. We'll update once there's more.\n\nWould you like to see more crossovers between music and GTA VI? 👀\n\nSource: Hypebeast\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #TravisScott #Lucia #ManniLPerez #Leonida #GTANews #Gaming",
+      "alt_text": "News graphic with the headline about Travis Scott teaming up with Manni L. Perez, the actress behind Lucia, for a GTA VI-related music video.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
+      "text_message_id": 1392
     }
   },
   "queue": [],
@@ -4056,12 +4070,12 @@
     1796836189.0798984,
     1796839770.7861848,
     1796882947.5091329,
-    1796886524.0754116
+    1796886524.0754116,
+    1796890139.866678
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
@@ -4090,6 +4104,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg"
   ]
 }
