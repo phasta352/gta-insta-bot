@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796882925.635736,
+  "last_scout": 1796886507.0179977,
   "seen": {
     "8663f627c3c6d15b": 1795678796.2254696,
     "f752d8937b32249e": 1795678796.2254696,
@@ -2765,7 +2765,14 @@
     "86a866973bef515f": 1796882936.92297,
     "673d72b2e1c98201": 1796882936.92297,
     "7fb480c653bfa3c4": 1796882936.92297,
-    "5b1164b46c1f19e9": 1796882936.92297
+    "5b1164b46c1f19e9": 1796882936.92297,
+    "c7fdb67c5ef320c2": 1796886512.7755823,
+    "d442eee9dcc60336": 1796886512.7755823,
+    "c5ba39ee80959f96": 1796886512.7755823,
+    "986b211c0abf5417": 1796886512.7755823,
+    "78369f59120252b3": 1796886512.7755823,
+    "544258612532d38a": 1796886512.7755823,
+    "fe9b09f9cffba801": 1796886512.7755823
   },
   "drafts": {
     "0861feaca4": {
@@ -3199,6 +3206,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
       "text_message_id": 1388
+    },
+    "b00598f15d": {
+      "id": "b00598f15d",
+      "created": 1796886523.053053,
+      "headline": "GTA 6 Patch 930.087.001 Targets Mission and Autosave Errors",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ0tuM2V3TXMzaXM0cWxfdk96Zm9VdnU0YndydlVzZ0NHUC1MYmlhNWtUcHBaWHlxQkVEcGl6TWFWWXNFb1lyc09OcW9fdG5pbTZ1dWl5eUhjTkR5blFfRWwtSGEtZVo5RnRpcXUtclpHRkI4c2dvbUxJaTlLVXp0c0JkZkVoM2dHVzFBUkJqbmF4bFpWQW44VVZYVGNWQVZYY2JFRy02SWd1dDBxVTRlZnZmOEVqRmMybE0tT3pqVGRETXV5aDJzaG44M2NQTXlzamhz?oc=5",
+      "source": "GameGPU",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796886522/gta-bot/b00598f15d-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796886522/gta-bot/b00598f15d-0.jpg"
+      ],
+      "full_caption": "A new GTA VI patch is reportedly here, and it goes after some nasty bugs. 🔧\n\nAccording to GameGPU, patch 930.087.001 fixes critical errors affecting missions and autosaves. Those are the kinds of issues that can cost players progress, so a fix matters.\n\nThe report gives no full patch notes yet, so we don't know the exact list of changes or the platforms covered. We'll share more once the details are clear.\n\nHave you run into mission or save problems? Tell us below!\n\nSource: GameGPU\n\n#GTAVI #GTA6 #GrandTheftAuto #RockstarGames #LeonidaDaily #PatchNotes #GameUpdate #Leonida #ViceCity #GamingNews",
+      "alt_text": "News graphic with the text 'GTA 6 Patch 930.087.001 Targets Mission and Autosave Errors' and a PATCH NOTES label.",
+      "score": 8,
+      "reel_url": null,
+      "category": "PATCH NOTES",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
+      "text_message_id": 1390
     }
   },
   "queue": [],
@@ -4069,12 +4095,12 @@
     1796832615.7267954,
     1796836189.0798984,
     1796839770.7861848,
-    1796882947.5091329
+    1796882947.5091329,
+    1796886524.0754116
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996716/Brian_Heder_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996616/Mount_Kalaga_National_Park_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996726/Lucia_Caminos_04.jpg",
@@ -4103,6 +4129,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg"
   ]
 }
