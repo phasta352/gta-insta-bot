@@ -2,26 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796911747.1952763,
+  "last_scout": 1796915315.1765282,
   "seen": {
-    "afb507b1239589c1": 1795705723.4584365,
-    "0de884b48bbb1def": 1795705723.4584365,
-    "dd6c76755f8c04de": 1795705723.4584365,
-    "992d4cfee59b3658": 1795705723.4584365,
-    "ab6fd09a88881f9a": 1795705723.4584365,
-    "3658c7467cb835c5": 1795705723.4584365,
-    "5b7a1482808b636e": 1795705723.4584365,
-    "8f3927263f496591": 1795705723.4584365,
-    "938c52fe5502a22e": 1795705723.4584365,
-    "8674032aa4d537df": 1795705723.4584365,
-    "380f8dcb71bb95a3": 1795705723.4584365,
-    "27382cf63bf49466": 1795705723.4584365,
-    "caa871c86ae4e4b7": 1795705723.4584365,
-    "bb6b230f743b6663": 1795705723.4584365,
-    "be4a8037e3412683": 1795705723.4584365,
-    "2a50b654d71d8936": 1795705723.4584365,
-    "e1c18fbf240164d8": 1795705723.4584365,
-    "bf14dbc267c8cd7a": 1795705723.4584365,
     "057a395b6492e4e3": 1795709367.329245,
     "f6cafbd8d9c17222": 1795709367.329245,
     "d73db31caee487c1": 1795709367.329245,
@@ -2747,7 +2729,28 @@
     "ad5639a8a85aeb2d": 1796911754.6743143,
     "f39831e705cf02d7": 1796911754.6743143,
     "d13f8cfde1faa3d4": 1796911754.6743143,
-    "21959dbadf0532ab": 1796911754.6743143
+    "21959dbadf0532ab": 1796911754.6743143,
+    "bdae7a9ef095d727": 1796915324.4625418,
+    "6afb0d08793e13b8": 1796915324.4625418,
+    "a6d867c069808a3c": 1796915324.4625418,
+    "fc3ee05906bf37e6": 1796915324.4625418,
+    "8e6f49de5998e4bd": 1796915324.4625418,
+    "b2d91d7cf3616ccf": 1796915324.4625418,
+    "289cd7bd31bba54c": 1796915324.4625418,
+    "71228b0270c54afc": 1796915324.4625418,
+    "95a6719931832c6f": 1796915324.4625418,
+    "fc030282b950b3aa": 1796915324.4625418,
+    "31c47964e72321f6": 1796915324.4625418,
+    "e07d90e290bcc7ea": 1796915324.4625418,
+    "542726f8257e9d6b": 1796915324.4625418,
+    "dc4aea0dc30e6658": 1796915324.4625418,
+    "67bd5a31b3f1d638": 1796915324.4625418,
+    "cbdbe70285662634": 1796915324.4625418,
+    "14ad29ebeeb52d2c": 1796915324.4625418,
+    "1e85d4a26dbd429d": 1796915324.4625418,
+    "b5cd851a42554add": 1796915324.4625418,
+    "751fcd9b747d587b": 1796915324.4625418,
+    "429dd91bd0bff8ba": 1796915324.4625418
   },
   "drafts": {
     "bef5e501de": {
@@ -3221,6 +3224,44 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_04.jpg",
       "text_message_id": 1425
+    },
+    "3988ee7e80": {
+      "id": "3988ee7e80",
+      "created": 1796915335.3763502,
+      "headline": "GTA VI Smashes Entertainment Sales Records, Says Rockstar",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFhBYUt5M2MzR0xxRTNlUkttRHVqbmFhb2F1dzFrRFNwbTh2Z1FjRVBiZkNWSDctYVpERUJJYWREUGNaTlE1R1FFM29rVkpxNWlmQnlkV29lZVBtUGRHMWdSRHlCVVBDcXhiYUp4TXFrLUFsUjE0VWdrd3lkYXRRZXFhQUIzblVZU0FuaWFJckhZbkE?oc=5",
+      "source": "Mashable",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796915334/gta-bot/3988ee7e80-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796915334/gta-bot/3988ee7e80-0.jpg"
+      ],
+      "full_caption": "Record-breaking news for Leonida! 🏆\n\nAccording to Mashable, Rockstar Games says GTA VI has blown away entertainment box office sales records. The headline points to a huge commercial milestone for the franchise and for the wider entertainment industry.\n\nThe report we have doesn't include exact figures or a breakdown yet, so we'll update you when Rockstar shares more details.\n\nWhat do you make of the news? Are you surprised, or did you see this coming?\n\nSource: Mashable\n\n#GTAVI #GTA6 #RockstarGames #Leonida #ViceCity #GrandTheftAutoVI #GTAOnline #GamingNews #VideoGames #BoxOffice",
+      "alt_text": "News graphic with the headline that GTA VI has broken entertainment sales records, according to Rockstar Games.",
+      "score": 9,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_04.jpg",
+      "text_message_id": 1427
+    },
+    "fffe4513d5": {
+      "id": "fffe4513d5",
+      "created": 1796915347.0975711,
+      "headline": "GTA 6 Tops Google's Most Searched Games of 2026",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZVQ4dUVlU202SmVMMUNaOGt6NHpWQzZCYjFNRzlMWkZaUWFickx1TC12Q0g0SWVMZGdHRUpla09ObktsXzJwY0YyTm1SRGtvcDVrLWZaSS10UGlXN2J3RzFiMkc3cUVKVm9wS0h0S1hwZEROenRZWkpadHU5bWVwX3lVT0V6dXZaWWJZby1MSWEybmxEdXlj?oc=5",
+      "source": "Unboxholics",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796915346/gta-bot/fffe4513d5-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796915346/gta-bot/fffe4513d5-0.jpg"
+      ],
+      "full_caption": "Leonida is trending, and Google's search data seems to agree. 🔥\n\nAccording to Unboxholics, Grand Theft Auto VI has been named the most searched game of 2026 on Google. The headline alone shows how much attention the game is getting from players worldwide. We're waiting on more details, such as how the ranking was measured, and we'll share them once they're available.\n\nWere you one of the people searching for GTA 6 this year? Tell us what you keep looking up most. 👇\n\nSource: Unboxholics\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTA #Gaming #GamingNews #GoogleTrends",
+      "alt_text": "News graphic with the text 'GTA 6 Tops Google's Most Searched Games of 2026' in the style of The Leonida Daily.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
+      "text_message_id": 1429
     }
   },
   "queue": [],
@@ -4062,7 +4103,6 @@
     }
   ],
   "drafts_sent": [
-    1796742536.3276982,
     1796742551.609385,
     1796746178.15293,
     1796746193.8963413,
@@ -4094,13 +4134,13 @@
     1796908163.9702826,
     1796908194.49685,
     1796911799.7938414,
-    1796911809.9890382
+    1796911809.9890382,
+    1796915336.9479501,
+    1796915348.7640498
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996692/Real_Dimez_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_11.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996634/Vice_City_08.jpg",
@@ -4128,6 +4168,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg"
   ]
 }
