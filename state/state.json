@@ -2,22 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796904517.5998807,
+  "last_scout": 1796908108.9884708,
   "seen": {
-    "872b2a8770d098d2": 1795698528.2968764,
-    "eb4d06a3e8593c7b": 1795698528.2968764,
-    "47c130ebadde0b2a": 1795698528.2968764,
-    "0c85428e6b42aa0f": 1795698528.2968764,
-    "2aef1df950075e68": 1795698528.2968764,
-    "3e8d8b71b939c0e4": 1795698528.2968764,
-    "d9a6d0c006822b23": 1795698528.2968764,
-    "78fad4dd16604f74": 1795698528.2968764,
-    "137766152e67c02e": 1795698528.2968764,
-    "42f3b3fb0ac4e95d": 1795698528.2968764,
-    "4641a6e96f101cfd": 1795698528.2968764,
-    "f3d1aa567aa8fa01": 1795698528.2968764,
-    "5654f5c8ea10a703": 1795698528.2968764,
-    "cfcf44c0a483ea4c": 1795698528.2968764,
     "bd4a6b119ac3a293": 1795702128.7743025,
     "c993290b5c3967c5": 1795702128.7743025,
     "1e19500e8aaa8805": 1795702128.7743025,
@@ -2757,7 +2743,18 @@
     "79e410cece09c507": 1796904524.5535252,
     "dd3a6fe87ea8fc9a": 1796904524.5535252,
     "8a4485eebc2943e9": 1796904524.5535252,
-    "7e1f573654b0db0b": 1796904524.5535252
+    "7e1f573654b0db0b": 1796904524.5535252,
+    "0898e438ea2f7409": 1796908116.8835294,
+    "0a4aadcc9dfe940d": 1796908116.8835294,
+    "22e79ece6f0b1019": 1796908116.8835294,
+    "3451c5f6d2b0421e": 1796908116.8835294,
+    "9dbc7ea05472320b": 1796908116.8835294,
+    "881a0daf71b7df5e": 1796908116.8835294,
+    "8e5379cd1bd54334": 1796908116.8835294,
+    "6415acccda050146": 1796908116.8835294,
+    "fe6e8d33ec80daac": 1796908116.8835294,
+    "c2d5db5477a199ee": 1796908116.8835294,
+    "ace24eb80aaae0ed": 1796908116.8835294
   },
   "drafts": {
     "ba80f6483f": {
@@ -3172,6 +3169,86 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
       "text_message_id": 1403
+    },
+    "f360134719": {
+      "id": "f360134719",
+      "created": 1796908152.5086992,
+      "headline": "GTA 6's Fastest Car: Where to Find the Truffade Thrax",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-fastest-car-truffade-thrax-vehicle-location/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908128/gta-bot/f360134719-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908128/gta-bot/f360134719-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908128/gta-bot/f360134719-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908129/gta-bot/f360134719-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908130/gta-bot/f360134719-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908131/gta-bot/f360134719-4.jpg"
+      ],
+      "full_caption": "Want the quickest ride in Leonida? 🏎️ Meet the Truffade Thrax.\n\nVGC's guide points to it as probably the fastest car in GTA 6. You can grab one for Randy's Wish List, or register your own for $100,000 after finding it near Boone Speedway in Hamlet. Swipe for the locations and tips.\n\nHave you got your Thrax yet, or are you still saving up?\n\nSource: VGC\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #TruffadeThrax #GTA6Guide #GTA6Cars #RockstarGames #GTA6Tips #Gaming",
+      "alt_text": "Graphic for a GTA 6 guide titled 'GTA 6's Fastest Car: Where to Find the Truffade Thrax'.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796908151/gta-bot/f360134719-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "Meet the Truffade Thrax",
+          "text": "VGC calls the Thrax probably the fastest car in GTA 6. The community believes it is modelled on the Bugatti Divo, so the top-end speed fits."
+        },
+        {
+          "title": "Option 1: Randy's Wish List",
+          "text": "The Thrax is the last car on Randy's Wish List. You steal it from the Dalton Island Club, reached via the Waxman Island ferry. It only spawns there during that task."
+        },
+        {
+          "title": "Option 2: Register your own",
+          "text": "Registering a Thrax costs $100,000. Look in the parking lot south of Boone Speedway in Hamlet, at the truck next to the yellow SCOOP container. If it's not there, save and reload."
+        },
+        {
+          "title": "Finish it off",
+          "text": "Pay 'n' Spray - Hamlet won't take the car, so use the Watson one instead. Then visit the Euroform Automotive Mod Shop to upgrade it to top speed."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
+      "text_message_id": 1410
+    },
+    "66592f3292": {
+      "id": "66592f3292",
+      "created": 1796908192.8508646,
+      "headline": "GTA 6 leads The Game Awards 2026 and is tipped to win big",
+      "url": "https://www.eurogamer.net/the-game-awards-2026-live-report-news-announcements",
+      "source": "Eurogamer",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908189/gta-bot/66592f3292-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908189/gta-bot/66592f3292-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908190/gta-bot/66592f3292-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908190/gta-bot/66592f3292-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908191/gta-bot/66592f3292-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796908192/gta-bot/66592f3292-4.jpg"
+      ],
+      "full_caption": "GTA 6 walks into The Game Awards 2026 as the name to beat. 🏆\n\nEurogamer says this year's awards are led by Grand Theft Auto 6, and it's expected to win big, though an upset is possible. Its place on the ballot has been controversial because of how close it came to the entry cut-off. Fans are also hoping for GTA Online news, but that's only speculation for now.\n\nWill GTA 6 sweep the night, or do you see an upset coming?\n\nSource: Eurogamer\n\n#GTA6 #GTAVI #GrandTheftAuto6 #TheGameAwards #TheGameAwards2026 #RockstarGames #GTAOnline #Leonida #ViceCity #GamingNews",
+      "alt_text": "News graphic announcing that GTA 6 leads The Game Awards 2026 and is expected to win big.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "GTA 6 leads the pack",
+          "text": "Eurogamer reports that this year's Game Awards are led by Grand Theft Auto 6. The game is expected to win big, though an upset could still happen."
+        },
+        {
+          "title": "A controversial entry",
+          "text": "GTA 6's presence in the awards has stirred debate because of how close it was to the entry cut-off date."
+        },
+        {
+          "title": "Hoping for GTA Online news",
+          "text": "Now that GTA 6 is out, Eurogamer thinks we may hear more about GTA Online during the show. That's a possibility, not an announcement."
+        },
+        {
+          "title": "When does the show start?",
+          "text": "The Opening Act pre-show starts at 12.30am GMT (7.30pm ET / 4.30pm PT). The main show likely begins around 1am GMT and may run about three hours."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
+      "text_message_id": 1416
     }
   },
   "queue": [],
@@ -4013,7 +4090,6 @@
     }
   ],
   "drafts_sent": [
-    1796735350.8666036,
     1796742536.3276982,
     1796742551.609385,
     1796746178.15293,
@@ -4042,13 +4118,13 @@
     1796890139.866678,
     1796900947.763799,
     1796900957.6579537,
-    1796904571.3520882
+    1796904571.3520882,
+    1796908163.9702826,
+    1796908194.49685
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996653/Vice_City_26.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996750/Jason_and_Lucia_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
@@ -4076,6 +4152,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_25.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg"
   ]
 }
