@@ -2753,44 +2753,6 @@
     "429dd91bd0bff8ba": 1796915324.4625418
   },
   "drafts": {
-    "bef5e501de": {
-      "id": "bef5e501de",
-      "created": 1796828951.9578521,
-      "headline": "Rockstar's Rob Nelson: GTA 6 never had unlimited money",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR0tYelVFQVQ3NjY5SGFSMTJEY3NPV21kMUdGVnVlQnVpcXUtTm9HNlAwWEh1X1JDbHlOMDFyT2YwNTFxNWpqWXFaU1NLSFlPSXhnZk1LT1pKUGdCeDlBT1I4RncyMmVzVnZFY0FZb0xiTHFBZ2hTcVA1QzdxbDRIeURnRHg4S3M5X21V?oc=5",
-      "source": "eGamers.io",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796828951/gta-bot/bef5e501de-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796828951/gta-bot/bef5e501de-0.jpg"
-      ],
-      "full_caption": "Unlimited cash in GTA 6? Not according to Rockstar North. 💸\n\nRob Nelson of Rockstar North has reportedly said the game never had unlimited money. Only the headline has been reported so far, so we're waiting on the full context. If more details land, we'll share them.\n\nShould GTA 6 make money feel hard to earn, or should it be easy to come by?\n\nSource: eGamers.io\n\n#GTA6 #GTAVI #RockstarGames #RockstarNorth #GrandTheftAutoVI #GTANews #Leonida #GTAOnline #GamingNews #VideoGames",
-      "alt_text": "News graphic with the headline that Rockstar North's Rob Nelson says GTA 6 never had unlimited money.",
-      "score": 7,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
-      "text_message_id": 1354
-    },
-    "26e25080bf": {
-      "id": "26e25080bf",
-      "created": 1796828971.3111422,
-      "headline": "A GTA 6 PS5 bundle is $80 off at Walmart",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR2F0dmVsMjYxOEczQjQxb0VDZmV5NHgwNEtYOTNXNXAwdUdFNU94UW43ek5jLWxJd0NxbVJFTVJtNnNZS1dlZ3o2UDZIam92WnBKT1JPZVhXS2ZiWnBGUG1pQjVJQnBITW9hbFBSZ1ZlT2dIUWx4QWZMcHY3aWs3RXNCeXZ0TW93Yi1SdHJWSk05X1hEa21qbUJQRQ?oc=5",
-      "source": "New York Post",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796828970/gta-bot/26e25080bf-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796828970/gta-bot/26e25080bf-0.jpg"
-      ],
-      "full_caption": "Console deal alert: a GTA 6 PS5 bundle just got $80 cheaper at Walmart. 🎮\n\nNew York Post says it's one of the few GTA 6 PS5 bundles it has found so far, so options are limited. If you want to play on PlayStation 5, this is one to check out.\n\nThe report doesn't say how long the discount lasts. Check the Walmart listing for the final price, what's included and stock before you buy.\n\nWill you grab a bundle or stick with your current console?\n\nSource: New York Post\n\n#GTA6 #GTAVI #GrandTheftAutoVI #PS5 #PlayStation5 #PS5Bundle #GamingDeals #Walmart #RockstarGames #LeonidaDaily",
-      "alt_text": "Graphic with the text 'A GTA 6 PS5 bundle is $80 off at Walmart' in the style of a gaming news post.",
-      "score": 5,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
-      "text_message_id": 1356
-    },
     "b5680ce836": {
       "id": "b5680ce836",
       "created": 1796832590.7951012,
@@ -4103,7 +4065,6 @@
     }
   ],
   "drafts_sent": [
-    1796742551.609385,
     1796746178.15293,
     1796746193.8963413,
     1796751534.985837,
