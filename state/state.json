@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796969313.5266747,
+  "last_scout": 1796974717.0782397,
   "seen": {
     "d4a2b1bdecdcfc95": 1795766924.9886756,
     "82ef5b7cc192c84f": 1795766924.9886756,
@@ -2737,28 +2737,21 @@
     "3eb5f3179607f7f5": 1796969324.5269318,
     "d7d4a82a00c79cf4": 1796969324.5269318,
     "aabb65ed52e2d684": 1796969324.5269318,
-    "dbb94b9bb06d6096": 1796969324.5269318
+    "dbb94b9bb06d6096": 1796969324.5269318,
+    "d0183441173b7795": 1796974725.9567087,
+    "afd41242c0ff57e0": 1796974725.9567087,
+    "90ce47ed65bf15aa": 1796974725.9567087,
+    "fcb97a0589e3064c": 1796974725.9567087,
+    "3f0dcf38681bf45d": 1796974725.9567087,
+    "a29ba8d5ddf2024e": 1796974725.9567087,
+    "602aceecf2491fc9": 1796974725.9567087,
+    "ddd482c635a8d74f": 1796974725.9567087,
+    "ceacab4b3b1bef31": 1796974725.9567087,
+    "7e785dc74d6987f7": 1796974725.9567087,
+    "6eccd7516aa6d832": 1796974725.9567087,
+    "79b7990d29f301ae": 1796974725.9567087
   },
   "drafts": {
-    "b00598f15d": {
-      "id": "b00598f15d",
-      "created": 1796886523.053053,
-      "headline": "GTA 6 Patch 930.087.001 Targets Mission and Autosave Errors",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ0tuM2V3TXMzaXM0cWxfdk96Zm9VdnU0YndydlVzZ0NHUC1MYmlhNWtUcHBaWHlxQkVEcGl6TWFWWXNFb1lyc09OcW9fdG5pbTZ1dWl5eUhjTkR5blFfRWwtSGEtZVo5RnRpcXUtclpHRkI4c2dvbUxJaTlLVXp0c0JkZkVoM2dHVzFBUkJqbmF4bFpWQW44VVZYVGNWQVZYY2JFRy02SWd1dDBxVTRlZnZmOEVqRmMybE0tT3pqVGRETXV5aDJzaG44M2NQTXlzamhz?oc=5",
-      "source": "GameGPU",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796886522/gta-bot/b00598f15d-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796886522/gta-bot/b00598f15d-0.jpg"
-      ],
-      "full_caption": "A new GTA VI patch is reportedly here, and it goes after some nasty bugs. 🔧\n\nAccording to GameGPU, patch 930.087.001 fixes critical errors affecting missions and autosaves. Those are the kinds of issues that can cost players progress, so a fix matters.\n\nThe report gives no full patch notes yet, so we don't know the exact list of changes or the platforms covered. We'll share more once the details are clear.\n\nHave you run into mission or save problems? Tell us below!\n\nSource: GameGPU\n\n#GTAVI #GTA6 #GrandTheftAuto #RockstarGames #LeonidaDaily #PatchNotes #GameUpdate #Leonida #ViceCity #GamingNews",
-      "alt_text": "News graphic with the text 'GTA 6 Patch 930.087.001 Targets Mission and Autosave Errors' and a PATCH NOTES label.",
-      "score": 8,
-      "reel_url": null,
-      "category": "PATCH NOTES",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
-      "text_message_id": 1390
-    },
     "08d7cc8b67": {
       "id": "08d7cc8b67",
       "created": 1796890138.059472,
@@ -3970,8 +3963,6 @@
     }
   ],
   "drafts_sent": [
-    1796800157.917954,
-    1796800169.47114,
     1796807384.5568697,
     1796814561.3881867,
     1796814572.0990336,
