@@ -2,33 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797007115.803266,
+  "last_scout": 1797010714.0685525,
   "seen": {
-    "1362ab0b4e47a7e8": 1795799323.6247551,
-    "b1eaf6bf23a1410e": 1795799323.6247551,
-    "8604e5c5a90cadd8": 1795799323.6247551,
-    "b0c5abcb5bf0406d": 1795799323.6247551,
-    "4af4bf6ec4b231bc": 1795799323.6247551,
-    "e3719b825cd15907": 1795799323.6247551,
-    "6114db0fe55cc423": 1795799323.6247551,
-    "63d056ebc8204faa": 1795799323.6247551,
-    "b91d53aee1966d03": 1795799323.6247551,
-    "e75a18d0133176ce": 1795799323.6247551,
-    "ae33c0ccf6a3675a": 1795799323.6247551,
-    "d8775c3baf43ac4d": 1795799323.6247551,
-    "cfa10d1cf4e7984f": 1795799323.6247551,
-    "9ced97f4b0308e8e": 1795799323.6247551,
-    "5f0575b1e4a44b0e": 1795799323.6247551,
-    "6df4e785d38edc7c": 1795799323.6247551,
-    "c8d21a7df72aabd9": 1795799323.6247551,
-    "a5baa69314d2a81e": 1795799323.6247551,
-    "02b915a78c4a5ee1": 1795799323.6247551,
-    "fe37bd29e100704d": 1795799323.6247551,
-    "395df17547048634": 1795799323.6247551,
-    "233626fa79c5abd4": 1795799323.6247551,
-    "6e02458e3ffec4ca": 1795799323.6247551,
-    "3eef5b13a7ec1ab3": 1795799323.6247551,
-    "580654c5eedc4dde": 1795799323.6247551,
     "d6bdd6dad6bd75ab": 1795802916.9492087,
     "674d3e1806e73d25": 1795802916.9492087,
     "2151195763246747": 1795802916.9492087,
@@ -2715,7 +2690,22 @@
     "2a70370ec7b7732b": 1797007124.8404248,
     "c35e5b06f82641d2": 1797007124.8404248,
     "d9c80799f286ed66": 1797007124.8404248,
-    "b777cfb954fa75bf": 1797007124.8404248
+    "b777cfb954fa75bf": 1797007124.8404248,
+    "2117e5c59bbd59ac": 1797010721.780908,
+    "df007f00b91f52b7": 1797010721.780908,
+    "4679ed034563b480": 1797010721.780908,
+    "b2d5ebd31f4e574d": 1797010721.780908,
+    "41a590fbd541c3ee": 1797010721.780908,
+    "1c9a9a9c1f83dd22": 1797010721.780908,
+    "68bcc8baa4bfc082": 1797010721.780908,
+    "16d2cac3c6f007e9": 1797010721.780908,
+    "c1010fdfc2541fc9": 1797010721.780908,
+    "c5c32b1871328a06": 1797010721.780908,
+    "dd5bf3dac9aa255e": 1797010721.780908,
+    "fc04c662aa8b7958": 1797010721.780908,
+    "f8f499feda254408": 1797010721.780908,
+    "f362c56cbb198e70": 1797010721.780908,
+    "99edba10902738da": 1797010721.780908
   },
   "drafts": {
     "fc79bbbd83": {
@@ -2850,6 +2840,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
       "text_message_id": 1456
+    },
+    "e46187b213": {
+      "id": "e46187b213",
+      "created": 1797010732.949774,
+      "headline": "All 17 Street Racer Standout Vehicles: New GTA 6 Guide",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DTkYtR1ZZMVJEeXdoMllnQ1JpQjZKRmljX1NaS1BoSUgzQUJ0VnNlS1dNaFQ2NV80U1Zzb1NYTFVNYktIR2ktTklPUl9WQTdJNHpMTzd5aTFzQUxMY1hNTUdwY2hBdl9yc2FTRjB1aWhLdmhrQkF1Uw?oc=5",
+      "source": "Rock Paper Shotgun",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797010732/gta-bot/e46187b213-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797010732/gta-bot/e46187b213-0.jpg"
+      ],
+      "full_caption": "Car collectors, this one is for you. 🏎️\n\nRock Paper Shotgun has published a guide on how to get all 17 Street Racer Standout Vehicles in GTA 6. That means 17 cars to track down if you want a complete collection.\n\nIf you're a completionist, the full guide is the place to start before you hunt them down.\n\nHow many Street Racer vehicles have you found so far?\n\nSource: Rock Paper Shotgun\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #LeonidaDaily #GTA6Guide #StreetRacer #GTA6Vehicles #GTA6Cars #GamingNews",
+      "alt_text": "Graphic with the text 'All 17 Street Racer Standout Vehicles: New GTA 6 Guide' in The Leonida Daily style.",
+      "score": 8,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
+      "text_message_id": 1458
     }
   },
   "queue": [],
@@ -3691,7 +3700,6 @@
     }
   ],
   "drafts_sent": [
-    1796836189.0798984,
     1796839770.7861848,
     1796882947.5091329,
     1796886524.0754116,
@@ -3713,12 +3721,12 @@
     1796989133.4321935,
     1796996356.8230307,
     1797003534.8651776,
-    1797007141.3554468
+    1797007141.3554468,
+    1797010734.3357372
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
@@ -3747,6 +3755,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg"
   ]
 }
