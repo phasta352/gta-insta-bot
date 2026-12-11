@@ -2,30 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797014311.248215,
+  "last_scout": 1797017912.7394874,
   "seen": {
-    "b29c248023694245": 1795806522.5509412,
-    "68c89e623b9cf33c": 1795806522.5509412,
-    "5c4e1508e79c32b9": 1795806522.5509412,
-    "b3bb51ce08faf7e8": 1795806522.5509412,
-    "3d1cac63401afe00": 1795806522.5509412,
-    "fee0cc60d6ca2b83": 1795806522.5509412,
-    "bef03a2c18fa590b": 1795806522.5509412,
-    "a156c13524909a04": 1795806522.5509412,
-    "a7fc9e6bbb0ececa": 1795806522.5509412,
-    "37c2ededf8e64c48": 1795806522.5509412,
-    "a5da835f2fa4ae1d": 1795806522.5509412,
-    "ba30fa9fe7e24f5b": 1795806522.5509412,
-    "1d747f47fda3d7de": 1795806522.5509412,
-    "b98bd99080003c9f": 1795806522.5509412,
-    "3658408d87193a6b": 1795806522.5509412,
-    "04f3f1a225e61161": 1795806522.5509412,
-    "bac80323cf67f06c": 1795806522.5509412,
-    "26da46a6e57d529f": 1795806522.5509412,
-    "a79073eb782e7514": 1795806522.5509412,
-    "11e95ec3a76b46b2": 1795806522.5509412,
-    "ce59471be27eb263": 1795806522.5509412,
-    "821d8ac6d84836f8": 1795806522.5509412,
     "d6573ae94510b126": 1795810163.6363862,
     "5bf1b66c588b5b80": 1795810163.6363862,
     "e8f45312e04dc3f9": 1795810163.6363862,
@@ -2698,7 +2676,18 @@
     "4bc468ba599cb939": 1797014317.5404365,
     "3bac647398eaae21": 1797014317.5404365,
     "1f7e17e35cdb18f8": 1797014317.5404365,
-    "b8cff009767cd7e6": 1797014317.5404365
+    "b8cff009767cd7e6": 1797014317.5404365,
+    "af5b869179c20b4b": 1797017922.322376,
+    "8cb9840c768eadb5": 1797017922.322376,
+    "704734b0203af805": 1797017922.322376,
+    "152be947c2fca3f6": 1797017922.322376,
+    "4a882408661eb76c": 1797017922.322376,
+    "cafa852039fe49ea": 1797017922.322376,
+    "5b0802cb5b6c062a": 1797017922.322376,
+    "1362ab0b4e47a7e8": 1797017922.322376,
+    "c1849441f00a8552": 1797017922.322376,
+    "d28cd6b8ab6c21a5": 1797017922.322376,
+    "33c42ce1d0d36eac": 1797017922.322376
   },
   "drafts": {
     "e49bfdbf6a": {
@@ -2852,6 +2841,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
       "text_message_id": 1460
+    },
+    "c3be51d8ad": {
+      "id": "c3be51d8ad",
+      "created": 1797017936.7574358,
+      "headline": "Limited-edition GTA 6 DualSense controller lands at Best Buy",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56dG5uaDg4ZXlPV3lJTHZoUWxSXzg1cEk1SGtrdkxfRGo5dUtxNmRjU05sa2gtMGdXcHF4a0ZSQ1lzbDllMFFJYjdia3FjYWlCd29VS01tZXJMVDBOM1dYN1RSTDlHR2xySVg5WGtwTDRlbF9KVV9SYkxXZVhYZw?oc=5",
+      "source": "Mashable",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797017936/gta-bot/c3be51d8ad-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797017936/gta-bot/c3be51d8ad-0.jpg"
+      ],
+      "full_caption": "A GTA 6 themed PS5 controller has shown up at Best Buy. 🎮\n\nAccording to Mashable, a limited-edition GTA 6 DualSense is listed at the retailer as part of its Black Friday sales. The headline doesn't give a price, a release date or the design details, so check Best Buy's listing before you get your hopes up. Limited editions tend to sell out quickly, so keep an eye on stock if you want one.\n\nWould you put a GTA 6 controller on your setup, or do you want to see the game first?\n\nSource: Mashable\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #PS5 #DualSense #BlackFriday #BestBuy #RockstarGames #GamingNews",
+      "alt_text": "Graphic with the headline 'Limited-edition GTA 6 DualSense controller lands at Best Buy' for a Black Friday gaming news post.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
+      "text_message_id": 1462
     }
   },
   "queue": [],
@@ -3715,12 +3723,12 @@
     1797003534.8651776,
     1797007141.3554468,
     1797010734.3357372,
-    1797014330.2374325
+    1797014330.2374325,
+    1797017937.8268728
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
@@ -3749,6 +3757,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg"
   ]
 }
