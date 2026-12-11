@@ -2,14 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796974717.0782397,
+  "last_scout": 1796978313.2119417,
   "seen": {
-    "d4a2b1bdecdcfc95": 1795766924.9886756,
-    "82ef5b7cc192c84f": 1795766924.9886756,
-    "3c99b86bb0f2b6f3": 1795766924.9886756,
-    "ee72c013cfba1522": 1795766924.9886756,
-    "f4bcf379b4654e1d": 1795766924.9886756,
-    "ce67681c8c60ee0f": 1795766924.9886756,
     "46b953ac1abda142": 1795770526.3438387,
     "4cf3e1083b3290f8": 1795770526.3438387,
     "afeedda176252668": 1795770526.3438387,
@@ -2749,28 +2743,17 @@
     "ceacab4b3b1bef31": 1796974725.9567087,
     "7e785dc74d6987f7": 1796974725.9567087,
     "6eccd7516aa6d832": 1796974725.9567087,
-    "79b7990d29f301ae": 1796974725.9567087
+    "79b7990d29f301ae": 1796974725.9567087,
+    "c70f8c034a4e1916": 1796978322.2697396,
+    "2775b3b7b87d59f0": 1796978322.2697396,
+    "5e4085d8984e70bd": 1796978322.2697396,
+    "2552707b39fb0dea": 1796978322.2697396,
+    "4219583efbb84960": 1796978322.2697396,
+    "abf58838ce43cd85": 1796978322.2697396,
+    "465bb0d510202093": 1796978322.2697396,
+    "a039d90d5792e33a": 1796978322.2697396
   },
   "drafts": {
-    "08d7cc8b67": {
-      "id": "08d7cc8b67",
-      "created": 1796890138.059472,
-      "headline": "Travis Scott and Lucia's Actress Team Up for a GTA VI Video",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTVNCeERuUzRtZGtmenVKTEFTVlFqNXBOeWtEbjhUR3B2bF9zUVl5Y1RsYmVsanlrNHpiYTA2QkRPLXFEaDZ1SXJTUGY0bzdCTFFlM1JQcnEycm5pdGlWN2JNdVNMS3FOeUtWeThfVlVXakh5d28xa3BZR2ZuSURKWkNmYlZ1aHRmd1J2QnNtV1VsMFNXTzV5b3BvSVQ5ZXRHT2lTTUg3ZmlaYlJscXJB?oc=5",
-      "source": "Hypebeast",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796890137/gta-bot/08d7cc8b67-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796890137/gta-bot/08d7cc8b67-0.jpg"
-      ],
-      "full_caption": "Travis Scott and the actress behind Lucia are reportedly in the same music video. 🎬\n\nAccording to Hypebeast, Travis Scott has linked up with Manni L. Perez, who plays Lucia in Grand Theft Auto VI, for a music video with a GTA VI connection. The headline is all we have so far, so details like the song, the release and Rockstar's involvement aren't confirmed here. We'll update once there's more.\n\nWould you like to see more crossovers between music and GTA VI? 👀\n\nSource: Hypebeast\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #TravisScott #Lucia #ManniLPerez #Leonida #GTANews #Gaming",
-      "alt_text": "News graphic with the headline about Travis Scott teaming up with Manni L. Perez, the actress behind Lucia, for a GTA VI-related music video.",
-      "score": 5,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
-      "text_message_id": 1392
-    },
     "700bc8f57a": {
       "id": "700bc8f57a",
       "created": 1796900946.2815752,
@@ -3122,6 +3105,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
       "text_message_id": 1445
+    },
+    "d82c3a03ca": {
+      "id": "d82c3a03ca",
+      "created": 1796978335.0603259,
+      "headline": "GTA VI Wins Game of the Year at The Game Awards 2026",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmI2S0RQME9qUEpDNF93ZEdwTlFDWlpSa1RyTS1TdVlxcU8wQldUX3g5TW1TN0V4TTRrWmR6cnExUXBNMzNjakRCRTBmYU9NM3E4Vjhpc0pMM2R1cjY0NEk3Z19FNkd2MWRydEFFM0EwMFRlTjZGcTVmMUc2WnBsUGpIdDR3ZS1nRGo4cU13ZGJVZw?oc=5",
+      "source": "GamesBeat",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796978334/gta-bot/d82c3a03ca-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796978334/gta-bot/d82c3a03ca-0.jpg"
+      ],
+      "full_caption": "Grand Theft Auto VI has taken home Game of the Year at The Game Awards 2026. 🏆\n\nThat's according to GamesBeat's report. Game of the Year is the show's top honour, so this is a big moment for Leonida and everyone who has followed the game's journey.\n\nWe'll add more details as they're confirmed.\n\nDid GTA VI deserve the top prize? Tell us below.\n\nSource: GamesBeat\n\n#GTAVI #GTA6 #GrandTheftAuto #TheGameAwards #GameOfTheYear #RockstarGames #Leonida #GamingNews #GOTY",
+      "alt_text": "News graphic announcing that Grand Theft Auto VI won Game of the Year at The Game Awards 2026.",
+      "score": 9,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg",
+      "text_message_id": 1448
     }
   },
   "queue": [],
@@ -3990,12 +3992,12 @@
     1796920738.519625,
     1796920792.8850946,
     1796926153.40507,
-    1796969340.929621
+    1796969340.929621,
+    1796978336.6799076
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
@@ -4024,6 +4026,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg"
   ]
 }
