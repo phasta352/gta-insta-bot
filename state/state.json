@@ -2,27 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796989110.8995452,
+  "last_scout": 1796992717.7961605,
   "seen": {
-    "29b0d0797f5fa65c": 1795781352.325588,
-    "662224b83bc7e867": 1795781352.325588,
-    "c1726b515328dac2": 1795781352.325588,
-    "5f8916b213508f1d": 1795781352.325588,
-    "48658705fafc2112": 1795781352.325588,
-    "3b22e240d99aec4a": 1795781352.325588,
-    "ffb169c811cd02ab": 1795781352.325588,
-    "1d68a05d046c14ca": 1795781352.325588,
-    "189e4d6974f9dd56": 1795781352.325588,
-    "907c1f32f00850c2": 1795781352.325588,
-    "3d3b5cf2e27c70cf": 1795781352.325588,
-    "9fbc16a2b9530ef1": 1795781352.325588,
-    "7da19dc10efd621a": 1795781352.325588,
-    "6c9982ad411d34ea": 1795781352.325588,
-    "c4e88c8032c9ce73": 1795781352.325588,
-    "fe703e860a415b85": 1795781352.325588,
-    "b0221927c5592043": 1795781352.325588,
-    "f564571310673b59": 1795781352.325588,
-    "de5f1892bbcde0bf": 1795781352.325588,
     "4f921ccf9d80edf4": 1795784922.7618396,
     "47e4a55a5a72d792": 1795784922.7618396,
     "8517892a2946132a": 1795784922.7618396,
@@ -2756,49 +2737,18 @@
     "67d5fd4384840238": 1796989119.0727026,
     "e2227015ec6008a5": 1796989119.0727026,
     "724dbcaf2cf0866e": 1796989119.0727026,
-    "69323a734cf221eb": 1796989119.0727026
+    "69323a734cf221eb": 1796989119.0727026,
+    "8327144f215a2304": 1796992724.911886,
+    "35d5d76b0b9639e7": 1796992724.911886,
+    "d8122c7bbafae7af": 1796992724.911886,
+    "3323d243736f261e": 1796992724.911886,
+    "cbf6c5c82aaa235f": 1796992724.911886,
+    "eb6d21c576da22b3": 1796992724.911886,
+    "9f61995a21c05322": 1796992724.911886,
+    "64638ccc3529af0f": 1796992724.911886,
+    "bd38c0ab95d16db4": 1796992724.911886
   },
   "drafts": {
-    "f93a5f8e52": {
-      "id": "f93a5f8e52",
-      "created": 1796904567.5920978,
-      "headline": "Where to Find the GTA 6 Gauntlet Hellfire",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-gauntlet-hellfire/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796904539/gta-bot/f93a5f8e52-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796904539/gta-bot/f93a5f8e52-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796904540/gta-bot/f93a5f8e52-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796904541/gta-bot/f93a5f8e52-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796904542/gta-bot/f93a5f8e52-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796904542/gta-bot/f93a5f8e52-4.jpg"
-      ],
-      "full_caption": "Want a Gauntlet Hellfire in your garage? Here's where to look. 🚗\n\nThe special Devil's Rope Gauntlet is at the Final Chapter gang's HQ in Ambrosia, and it's bulletproof. For a standard model, GamesRadar's writer had the best luck on Washington Island. Spawns aren't guaranteed, so if nothing shows up, try again the next day.\n\nWhich car are you keeping for yourself?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Leonida #GTA6Cars #GTA6Guide #GauntletHellfire #RockstarGames #GTA6Tips #Gaming",
-      "alt_text": "Graphic with the headline 'Where to Find the GTA 6 Gauntlet Hellfire', a guide to locating the muscle car in GTA 6.",
-      "score": 8,
-      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1796904566/gta-bot/f93a5f8e52-reel.mp4",
-      "category": "GUIDE",
-      "slides": [
-        {
-          "title": "The Car: Gauntlet Hellfire",
-          "text": "It's a recreation of a noughties Dodge Challenger. There's a special edition, plus standard models you can track down around the map."
-        },
-        {
-          "title": "Special Edition: Devil's Rope",
-          "text": "Steal it from the Final Chapter motorcycle gang at their HQ in Ambrosia. It's one of the few bulletproof cars, and a Pay 'n' Spray is almost next door."
-        },
-        {
-          "title": "Base Model: Washington Island",
-          "text": "No guaranteed spawns have been found yet. The writer spotted one parked and two more driving past within about three minutes on Washington Island."
-        },
-        {
-          "title": "No Luck? Come Back Tomorrow",
-          "text": "Cars move and respawn regularly. If you can't find a Gauntlet Hellfire, return to Washington Island the next day and try again."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
-      "text_message_id": 1403
-    },
     "f360134719": {
       "id": "f360134719",
       "created": 1796908152.5086992,
@@ -3951,7 +3901,6 @@
     }
   ],
   "drafts_sent": [
-    1796818159.049143,
     1796821758.52734,
     1796821797.5608282,
     1796828955.9616249,
