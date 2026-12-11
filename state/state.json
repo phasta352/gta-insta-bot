@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796926118.282651,
+  "last_scout": 1796969313.5266747,
   "seen": {
     "fa3c3e75c886ce7e": 1795759757.1138916,
     "8d8975cee81dc4c7": 1795759757.1138916,
@@ -2746,7 +2746,63 @@
     "d89d46c36789e41a": 1796926127.6284835,
     "dc7759f11ac369aa": 1796926127.6284835,
     "0e73f262f247ea14": 1796926127.6284835,
-    "88882617f504d26d": 1796926127.6284835
+    "88882617f504d26d": 1796926127.6284835,
+    "d4d3ec98f8516de7": 1796969324.5269318,
+    "da16246619f63f4f": 1796969324.5269318,
+    "4d07125ad3a13aa9": 1796969324.5269318,
+    "b5ed783cbaf7e711": 1796969324.5269318,
+    "b050a6d1fcb9c1cf": 1796969324.5269318,
+    "4662679a184bc5dc": 1796969324.5269318,
+    "1396a0e4e2ef1c38": 1796969324.5269318,
+    "7ce8e1b2664a2025": 1796969324.5269318,
+    "64172390228297bf": 1796969324.5269318,
+    "469d3744ff4172d6": 1796969324.5269318,
+    "81e29cc368bfa08e": 1796969324.5269318,
+    "aef19524abddb33c": 1796969324.5269318,
+    "08df27f339696659": 1796969324.5269318,
+    "19a1457345a8901c": 1796969324.5269318,
+    "d22edcc36e171703": 1796969324.5269318,
+    "9dda952a71e7155e": 1796969324.5269318,
+    "54a1b23859c1db11": 1796969324.5269318,
+    "6628944d900c1d5c": 1796969324.5269318,
+    "1e52f7f7aac81e38": 1796969324.5269318,
+    "9b4a03bd743c9499": 1796969324.5269318,
+    "c211f8b13991ff79": 1796969324.5269318,
+    "e4d2c1c9b72f2fc6": 1796969324.5269318,
+    "aa575937f4c1000f": 1796969324.5269318,
+    "66852b405b59aa2b": 1796969324.5269318,
+    "461eb107fa7f703f": 1796969324.5269318,
+    "c20aca22c2b260d0": 1796969324.5269318,
+    "ebb7b4d14caef804": 1796969324.5269318,
+    "65b2f2f31be07c0b": 1796969324.5269318,
+    "33f7bc8f3c6f8bf1": 1796969324.5269318,
+    "c2b6369ed2cb5c45": 1796969324.5269318,
+    "115a8667b33c4e85": 1796969324.5269318,
+    "4f1015f19fe0205d": 1796969324.5269318,
+    "9af1d117dcc59f80": 1796969324.5269318,
+    "fcdf9bf526e05a34": 1796969324.5269318,
+    "aaaf348d5b462e00": 1796969324.5269318,
+    "e34b419592ab8d41": 1796969324.5269318,
+    "d60e522527dc5ab5": 1796969324.5269318,
+    "0d527f45a7e4fd72": 1796969324.5269318,
+    "e6e43f7e9b2797f7": 1796969324.5269318,
+    "3db2bcd0289940d1": 1796969324.5269318,
+    "d25912e71c237e49": 1796969324.5269318,
+    "c8f981661c35920b": 1796969324.5269318,
+    "58ebfdec6aded852": 1796969324.5269318,
+    "805635fa982d14ec": 1796969324.5269318,
+    "be3d2ee476c6ec6c": 1796969324.5269318,
+    "be152639e5f68f73": 1796969324.5269318,
+    "a900e1eab760c2ef": 1796969324.5269318,
+    "66f8c570124ab15f": 1796969324.5269318,
+    "ebb3f630a17a5ce1": 1796969324.5269318,
+    "a0bd6430baa6067a": 1796969324.5269318,
+    "625330a379f7d071": 1796969324.5269318,
+    "2a62658bd0a682be": 1796969324.5269318,
+    "3eb5f3179607f7f5": 1796969324.5269318,
+    "d7d4a82a00c79cf4": 1796969324.5269318,
+    "aabb65ed52e2d684": 1796969324.5269318,
+    "dbb94b9bb06d6096": 1796969324.5269318
   },
   "drafts": {
     "2ab73195fd": {
@@ -3138,6 +3194,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
       "text_message_id": 1443
+    },
+    "e49bfdbf6a": {
+      "id": "e49bfdbf6a",
+      "created": 1796969339.5488417,
+      "headline": "Justice Releases 51-Track GTA VI Score With The Weeknd & Djo",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPU3dmSUU4azRiRFhZbHR0Vm81WmNyYVZwQVFXTW1YWWdRQjJRYTc0aENXa0VrMkNVUFc3Ml9LQVFTOEwxYnhwZ1BsRE5NcGtLR3BHZG95YnFfem4xNmVERnh2a0dhdmhRTzBBRlcwMzlxTlhJRENlSFdwZFJRalQwbFI1djhLWjdOQ3k1NFotVDJ5V3B6eloyckdOUTkwOXIxUm92VGxR?oc=5",
+      "source": "Billboard",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796969339/gta-bot/e49bfdbf6a-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796969339/gta-bot/e49bfdbf6a-0.jpg"
+      ],
+      "full_caption": "Justice's GTA VI score is out, and it's a big one. 🎧\n\nBillboard reports that the duo have released a 51-track score tied to Grand Theft Auto VI. It includes new collaborations featuring The Weeknd and Djo, and it's available to stream now. That's plenty of music to explore while we wait to see how it all fits into Leonida.\n\nWhich collab are you playing first?\n\nSource: Billboard\n\n#GTAVI #GTA6 #GrandTheftAuto #RockstarGames #Justice #TheWeeknd #Djo #GTASoundtrack #Leonida #GamingNews",
+      "alt_text": "Graphic with the headline 'Justice Releases 51-Track GTA VI Score With The Weeknd & Djo' in the style of a gaming news post.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
+      "text_message_id": 1445
     }
   },
   "queue": [],
@@ -3979,7 +4054,6 @@
     }
   ],
   "drafts_sent": [
-    1796796549.7457857,
     1796800157.917954,
     1796800169.47114,
     1796807384.5568697,
@@ -4008,12 +4082,12 @@
     1796915348.7640498,
     1796920738.519625,
     1796920792.8850946,
-    1796926153.40507
+    1796926153.40507,
+    1796969340.929621
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996628/Vice_City_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
@@ -4042,6 +4116,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg"
   ]
 }
