@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796981914.1127403,
+  "last_scout": 1796985514.8540149,
   "seen": {
     "a07e39859ff7fd7b": 1795777726.0726109,
     "b7d4cfe7ea01b8c7": 1795777726.0726109,
@@ -2747,7 +2747,15 @@
     "8026928be35ce991": 1796981922.4732478,
     "013d899ec5189071": 1796981922.4732478,
     "4a1e591a30e55f0e": 1796981922.4732478,
-    "438d03f9c1c662c0": 1796981922.4732478
+    "438d03f9c1c662c0": 1796981922.4732478,
+    "a0a2d2e5edc57478": 1796985524.5915384,
+    "db63081a35958193": 1796985524.5915384,
+    "961d00723280178f": 1796985524.5915384,
+    "253b1a204c1aa6ee": 1796985524.5915384,
+    "065d5c808cf97a97": 1796985524.5915384,
+    "0cdf311523f4ae61": 1796985524.5915384,
+    "31c8e3a56b26e86c": 1796985524.5915384,
+    "f397e040ed25800d": 1796985524.5915384
   },
   "drafts": {
     "700bc8f57a": {
@@ -3993,7 +4001,6 @@
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
@@ -4022,6 +4029,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg"
   ]
 }
