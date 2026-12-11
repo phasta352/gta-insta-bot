@@ -2,22 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797017912.7394874,
+  "last_scout": 1797021507.959107,
   "seen": {
-    "d6573ae94510b126": 1795810163.6363862,
-    "5bf1b66c588b5b80": 1795810163.6363862,
-    "e8f45312e04dc3f9": 1795810163.6363862,
-    "be84d4b4ce609cd8": 1795810163.6363862,
-    "e158ba6ebad5543a": 1795810163.6363862,
-    "a30324b8ab7dd5fe": 1795810163.6363862,
-    "8229f9c091967a8e": 1795810163.6363862,
-    "dd346c2e31c0567f": 1795810163.6363862,
-    "3b220a4a6f9d628c": 1795810163.6363862,
-    "ba9555a644eca2a4": 1795810163.6363862,
-    "e40076418dafce8e": 1795810163.6363862,
-    "fa6214f1ab57276d": 1795810163.6363862,
-    "4448bb3296d2918b": 1795810163.6363862,
-    "3247ab874eaea2a4": 1795810163.6363862,
     "9db330819875a342": 1795846156.8840134,
     "5139a76f963d9850": 1795846156.8840134,
     "ca891576efc79df8": 1795846156.8840134,
@@ -2687,7 +2673,16 @@
     "1362ab0b4e47a7e8": 1797017922.322376,
     "c1849441f00a8552": 1797017922.322376,
     "d28cd6b8ab6c21a5": 1797017922.322376,
-    "33c42ce1d0d36eac": 1797017922.322376
+    "33c42ce1d0d36eac": 1797017922.322376,
+    "208a6cf128609ff0": 1797021515.319222,
+    "bb3875550dd9fadd": 1797021515.319222,
+    "4d5747de061b2734": 1797021515.319222,
+    "dc8f9e3ad622d290": 1797021515.319222,
+    "2382d423c22b0280": 1797021515.319222,
+    "b5fae8eaa647ee14": 1797021515.319222,
+    "0a0ee7e454532b9c": 1797021515.319222,
+    "48c4a71236991778": 1797021515.319222,
+    "0a6ebacbf1b35071": 1797021515.319222
   },
   "drafts": {
     "e49bfdbf6a": {
@@ -2860,6 +2855,46 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
       "text_message_id": 1462
+    },
+    "2315d90d7e": {
+      "id": "2315d90d7e",
+      "created": 1797021529.9234114,
+      "headline": "How to Get a DSLR Camera in GTA 6 (Yes, Really)",
+      "url": "https://www.polygon.com/gta-6-dslr-camera-how-to-get-grand-theft-auto/",
+      "source": "Polygon",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797021526/gta-bot/2315d90d7e-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797021526/gta-bot/2315d90d7e-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797021527/gta-bot/2315d90d7e-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797021528/gta-bot/2315d90d7e-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797021528/gta-bot/2315d90d7e-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797021529/gta-bot/2315d90d7e-4.jpg"
+      ],
+      "full_caption": "Want a DSLR in Leonida? You'll have to earn it the chaotic way. 📸\n\nPolygon reports you can get one by shoving a photo-snapping tourist into the water so they drop their camera. It can take a few tries, and there's a catch: the camera can't actually take photos.\n\nWould you use it just for the zoom and scanning, or stick with your phone?\n\nSource: Polygon\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #RockstarGames #GTA6Tips #GTA6Guide #OceanBeach #Grassrivers #GamingNews",
+      "alt_text": "Graphic with the text 'How to Get a DSLR Camera in GTA 6' on a tips and tricks banner.",
+      "score": 7,
+      "reel_url": null,
+      "category": "TIPS & TRICKS",
+      "slides": [
+        {
+          "title": "Step 1: Find a tourist",
+          "text": "Look for tourists taking photos. They're pretty common by the waterside at the Grassrivers Visitor Center and on the docks in southwest Ocean Beach."
+        },
+        {
+          "title": "Step 2: Knock them in the water",
+          "text": "Punching won't work. Sprint at them so they fall into the water, where they may drop their camera. Polygon's writer needed five tourists before it worked."
+        },
+        {
+          "title": "Step 3: Grab the camera",
+          "text": "Once picked up, the DSLR stays in your weapon wheel for good. It shares a slot with your fishing rod, binoculars and flashlight."
+        },
+        {
+          "title": "The catch",
+          "text": "You can zoom and WAiNK scan vehicles and landmarks, but you can't take photos. It also zooms less than the binoculars, so your phone is still the one for snaps."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996670/Leonida_Keys_02.jpg",
+      "text_message_id": 1468
     }
   },
   "queue": [],
@@ -3724,12 +3759,12 @@
     1797007141.3554468,
     1797010734.3357372,
     1797014330.2374325,
-    1797017937.8268728
+    1797017937.8268728,
+    1797021532.009287
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996629/Vice_City_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_12.jpg",
@@ -3758,6 +3793,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996670/Leonida_Keys_02.jpg"
   ]
 }
