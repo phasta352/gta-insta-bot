@@ -2,25 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797003512.7822309,
+  "last_scout": 1797007115.803266,
   "seen": {
-    "9019df67ec0cd293": 1795795730.1434464,
-    "c2c7c6f888a17f30": 1795795730.1434464,
-    "1d62815639762453": 1795795730.1434464,
-    "939cac4387fd121b": 1795795730.1434464,
-    "86f2a4ba877f6a0b": 1795795730.1434464,
-    "5f8c8898882beae5": 1795795730.1434464,
-    "f49393a07e55e186": 1795795730.1434464,
-    "74d9d7dd4c6dda3e": 1795795730.1434464,
-    "a941ad21e767ddff": 1795795730.1434464,
-    "470f94f7f8499c14": 1795795730.1434464,
-    "4b9348b06093ede8": 1795795730.1434464,
-    "fb24e68c53f67c2c": 1795795730.1434464,
-    "2b677b1073f30c76": 1795795730.1434464,
-    "70042f19efba8869": 1795795730.1434464,
-    "4f61ee56ba0a3ead": 1795795730.1434464,
-    "33c8b4233d19e723": 1795795730.1434464,
-    "1fcc37aa846a0df8": 1795795730.1434464,
     "1362ab0b4e47a7e8": 1795799323.6247551,
     "b1eaf6bf23a1410e": 1795799323.6247551,
     "8604e5c5a90cadd8": 1795799323.6247551,
@@ -2721,7 +2704,18 @@
     "766f0697819cf5e8": 1797003521.5856414,
     "eefb5c9538dd1ddf": 1797003521.5856414,
     "24eec95fb6ce0fab": 1797003521.5856414,
-    "0314d2523b0b1c6c": 1797003521.5856414
+    "0314d2523b0b1c6c": 1797003521.5856414,
+    "7304c9f9c990cbbd": 1797007124.8404248,
+    "79652437396671dd": 1797007124.8404248,
+    "c481d7cec8999a78": 1797007124.8404248,
+    "db748451ecfd0d2f": 1797007124.8404248,
+    "f8a4dfffaf4acfab": 1797007124.8404248,
+    "d12675a316bbe07d": 1797007124.8404248,
+    "10af06a792bfd1fb": 1797007124.8404248,
+    "2a70370ec7b7732b": 1797007124.8404248,
+    "c35e5b06f82641d2": 1797007124.8404248,
+    "d9c80799f286ed66": 1797007124.8404248,
+    "b777cfb954fa75bf": 1797007124.8404248
   },
   "drafts": {
     "0506355f98": {
@@ -2896,6 +2890,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
       "text_message_id": 1454
+    },
+    "d89eb6aeb3": {
+      "id": "d89eb6aeb3",
+      "created": 1797007139.5645895,
+      "headline": "350,000+ PS4 Owners Reportedly Upgraded to PS5 for GTA 6",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQamx5OEZmMGdPX0NSRWpxYjNvN294ZGpwb0ZPVmpJSFRfS0syeXp4M0dnWTZzcTJTVm9ORkk5Y2FBWW9TWWZIZVRPTmNGWWU3MG1VdUprSDZ0OC1yNTdlZzloRVFUY3NselQzcXdWT0tlcEQ5MXF3NDdYbkdCR042SGFpY0s3VVktNFR6bVlmQURfbm16SXItOXJiVQ?oc=5",
+      "source": "Unboxholics",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797007139/gta-bot/d89eb6aeb3-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797007139/gta-bot/d89eb6aeb3-0.jpg"
+      ],
+      "full_caption": "GTA 6 is reportedly already moving hardware. 🎮\n\nA headline from Unboxholics claims more than 350,000 PS4 owners made the jump to PS5 specifically to play Grand Theft Auto VI. We don't have details on where that number comes from or how it was measured, so treat it as a claim for now rather than an official figure.\n\nIf it holds up, it shows how much pull Leonida has on console upgrades.\n\nDid GTA 6 push you to upgrade your console, or are you still on the fence?\n\nSource: Unboxholics\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #PS5 #PS4 #PlayStation #RockstarGames #GTAOnline #GamingNews",
+      "alt_text": "News graphic with the headline claiming over 350,000 PS4 owners upgraded to PS5 to play GTA 6, in The Leonida Daily style.",
+      "score": 5,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
+      "text_message_id": 1456
     }
   },
   "queue": [],
@@ -3737,8 +3750,6 @@
     }
   ],
   "drafts_sent": [
-    1796832595.0877516,
-    1796832615.7267954,
     1796836189.0798984,
     1796839770.7861848,
     1796882947.5091329,
@@ -3760,12 +3771,12 @@
     1796978336.6799076,
     1796989133.4321935,
     1796996356.8230307,
-    1797003534.8651776
+    1797003534.8651776,
+    1797007141.3554468
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996699/Boobie_Ike_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_13.jpg",
@@ -3794,6 +3805,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg"
   ]
 }
