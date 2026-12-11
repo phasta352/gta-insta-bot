@@ -2,17 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1796985514.8540149,
+  "last_scout": 1796989110.8995452,
   "seen": {
-    "a07e39859ff7fd7b": 1795777726.0726109,
-    "b7d4cfe7ea01b8c7": 1795777726.0726109,
-    "8db57243e28ccdbb": 1795777726.0726109,
-    "4828c08f80c93f8e": 1795777726.0726109,
-    "79f4b215bfc5184c": 1795777726.0726109,
-    "ec1aa35b35a39fbc": 1795777726.0726109,
-    "07eb700d9eb3bd1d": 1795777726.0726109,
-    "b094a2af3e7e6a38": 1795777726.0726109,
-    "fa0e53b7027dfc75": 1795777726.0726109,
     "29b0d0797f5fa65c": 1795781352.325588,
     "662224b83bc7e867": 1795781352.325588,
     "c1726b515328dac2": 1795781352.325588,
@@ -2755,47 +2746,19 @@
     "065d5c808cf97a97": 1796985524.5915384,
     "0cdf311523f4ae61": 1796985524.5915384,
     "31c8e3a56b26e86c": 1796985524.5915384,
-    "f397e040ed25800d": 1796985524.5915384
+    "f397e040ed25800d": 1796985524.5915384,
+    "bf8c61dd031152f0": 1796989119.0727026,
+    "4cb2da8ac126809e": 1796989119.0727026,
+    "7646c06aac64f67e": 1796989119.0727026,
+    "193fa26ec7c4a877": 1796989119.0727026,
+    "c6f909520cc197f4": 1796989119.0727026,
+    "59ef2a8195b695ab": 1796989119.0727026,
+    "67d5fd4384840238": 1796989119.0727026,
+    "e2227015ec6008a5": 1796989119.0727026,
+    "724dbcaf2cf0866e": 1796989119.0727026,
+    "69323a734cf221eb": 1796989119.0727026
   },
   "drafts": {
-    "700bc8f57a": {
-      "id": "700bc8f57a",
-      "created": 1796900946.2815752,
-      "headline": "A French retirement home has fallen for GTA 6's Jason",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNnJCUjQyVHNTN3d4YzFkdnFqQnV5SFNKa0RjMVJLZXZ5Qzk0Mk5DUERlUEJ1RUpkXzJIaUNkN1BWMmdPdER4anYtS3B1NnhUX1BSWElEMTFDd1VEQXJMc20zNUlON2hfdFFkMTlhel9VeHhJc3RoNHRJdFBqZFBRQ05yWEpHYlVBb1Y2TjNNbWdydExjd1pLQjJTcGZCZWtRaXRBWnZac2VMX0NxaUdad19IcnVTNEtya2sxNGFweVcyTkhwRUhWMFdqbVNScHlGTktKLWRkOGZLS0x5UmdOR2FTVnY?oc=5",
-      "source": "IGN Nordic",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796900945/gta-bot/700bc8f57a-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796900945/gta-bot/700bc8f57a-0.jpg"
-      ],
-      "full_caption": "GTA 6 just found an unlikely fanbase 🏡\n\nAccording to IGN Nordic, a retirement home in France has become a surprise hotspot for GTA 6 fans, and the residents have apparently all fallen for Jason. It's a wholesome reminder of how far the game's appeal reaches beyond the usual crowd.\n\nWe'll share more details as they become available.\n\nWhat's your favourite thing about Jason so far?\n\nSource: IGN Nordic\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #Jason #Leonida #GTAcommunity #Gaming #GamingNews",
-      "alt_text": "News graphic with the headline that a French retirement home has fallen for GTA 6's Jason.",
-      "score": 8,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_25.jpg",
-      "text_message_id": 1394
-    },
-    "9329d28567": {
-      "id": "9329d28567",
-      "created": 1796900956.2956986,
-      "headline": "GTA Online: Double Money and RP on Air Freight Cargo Sales",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOd3RVWGszbmd6QzlfQVFoeWpiclNGMmFqSEpTVVFzVEVScUtxVWhhMS1nNDN6VW4tR1BaSmxMT1FoV0ViOW9TVFp2LTZJT2lma08tQVlJbjgwcUtneEdKY0JzUnEwZDgzX01qVWYtLUoxaXZ1QUZvN2VUUVg5MXNFWlpBa25GMzBoV2hnYnR2YVdEZVkwNW13VkhlcTBTSUxxeWxZdFRDNWR4SEIzb0Z6R0xYcEhNUkp1NWktNEp2T0Z5SU1XR2dtY2VrV2k3bHJCWG1VZ0xOM1NoTGhRY3l1X3NmUQ?oc=5",
-      "source": "IGN India",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796900955/gta-bot/9329d28567-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796900955/gta-bot/9329d28567-0.jpg"
-      ],
-      "full_caption": "Your hangar just became the place to be this week. ✈️\n\nThe latest GTA Online weekly update brings double money and RP on Air Freight Cargo sell missions. There are also discounts on weapons, plus more bonuses in the full rundown.\n\nIf you already run a cargo business, this is a good week to move your stock. Check the in-game newswire for the exact bonuses, discounts and end date.\n\nWill you be flying cargo this week, or shopping for new weapons?\n\nSource: IGN India\n\n#GTAOnline #GTA #GrandTheftAutoOnline #RockstarGames #GTAOnlineWeeklyUpdate #AirFreight #DoubleMoney #GTAV #GamingNews #LeonidaDaily",
-      "alt_text": "News graphic announcing double money and RP on Air Freight Cargo sell missions in the GTA Online weekly update.",
-      "score": 7,
-      "reel_url": null,
-      "category": "GTA ONLINE",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
-      "text_message_id": 1396
-    },
     "f93a5f8e52": {
       "id": "f93a5f8e52",
       "created": 1796904567.5920978,
@@ -3128,6 +3091,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg",
       "text_message_id": 1448
+    },
+    "420d00ec6e": {
+      "id": "420d00ec6e",
+      "created": 1796989131.9222202,
+      "headline": "GTA 6 Sales Reportedly Estimated at 60 Million in 3 Weeks",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmh2QjdfZVRJSmxjREpER25BTEFlQmV5SmUwd2syNW5ya0FqNTJrTURDUFNqVnpJR0NwbVVCaUpNZzJhMTlIODF2RjNMVHlTcWxyY0RHT1RINTJzLVJDVVJNbVFFNjNkYXRlWXNBZURMSzZLeTAyanp3M04tUDRyTnl3aDlWYkpDamhIazNjS0NZTkswa0d1aWZDUkQ5bkRtcDQtSjNKak9CMW1fdmxjLVZORFhQTVE?oc=5",
+      "source": "IGN India",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796989131/gta-bot/420d00ec6e-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796989131/gta-bot/420d00ec6e-0.jpg"
+      ],
+      "full_caption": "60 million copies in just three weeks? That's the estimate making the rounds. 📈\n\nAccording to IGN India, GTA 6 sales are estimated to have reached 60 million copies within its first three weeks. The key word is \"estimated\": this is not an official figure from the publisher. If the number holds up, it would show just how big the Leonida launch has been. We'll update you if an official sales number is announced.\n\nDo you think 60 million is realistic, or will the official figure be even higher?\n\nSource: IGN India\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTANews #GamingNews #VideoGameSales #GTAOnline",
+      "alt_text": "Graphic with the text 'GTA 6 sales estimated at 60 million copies in three weeks' in the style of The Leonida Daily.",
+      "score": 6,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
+      "text_message_id": 1450
     }
   },
   "queue": [],
@@ -3969,8 +3951,6 @@
     }
   ],
   "drafts_sent": [
-    1796814561.3881867,
-    1796814572.0990336,
     1796818159.049143,
     1796821758.52734,
     1796821797.5608282,
@@ -3996,12 +3976,12 @@
     1796920792.8850946,
     1796926153.40507,
     1796969340.929621,
-    1796978336.6799076
+    1796978336.6799076,
+    1796989133.4321935
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996706/Raul_Bautista_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996619/Vice_City_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996673/Jason_Duval_09.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
@@ -4030,6 +4010,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg"
   ]
 }
