@@ -2,12 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797055707.7968602,
+  "last_scout": 1797059309.0852346,
   "seen": {
-    "b70192cfc582f3b5": 1795849714.4079473,
-    "9d2e30abc8571635": 1795849714.4079473,
-    "f64c0196751d6685": 1795849714.4079473,
-    "bad2a44aed12f14f": 1795849714.4079473,
     "c48655761efb0fbb": 1795853327.1911461,
     "96d1191cbc9596f7": 1795853327.1911461,
     "cb7bd0676ea07c38": 1795853327.1911461,
@@ -2671,7 +2667,11 @@
     "d16d44dc783973f3": 1797055716.6977198,
     "a860e647edbd704b": 1797055716.6977198,
     "2aa34626393ecbfc": 1797055716.6977198,
-    "bb9f9cbca96f3b51": 1797055716.6977198
+    "bb9f9cbca96f3b51": 1797055716.6977198,
+    "1449445376b69bf6": 1797059316.4713953,
+    "8a3bcee9d7b100e3": 1797059316.4713953,
+    "2786b3c3570feef3": 1797059316.4713953,
+    "a649b900ebd97df2": 1797059316.4713953
   },
   "drafts": {
     "d82c3a03ca": {
@@ -2884,6 +2884,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
       "text_message_id": 1470
+    },
+    "2192cd72a1": {
+      "id": "2192cd72a1",
+      "created": 1797059326.3414884,
+      "headline": "GTA VI Original Score Is Out Now on All Platforms",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSWp4dm1PLUE0STJILXJFb1Jrc25HNjJCSUE5Q0thTWJfVi05YW1fU2JjRTNfbW1sUTNEZUFHOU14YUVqM2w2aFVNeG1DSnphMlU5bVZyTUtnY25wWmZ2V2F2U1JZZm5TOXlZdTNzVTZ0M2pxNks1MjZFdGxnUEFTMGdvOE1PR2czSXJMTjF0MTh6SlUxQVBuRHF3?oc=5",
+      "source": "Unboxholics",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797059325/gta-bot/2192cd72a1-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797059325/gta-bot/2192cd72a1-0.jpg"
+      ],
+      "full_caption": "The sound of Leonida is ready to play on repeat. 🎧\n\nThe Original Score for Grand Theft Auto VI has been reported as available now on all platforms. If you want to hear the game's music outside the game itself, this is your chance.\n\nWe'll share more details once they're confirmed, so stay tuned.\n\nWill you be queuing this up straight away, or saving it for launch day?\n\nSource: Unboxholics\n\n#GTAVI #GrandTheftAutoVI #GTA6 #RockstarGames #Leonida #ViceCity #GTAVISoundtrack #OriginalScore #GamingNews #VideoGameMusic",
+      "alt_text": "News graphic announcing that the Grand Theft Auto VI Original Score is now available on all platforms.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996697/Jason_Duval_17.jpg",
+      "text_message_id": 1472
     }
   },
   "queue": [],
@@ -3725,7 +3744,6 @@
     }
   ],
   "drafts_sent": [
-    1796886524.0754116,
     1796890139.866678,
     1796900947.763799,
     1796900957.6579537,
@@ -3749,12 +3767,12 @@
     1797014330.2374325,
     1797017937.8268728,
     1797021532.009287,
-    1797055748.8619108
+    1797055748.8619108,
+    1797059327.3900776
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
@@ -3783,6 +3801,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996670/Leonida_Keys_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996697/Jason_Duval_17.jpg"
   ]
 }
