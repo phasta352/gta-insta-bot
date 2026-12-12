@@ -2,16 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797102510.5458305,
+  "last_scout": 1797106107.1774588,
   "seen": {
-    "1f458c016ec5cd7b": 1795896540.4297516,
-    "50c4547cf0b3c859": 1795896540.4297516,
-    "9b8c744f987b8257": 1795896540.4297516,
-    "b6edd0b223ce1526": 1795896540.4297516,
-    "37c10ab0b5cc02a5": 1795896540.4297516,
-    "c983f7a598a17ba0": 1795896540.4297516,
-    "ffa6fee9508faa95": 1795896540.4297516,
-    "378bc08c263d20bd": 1795896540.4297516,
     "ca691e801600008f": 1795932557.975614,
     "03a73eda7bde6aea": 1795932557.975614,
     "9075dbd96e438790": 1795932557.975614,
@@ -2644,28 +2636,18 @@
     "a63a1e12d304c48c": 1797102516.559581,
     "d2c2d27f78e67eee": 1797102516.559581,
     "7e0473c99ac13f81": 1797102516.559581,
-    "510921555b519651": 1797102516.559581
+    "510921555b519651": 1797102516.559581,
+    "20e856f1af893f20": 1797106114.8497074,
+    "7701cb50c8a86b36": 1797106114.8497074,
+    "016b41f49ff06b19": 1797106114.8497074,
+    "cc1dc3f659edddb1": 1797106114.8497074,
+    "9617162c3d9c40bb": 1797106114.8497074,
+    "6dd3580c3e4a6340": 1797106114.8497074,
+    "8fd12e40fecf1d30": 1797106114.8497074,
+    "f15bb26518e549dc": 1797106114.8497074,
+    "bfddb05f7735e4b0": 1797106114.8497074
   },
   "drafts": {
-    "c3be51d8ad": {
-      "id": "c3be51d8ad",
-      "created": 1797017936.7574358,
-      "headline": "Limited-edition GTA 6 DualSense controller lands at Best Buy",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56dG5uaDg4ZXlPV3lJTHZoUWxSXzg1cEk1SGtrdkxfRGo5dUtxNmRjU05sa2gtMGdXcHF4a0ZSQ1lzbDllMFFJYjdia3FjYWlCd29VS01tZXJMVDBOM1dYN1RSTDlHR2xySVg5WGtwTDRlbF9KVV9SYkxXZVhYZw?oc=5",
-      "source": "Mashable",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797017936/gta-bot/c3be51d8ad-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797017936/gta-bot/c3be51d8ad-0.jpg"
-      ],
-      "full_caption": "A GTA 6 themed PS5 controller has shown up at Best Buy. 🎮\n\nAccording to Mashable, a limited-edition GTA 6 DualSense is listed at the retailer as part of its Black Friday sales. The headline doesn't give a price, a release date or the design details, so check Best Buy's listing before you get your hopes up. Limited editions tend to sell out quickly, so keep an eye on stock if you want one.\n\nWould you put a GTA 6 controller on your setup, or do you want to see the game first?\n\nSource: Mashable\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #PS5 #DualSense #BlackFriday #BestBuy #RockstarGames #GamingNews",
-      "alt_text": "Graphic with the headline 'Limited-edition GTA 6 DualSense controller lands at Best Buy' for a Black Friday gaming news post.",
-      "score": 6,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
-      "text_message_id": 1462
-    },
     "2315d90d7e": {
       "id": "2315d90d7e",
       "created": 1797021529.9234114,
@@ -2933,6 +2915,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996750/Jason_and_Lucia_04.jpg",
       "text_message_id": 1492
+    },
+    "d8b89d9e0d": {
+      "id": "d8b89d9e0d",
+      "created": 1797106126.9541793,
+      "headline": "GTA 6 Magazine Locations Guide: Hidden Style Unlocks",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdUlyMFBkTElDWVhRRVZiU2lfRF8wc3U4RjdiVFlHa1UwaV9tNmQwZFhDT0ZyVWNZb1g4TWFFMFEtNlZGa2F4S080Z2kwRjVjNzV2ZTg5ajhvSnI4a010d1BnRG5xaXpmXzZ1Zmo0WlppUC1URzVGbG94NnNrRHAyOWQyaEFVdy1mcWgxdmdBTWlEWk1ZMWJoMUgzM01CaHczeFJUcQ?oc=5",
+      "source": "IGN",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797106126/gta-bot/d8b89d9e0d-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797106126/gta-bot/d8b89d9e0d-0.jpg"
+      ],
+      "full_caption": "Want to stand out in Leonida? 💇 IGN has published a guide to all 45 magazine locations in GTA 6.\n\nAccording to the headline, finding the magazines unlocks hidden hairstyles, makeup and tattoos. That's a good reason to explore every corner of the map and put together a look nobody else has.\n\nWe haven't seen the full guide, so head to IGN for the exact locations.\n\nHave you started hunting magazines yet, and what look are you going for?\n\nSource: IGN\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTA6Guide #GTA6Tips #GamingNews #HiddenSecrets #Collectibles",
+      "alt_text": "Graphic with the headline about the 45 magazine locations in GTA 6 and the hidden hairstyles, makeup and tattoos they unlock.",
+      "score": 8,
+      "reel_url": null,
+      "category": "GUIDE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg",
+      "text_message_id": 1494
     }
   },
   "queue": [],
@@ -3795,12 +3796,12 @@
     1797088139.999726,
     1797091747.2039688,
     1797098930.887616,
-    1797102532.4263217
+    1797102532.4263217,
+    1797106128.2229602
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
@@ -3829,6 +3830,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996744/Jason_and_Lucia_05.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996750/Jason_and_Lucia_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996750/Jason_and_Lucia_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg"
   ]
 }
