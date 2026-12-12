@@ -2,23 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797095317.8515468,
+  "last_scout": 1797098913.14767,
   "seen": {
-    "b17b4fec61174cdd": 1795889318.7264009,
-    "b44fc9353495ff5d": 1795889318.7264009,
-    "088cac63b6ca1597": 1795889318.7264009,
-    "73fcbbf6a3609ebc": 1795889318.7264009,
-    "6bcfc4a17a381b56": 1795889318.7264009,
-    "fee5ed93ef6b1ccc": 1795889318.7264009,
-    "ea5233b582df077e": 1795889318.7264009,
-    "980abf7a3122a1e7": 1795889318.7264009,
-    "df51b3cbe925388c": 1795889318.7264009,
-    "a4703622f42d9e96": 1795889318.7264009,
-    "dba41758ca19a2d6": 1795889318.7264009,
-    "e461f651c69c6485": 1795889318.7264009,
-    "6586a3bf12eeccd0": 1795889318.7264009,
-    "2ae2ce7bb516f7ab": 1795889318.7264009,
-    "82a2ef8f07193141": 1795889318.7264009,
     "384bc5e3e6349f5e": 1795892938.3732295,
     "6fac77988026880d": 1795892938.3732295,
     "8ffcdac846c1c525": 1795892938.3732295,
@@ -2653,28 +2638,26 @@
     "f8217033d837c829": 1797095325.7094738,
     "eac0a870166ed79d": 1797095325.7094738,
     "22d9cd8ea39697f8": 1797095325.7094738,
-    "64c5f367d99f2f17": 1797095325.7094738
+    "64c5f367d99f2f17": 1797095325.7094738,
+    "ae6f4e38738512a4": 1797098920.99976,
+    "7d3b95d63a9d5db6": 1797098920.99976,
+    "c4c1900d7ee750c7": 1797098920.99976,
+    "692e67812a4cfb49": 1797098920.99976,
+    "d5581d28de3014f6": 1797098920.99976,
+    "1d43b4414358cdf8": 1797098920.99976,
+    "80923ce3d1720b05": 1797098920.99976,
+    "8e327d027792f505": 1797098920.99976,
+    "54c4fc60eed40355": 1797098920.99976,
+    "8bfd6d0bd24de21b": 1797098920.99976,
+    "4a66119613b8657a": 1797098920.99976,
+    "3f9efb8cf8b41d6a": 1797098920.99976,
+    "a7f74635c1bac7d4": 1797098920.99976,
+    "03f945da784381da": 1797098920.99976,
+    "3f6b2a025c6cb2c7": 1797098920.99976,
+    "b6ecbdeb82445d19": 1797098920.99976,
+    "50587ac337532a8f": 1797098920.99976
   },
   "drafts": {
-    "e46187b213": {
-      "id": "e46187b213",
-      "created": 1797010732.949774,
-      "headline": "All 17 Street Racer Standout Vehicles: New GTA 6 Guide",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9DTkYtR1ZZMVJEeXdoMllnQ1JpQjZKRmljX1NaS1BoSUgzQUJ0VnNlS1dNaFQ2NV80U1Zzb1NYTFVNYktIR2ktTklPUl9WQTdJNHpMTzd5aTFzQUxMY1hNTUdwY2hBdl9yc2FTRjB1aWhLdmhrQkF1Uw?oc=5",
-      "source": "Rock Paper Shotgun",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797010732/gta-bot/e46187b213-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797010732/gta-bot/e46187b213-0.jpg"
-      ],
-      "full_caption": "Car collectors, this one is for you. 🏎️\n\nRock Paper Shotgun has published a guide on how to get all 17 Street Racer Standout Vehicles in GTA 6. That means 17 cars to track down if you want a complete collection.\n\nIf you're a completionist, the full guide is the place to start before you hunt them down.\n\nHow many Street Racer vehicles have you found so far?\n\nSource: Rock Paper Shotgun\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #LeonidaDaily #GTA6Guide #StreetRacer #GTA6Vehicles #GTA6Cars #GamingNews",
-      "alt_text": "Graphic with the text 'All 17 Street Racer Standout Vehicles: New GTA 6 Guide' in The Leonida Daily style.",
-      "score": 8,
-      "reel_url": null,
-      "category": "GUIDE",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
-      "text_message_id": 1458
-    },
     "782971796e": {
       "id": "782971796e",
       "created": 1797014328.762244,
@@ -2942,6 +2925,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
       "text_message_id": 1488
+    },
+    "95db0a83e7": {
+      "id": "95db0a83e7",
+      "created": 1797098929.809143,
+      "headline": "First GTA VI deal appears on PS5, nearly 15% off",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWjhXTjZwaEJCaWR5RFNyZHNqSk40WXBUaW1hWnJVMHRIamZQdVlPMlo0bXg2ZUs0N3ZNdzhPR25tMWtSd3BmbC1HMUZCeFF1enF0dmpxTGtCV01oQXhKOWNKYzYyTlRWMnBZN25rbmk3OVdsN0RmRFJ2V1daV1o3OEZB?oc=5",
+      "source": "9to5Toys",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797098929/gta-bot/95db0a83e7-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797098929/gta-bot/95db0a83e7-0.jpg"
+      ],
+      "full_caption": "The first discount on Grand Theft Auto VI for PS5 has reportedly landed. 💸\n\nAccording to 9to5Toys, the PS5 version is now nearly 15% off. That makes it the first price cut spotted on the game. The headline is all we have so far, so check the retailer, edition and terms before you buy anything. Deals like this can change quickly.\n\nWill you grab a discount if you see one, or wait for more offers? Tell us below.\n\nSource: 9to5Toys\n\n#GTAVI #GTA6 #GrandTheftAuto #GrandTheftAutoVI #PS5 #PlayStation5 #RockstarGames #GameDeals #VideoGameNews #LeonidaDaily",
+      "alt_text": "Graphic with the headline 'First GTA VI deal appears on PS5, nearly 15% off' on a Leonida-style neon background.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996744/Jason_and_Lucia_05.jpg",
+      "text_message_id": 1490
     }
   },
   "queue": [],
@@ -3803,12 +3805,12 @@
     1797084530.3155372,
     1797084559.1302605,
     1797088139.999726,
-    1797091747.2039688
+    1797091747.2039688,
+    1797098930.887616
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_04.jpg",
@@ -3837,6 +3839,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996744/Jason_and_Lucia_05.jpg"
   ]
 }
