@@ -2,19 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797059309.0852346,
+  "last_scout": 1797062930.2296722,
   "seen": {
-    "c48655761efb0fbb": 1795853327.1911461,
-    "96d1191cbc9596f7": 1795853327.1911461,
-    "cb7bd0676ea07c38": 1795853327.1911461,
-    "308359b8aa74a186": 1795853327.1911461,
-    "9385bdc53616a15b": 1795853327.1911461,
-    "496499a6760dbaf2": 1795853327.1911461,
-    "2cb49c5f67d2d610": 1795853327.1911461,
-    "462a2e1f268cc576": 1795853327.1911461,
-    "084f2877aa93147c": 1795853327.1911461,
-    "a2904bb0515fea5a": 1795853327.1911461,
-    "b843854e43d6ba3b": 1795853327.1911461,
     "5023bb56f3c9ae84": 1795856921.7897873,
     "6d97caa97ff18ed0": 1795856921.7897873,
     "b53459ebaf7ce83c": 1795856921.7897873,
@@ -2671,7 +2660,18 @@
     "1449445376b69bf6": 1797059316.4713953,
     "8a3bcee9d7b100e3": 1797059316.4713953,
     "2786b3c3570feef3": 1797059316.4713953,
-    "a649b900ebd97df2": 1797059316.4713953
+    "a649b900ebd97df2": 1797059316.4713953,
+    "bd88abe21bc31e07": 1797062938.890474,
+    "65803c73d9a6bbb8": 1797062938.890474,
+    "062840abf254feda": 1797062938.890474,
+    "0ff4b28bcffa3193": 1797062938.890474,
+    "6fe8c8cbbe479106": 1797062938.890474,
+    "c952eb52a92240c6": 1797062938.890474,
+    "0c46ec388d4a19c3": 1797062938.890474,
+    "bdb0b649666b2692": 1797062938.890474,
+    "d92340cbd644c523": 1797062938.890474,
+    "617cc1478889a861": 1797062938.890474,
+    "9ecc067cf0e30926": 1797062938.890474
   },
   "drafts": {
     "d82c3a03ca": {
@@ -2903,6 +2903,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996697/Jason_Duval_17.jpg",
       "text_message_id": 1472
+    },
+    "522eba8d60": {
+      "id": "522eba8d60",
+      "created": 1797062962.0633044,
+      "headline": "The Weeknd and Justice Team Up for a GTA VI Single",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQUzh6UWNuUDZ6bHZuTDg1NWJlWGNqeVROQzdMXzJveVNKVkI1Q0t6ai1rOUdzX3RBMi1RXzM5U2lJNzR0RERMVTRiTkVIeUVVRkthMWVKeWl6UHBieTdGQy1vbGp1R3BKVGw1SW9LV0hRTURaR2w3VmJIMkpZcjFhQzNMb1JwVGIyQkwyWE5oRnVHZmpXZm9WdjlBX0lKX3VRX285OVIxOWRSekVSUlFkYndoREpuZ3NvMnZnTUVnVWwtcjk0aXVZdXZzTFdnWE5iclYxWXdoMWFBVWZjZ3ZlQWh2LUU1M2lITUHSAe8BQVVfeXFMTmMxNmNaMkttYm1sRlVxRk5zNDcwV2hQN1lMUlh5VExnU0NNbmRpUFNheUdBd1lUanducFVrRHhaU2dySkdzajlfc19DR2ZJb3ZQajNwQjBUVG9EMi1qWVFCSUlIdVU1b1BjOGs3TU9BbzZqUmNuOFVxOC1uX2ZsYUh6Q0tZNHkxdjI5dUcwSG45UGdkZF9DbUJmT3NuTTFLRmNuX0p2dkppWlFDZjhuY0REdjNiY2EzanRrNEg5cjNGNEFIR1oybXZzZ29RM1dKd2VIOENMS19nWGlmNHNWMU5EMEw4bDlmbGVwZmZveWM?oc=5",
+      "source": "mxdwn Music",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797062961/gta-bot/522eba8d60-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797062961/gta-bot/522eba8d60-0.jpg"
+      ],
+      "full_caption": "New GTA VI music just landed, with The Weeknd and Justice joining forces. 🎶\n\nMusic site mxdwn reports a collaborative single called \"My Only Vice\", tied to Grand Theft Auto VI. The headline points to a release connected to the game, but the full details weren't available to us, so we're not going to guess at release dates, tracklists or how it features in the game.\n\nWe'll share more once Rockstar or the artists confirm the specifics.\n\nAre you excited for a Weeknd x Justice collab? Tell us in the comments!\n\nSource: mxdwn Music\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #TheWeeknd #Justice #MyOnlyVice #GTANews #Leonida #VideoGameMusic",
+      "alt_text": "News graphic announcing The Weeknd and Justice's collaborative single \"My Only Vice\" connected to Grand Theft Auto VI.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg",
+      "text_message_id": 1474
     }
   },
   "queue": [],
@@ -3744,7 +3763,6 @@
     }
   ],
   "drafts_sent": [
-    1796890139.866678,
     1796900947.763799,
     1796900957.6579537,
     1796904571.3520882,
@@ -3768,12 +3786,12 @@
     1797017937.8268728,
     1797021532.009287,
     1797055748.8619108,
-    1797059327.3900776
+    1797059327.3900776,
+    1797062963.3472056
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
@@ -3802,6 +3820,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996670/Leonida_Keys_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996697/Jason_Duval_17.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996697/Jason_Duval_17.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg"
   ]
 }
