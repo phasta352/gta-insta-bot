@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797073710.1865513,
+  "last_scout": 1797077313.034127,
   "seen": {
     "0ed0e19d5e1f7879": 1795867744.8903763,
     "cff44295d8c9c9ae": 1795867744.8903763,
@@ -2677,28 +2677,10 @@
     "6e9de74b84288b23": 1797073718.0241344,
     "350e0a30cc6ac2c9": 1797073718.0241344,
     "91164d00ca49e4de": 1797073718.0241344,
-    "e9e944fbbd4a4a72": 1797073718.0241344
+    "e9e944fbbd4a4a72": 1797073718.0241344,
+    "320101a761e72e6b": 1797077318.8891282
   },
   "drafts": {
-    "420d00ec6e": {
-      "id": "420d00ec6e",
-      "created": 1796989131.9222202,
-      "headline": "GTA 6 Sales Reportedly Estimated at 60 Million in 3 Weeks",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPUmh2QjdfZVRJSmxjREpER25BTEFlQmV5SmUwd2syNW5ya0FqNTJrTURDUFNqVnpJR0NwbVVCaUpNZzJhMTlIODF2RjNMVHlTcWxyY0RHT1RINTJzLVJDVVJNbVFFNjNkYXRlWXNBZURMSzZLeTAyanp3M04tUDRyTnl3aDlWYkpDamhIazNjS0NZTkswa0d1aWZDUkQ5bkRtcDQtSjNKak9CMW1fdmxjLVZORFhQTVE?oc=5",
-      "source": "IGN India",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796989131/gta-bot/420d00ec6e-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796989131/gta-bot/420d00ec6e-0.jpg"
-      ],
-      "full_caption": "60 million copies in just three weeks? That's the estimate making the rounds. 📈\n\nAccording to IGN India, GTA 6 sales are estimated to have reached 60 million copies within its first three weeks. The key word is \"estimated\": this is not an official figure from the publisher. If the number holds up, it would show just how big the Leonida launch has been. We'll update you if an official sales number is announced.\n\nDo you think 60 million is realistic, or will the official figure be even higher?\n\nSource: IGN India\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #ViceCity #GTANews #GamingNews #VideoGameSales #GTAOnline",
-      "alt_text": "Graphic with the text 'GTA 6 sales estimated at 60 million copies in three weeks' in the style of The Leonida Daily.",
-      "score": 6,
-      "reel_url": null,
-      "category": "RECORDS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
-      "text_message_id": 1450
-    },
     "d14021775d": {
       "id": "d14021775d",
       "created": 1796996354.7182233,
@@ -2928,6 +2910,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
       "text_message_id": 1476
+    },
+    "3b30b2ca43": {
+      "id": "3b30b2ca43",
+      "created": 1797077331.073954,
+      "headline": "GTA VI Wins Game of the Year at The Game Awards",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOREtGcWtUbDFwWkZvcXhfN2pRLWVzdmlyLVFUV2lFR0paWGY0ZmJ3YnlnWGV0SVVmRWtkUXFGaEtFZXFpTnhNeVBmYVBMWnJYSE1rZjFQdW02RkdxZEdsSUM2enBxMFhKYVZoS0Q1aWx2MW1lTzVBZzcwbEJoc0p5bzAyUXVOYXpub2JqTFluSUtESThQQ2l5cDRtWVFqOHpyc012SDBVcDJJYjZ2VlZR?oc=5",
+      "source": "fox10tv.com",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797077330/gta-bot/3b30b2ca43-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797077330/gta-bot/3b30b2ca43-0.jpg"
+      ],
+      "full_caption": "Grand Theft Auto VI just took the biggest prize in gaming. 🏆\n\nAccording to Fox 10, GTA VI was named Game of the Year at the 13th edition of The Game Awards. It also picked up 8 awards in total, counting the top honour.\n\nThat's a huge moment for Leonida and for everyone who has followed the game's journey. The full list of categories hasn't been confirmed here, so we'll share more once we have it.\n\nWhat did you think of the win? Did GTA VI deserve Game of the Year? 👇\n\nSource: Fox 10 (fox10tv.com)\n\n#GTA6 #GTAVI #GrandTheftAutoVI #TheGameAwards #GameOfTheYear #RockstarGames #Leonida #GTAOnline #GamingNews #TheLeonidaDaily",
+      "alt_text": "News graphic announcing that Grand Theft Auto VI won Game of the Year and 8 awards at The Game Awards.",
+      "score": 8,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
+      "text_message_id": 1478
     }
   },
   "queue": [],
@@ -3792,12 +3793,12 @@
     1797055748.8619108,
     1797059327.3900776,
     1797062963.3472056,
-    1797073742.1510243
+    1797073742.1510243,
+    1797077332.6376002
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_25.jpg",
@@ -3826,6 +3827,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996697/Jason_Duval_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg"
   ]
 }
