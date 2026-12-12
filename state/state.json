@@ -2,22 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797084511.0490701,
+  "last_scout": 1797088110.0007634,
   "seen": {
-    "39c5b140ab7d5a37": 1795878521.862228,
-    "1ae76fa83b11909e": 1795878521.862228,
-    "d001849472f778bf": 1795878521.862228,
-    "114b903f7c0c5f09": 1795878521.862228,
-    "140d6a6ab1778817": 1795878521.862228,
-    "a1c759b4176a5d05": 1795878521.862228,
-    "bde62419fa48baa8": 1795878521.862228,
-    "159d1efab80e0951": 1795878521.862228,
-    "53fce8b12f1fbe7a": 1795878521.862228,
-    "5a971998e13ca2cb": 1795878521.862228,
-    "b78607143842d28e": 1795878521.862228,
-    "512558c2d7729fde": 1795878521.862228,
-    "38412f6f48c081fc": 1795878521.862228,
-    "9fb0166252bd407b": 1795878521.862228,
     "c2fbe7e43b745e76": 1795882118.971101,
     "fa5d1f2cb2cea34d": 1795882118.971101,
     "d865ab7808ee9a34": 1795882118.971101,
@@ -2671,7 +2657,18 @@
     "c448fcd71f1dab05": 1797084519.5283873,
     "874ea27bd44b04a8": 1797084519.5283873,
     "fd3ce2bb19d713ef": 1797084519.5283873,
-    "57dfc29d3eea0b27": 1797084519.5283873
+    "57dfc29d3eea0b27": 1797084519.5283873,
+    "9d301953ba585eb8": 1797088117.6481764,
+    "0abbd9a562a7b81a": 1797088117.6481764,
+    "7b2f0010d30a2c3f": 1797088117.6481764,
+    "17153af0dba9f32a": 1797088117.6481764,
+    "ca056d160f0cf8a5": 1797088117.6481764,
+    "42b72266e5353830": 1797088117.6481764,
+    "0ac8227a44747ad4": 1797088117.6481764,
+    "1b2c43ca1be34c97": 1797088117.6481764,
+    "f547149361883d2a": 1797088117.6481764,
+    "3f641d76db3a63b0": 1797088117.6481764,
+    "25a97da19aca2ec2": 1797088117.6481764
   },
   "drafts": {
     "46e58a19a2": {
@@ -2960,6 +2957,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_03.jpg",
       "text_message_id": 1484
+    },
+    "3188131be1": {
+      "id": "3188131be1",
+      "created": 1797088138.4667711,
+      "headline": "Fake GTA VI PC installers are spreading malware",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHJiZ0JRSUlzQ1B2SEF4eUNNYmtSX0dlZlZJMGp1N0NmSnl4TmNDbW5KZW4zNXhGZ1g2aEJhd0tyYWhRRmZ3QV84QTJDQVhsRW1acVpqdk5vdjNjUnlEQlJkMVFrakwxY1VZTDdBR0NuMmlnTFpvbWJUQ3BDOE0weW12c1NzUHhBRGl1QjZsMGtyRXFkbm1Cb19ic0RDaVRheVYxYzlRdFJHSXg2OEE?oc=5",
+      "source": "TechRadar",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797088138/gta-bot/3188131be1-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797088138/gta-bot/3188131be1-0.jpg"
+      ],
+      "full_caption": "Heads up, Leonida: that \"GTA VI PC installer\" is not what it claims to be. 🚨\n\nTechRadar reports that fake GTA VI PC installers are being used to distribute infostealers and backdoors. Those are types of malware that can steal your data or give attackers access to your machine.\n\nHype around a big release is a favourite bait for scammers. Be wary of any unofficial download that promises early access to the game, and stick to official sources for news and downloads.\n\nHave you ever come across a suspicious \"free game\" download? Tell us below 👇\n\nSource: TechRadar\n\n#GTAVI #GTA6 #GrandTheftAutoVI #RockstarGames #LeonidaDaily #CyberSecurity #MalwareAlert #ScamAlert #GamingNews #PCGaming",
+      "alt_text": "Warning graphic with a GTA VI-style design announcing that fake GTA VI PC installers are spreading malware.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg",
+      "text_message_id": 1486
     }
   },
   "queue": [],
@@ -3801,7 +3817,6 @@
     }
   ],
   "drafts_sent": [
-    1796915336.9479501,
     1796915348.7640498,
     1796920738.519625,
     1796920792.8850946,
@@ -3823,12 +3838,14 @@
     1797077332.6376002,
     1797080930.9193158,
     1797084530.3155372,
-    1797084559.1302605
+    1797084559.1302605,
+    1797088139.999726
   ],
-  "feed_errors": {},
+  "feed_errors": {
+    "Google News: GTA 6 update OR patch": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=GTA+6+update+OR+patch+when%3A1d&hl=en-US&gl=US&ceid=US:en"
+  },
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
@@ -3857,6 +3874,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg"
   ]
 }
