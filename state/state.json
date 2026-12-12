@@ -2,14 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797070111.6371987,
+  "last_scout": 1797073710.1865513,
   "seen": {
-    "0180d11e01bb97e0": 1795864122.4779127,
-    "ec03d39a920da9cd": 1795864122.4779127,
-    "9fa83bbedabcfaf0": 1795864122.4779127,
-    "d990ebed1672bb91": 1795864122.4779127,
-    "ee44d064697331c8": 1795864122.4779127,
-    "c9b62cfce4727b66": 1795864122.4779127,
     "0ed0e19d5e1f7879": 1795867744.8903763,
     "cff44295d8c9c9ae": 1795867744.8903763,
     "c235063a27f8f1cd": 1795867744.8903763,
@@ -2671,7 +2665,19 @@
     "89fd47b10b7457d0": 1797066524.375658,
     "50407a6d0c109a4e": 1797070118.7491229,
     "aa9d4c7f65a6bcd2": 1797070118.7491229,
-    "b74ec35fa44f6355": 1797070118.7491229
+    "b74ec35fa44f6355": 1797070118.7491229,
+    "13c624c62b3ef5b2": 1797073718.0241344,
+    "03990efbeae8066e": 1797073718.0241344,
+    "c530d7e27a9379c2": 1797073718.0241344,
+    "009e361cbcd685c2": 1797073718.0241344,
+    "004d96312dc3760b": 1797073718.0241344,
+    "40d40f6a74a029dc": 1797073718.0241344,
+    "6a08f8758814fb74": 1797073718.0241344,
+    "1795f8593c63d79e": 1797073718.0241344,
+    "6e9de74b84288b23": 1797073718.0241344,
+    "350e0a30cc6ac2c9": 1797073718.0241344,
+    "91164d00ca49e4de": 1797073718.0241344,
+    "e9e944fbbd4a4a72": 1797073718.0241344
   },
   "drafts": {
     "420d00ec6e": {
@@ -2903,6 +2909,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg",
       "text_message_id": 1474
+    },
+    "b20f62f763": {
+      "id": "b20f62f763",
+      "created": 1797073740.9151611,
+      "headline": "A GTA VI-Style Mini Map Comes to Android Auto",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTVRUUjM5SW51YzViUWRNNlJSQjlZSnJZN0VFMVM4aGk3Zkw3OG1mX2JqQTRESHlZTzBPSGJyVlU5SXlGR19HeWdOcXZZb0Q0RmJ3MVpRczQ5eVpXdG9oLUZjaUhGUkNHVWpmTjVWOU1DMUJrVGc5NzlMS25xZUxoUWdVdHlSQQ?oc=5",
+      "source": "Android Police",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797073740/gta-bot/b20f62f763-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797073740/gta-bot/b20f62f763-0.jpg"
+      ],
+      "full_caption": "Your daily commute just got a Vice City makeover. 🚗\n\nAndroid Police's writer says they added a GTA VI mini map to Android Auto, and that it feels like driving around Vice City. It's a personal tweak to the in-car display, not a feature from Rockstar. The full details of the setup weren't available to us, so check the original article before trying anything yourself.\n\nWould you want a GTA-style mini map on your dashboard, or is that a distraction waiting to happen?\n\nSource: Android Police\n\n#GTAVI #GTA6 #GrandTheftAutoVI #ViceCity #Leonida #RockstarGames #AndroidAuto #GTACommunity #GamingNews #MiniMap",
+      "alt_text": "Graphic with the headline about a GTA VI-style mini map being added to Android Auto, in The Leonida Daily's news style.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
+      "text_message_id": 1476
     }
   },
   "queue": [],
@@ -3768,12 +3793,12 @@
     1797021532.009287,
     1797055748.8619108,
     1797059327.3900776,
-    1797062963.3472056
+    1797062963.3472056,
+    1797073742.1510243
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996709/DreQuan_Priest_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996690/Real_Dimez_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
@@ -3802,6 +3827,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996670/Leonida_Keys_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996735/Jason_and_Lucia_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996697/Jason_Duval_17.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg"
   ]
 }
