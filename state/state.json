@@ -2,16 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797062930.2296722,
+  "last_scout": 1797066517.0994925,
   "seen": {
-    "5023bb56f3c9ae84": 1795856921.7897873,
-    "6d97caa97ff18ed0": 1795856921.7897873,
-    "b53459ebaf7ce83c": 1795856921.7897873,
-    "371eb79e1b8c40f7": 1795856921.7897873,
-    "628d423e2cfdf5bf": 1795856921.7897873,
-    "8876b663a7eb8134": 1795856921.7897873,
-    "6fa5000b8b66c65d": 1795856921.7897873,
-    "b9e6c69f50e9ba34": 1795856921.7897873,
     "0180d11e01bb97e0": 1795864122.4779127,
     "ec03d39a920da9cd": 1795864122.4779127,
     "9fa83bbedabcfaf0": 1795864122.4779127,
@@ -2671,28 +2663,14 @@
     "bdb0b649666b2692": 1797062938.890474,
     "d92340cbd644c523": 1797062938.890474,
     "617cc1478889a861": 1797062938.890474,
-    "9ecc067cf0e30926": 1797062938.890474
+    "9ecc067cf0e30926": 1797062938.890474,
+    "b6a34c8d756fef6b": 1797066524.375658,
+    "8f30e161c11cbf81": 1797066524.375658,
+    "cd6a2c1107a17a21": 1797066524.375658,
+    "414143d59bcca476": 1797066524.375658,
+    "89fd47b10b7457d0": 1797066524.375658
   },
   "drafts": {
-    "d82c3a03ca": {
-      "id": "d82c3a03ca",
-      "created": 1796978335.0603259,
-      "headline": "GTA VI Wins Game of the Year at The Game Awards 2026",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVmI2S0RQME9qUEpDNF93ZEdwTlFDWlpSa1RyTS1TdVlxcU8wQldUX3g5TW1TN0V4TTRrWmR6cnExUXBNMzNjakRCRTBmYU9NM3E4Vjhpc0pMM2R1cjY0NEk3Z19FNkd2MWRydEFFM0EwMFRlTjZGcTVmMUc2WnBsUGpIdDR3ZS1nRGo4cU13ZGJVZw?oc=5",
-      "source": "GamesBeat",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796978334/gta-bot/d82c3a03ca-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796978334/gta-bot/d82c3a03ca-0.jpg"
-      ],
-      "full_caption": "Grand Theft Auto VI has taken home Game of the Year at The Game Awards 2026. 🏆\n\nThat's according to GamesBeat's report. Game of the Year is the show's top honour, so this is a big moment for Leonida and everyone who has followed the game's journey.\n\nWe'll add more details as they're confirmed.\n\nDid GTA VI deserve the top prize? Tell us below.\n\nSource: GamesBeat\n\n#GTAVI #GTA6 #GrandTheftAuto #TheGameAwards #GameOfTheYear #RockstarGames #Leonida #GamingNews #GOTY",
-      "alt_text": "News graphic announcing that Grand Theft Auto VI won Game of the Year at The Game Awards 2026.",
-      "score": 9,
-      "reel_url": null,
-      "category": "RECORDS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg",
-      "text_message_id": 1448
-    },
     "420d00ec6e": {
       "id": "420d00ec6e",
       "created": 1796989131.9222202,
