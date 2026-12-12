@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797077313.034127,
+  "last_scout": 1797080912.7741787,
   "seen": {
     "cd10c0f39fe7bdae": 1795871351.4683263,
     "938e6a63658f8a92": 1795871351.4683263,
@@ -2673,7 +2673,12 @@
     "350e0a30cc6ac2c9": 1797073718.0241344,
     "91164d00ca49e4de": 1797073718.0241344,
     "e9e944fbbd4a4a72": 1797073718.0241344,
-    "320101a761e72e6b": 1797077318.8891282
+    "320101a761e72e6b": 1797077318.8891282,
+    "1e4510976bd9d5fb": 1797080919.4976945,
+    "479de4107f39f2f5": 1797080919.4976945,
+    "b0221927c5592043": 1797080919.4976945,
+    "bce53acea9fd2321": 1797080919.4976945,
+    "673db3e41bf7d6f5": 1797080919.4976945
   },
   "drafts": {
     "d14021775d": {
@@ -2924,6 +2929,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
       "text_message_id": 1478
+    },
+    "a62041c603": {
+      "id": "a62041c603",
+      "created": 1797080929.4515514,
+      "headline": "GTA 6 Sales Estimate Nears 60 Million Copies Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdXU5VzBPSXFhMzk0X0ZNSFVUR1huOHNfNThESkx3U2NEZ3FpV3VadFcyUzdoMUJZMWRLc3Z3MkxwZ01OX3AtSzB2a3dRQ2RHQVVjcnhhRTFuQnZOZUxmUnlYdjhXQnl6MVNFN1FjaEZXMnpIc3BNamVOTXZiU0l6Y2FQUkEwbzRPZERQS0VZSlNBQlBieVZyRTYwemtycm0tTWthN0pqZFYyeUtVNnUwRHVXbjVnWmY1RHJYQVVn?oc=5",
+      "source": "KarloBag.eu",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797080928/gta-bot/a62041c603-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797080928/gta-bot/a62041c603-0.jpg"
+      ],
+      "full_caption": "60 million copies? That's the number being floated for GTA 6 🚨\n\nA report from KarloBag.eu says sales of Grand Theft Auto VI are approaching 60 million copies worldwide. The key word is \"estimate\": this is not an official figure from Rockstar Games or Take-Two. Treat it as a projection until the publisher shares real numbers.\n\nIf the estimate is anywhere close, it shows how huge the demand for a return to Leonida is.\n\nDo you think the real number will be higher or lower than this estimate?\n\nSource: KarloBag.eu\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #TakeTwo #GTAOnline #GamingNews #VideoGameSales #ViceCity",
+      "alt_text": "Graphic with the headline 'GTA 6 Sales Estimate Nears 60 Million Copies Worldwide' marked as a Records story.",
+      "score": 7,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_03.jpg",
+      "text_message_id": 1480
     }
   },
   "queue": [],
@@ -3788,12 +3812,12 @@
     1797059327.3900776,
     1797062963.3472056,
     1797073742.1510243,
-    1797077332.6376002
+    1797077332.6376002,
+    1797080930.9193158
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996745/Jason_and_Lucia_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_25.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
@@ -3822,6 +3846,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996697/Jason_Duval_17.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_03.jpg"
   ]
 }
