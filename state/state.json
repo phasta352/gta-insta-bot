@@ -2,27 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797088110.0007634,
+  "last_scout": 1797091709.4955826,
   "seen": {
-    "c2fbe7e43b745e76": 1795882118.971101,
-    "fa5d1f2cb2cea34d": 1795882118.971101,
-    "d865ab7808ee9a34": 1795882118.971101,
-    "3f0327d2aed1e2e6": 1795882118.971101,
-    "0dc3939929a53b3a": 1795882118.971101,
-    "a87e940652603a1d": 1795882118.971101,
-    "fcc0f45c2899956b": 1795882118.971101,
-    "d0197ea9122a4bc0": 1795882118.971101,
-    "65eee67db5972aa5": 1795882118.971101,
-    "46c6153ca97a06a3": 1795882118.971101,
-    "eb53f49314a25822": 1795882118.971101,
-    "5983a84c53969636": 1795882118.971101,
-    "460aaabc5b5ab0c6": 1795882118.971101,
-    "1413c1e793a8eafc": 1795882118.971101,
-    "e6d846f0ea3caf77": 1795882118.971101,
-    "e04dd0098e73c7fd": 1795882118.971101,
-    "c512f4506a86319f": 1795882118.971101,
-    "41ea2aed9074d198": 1795882118.971101,
-    "0534b50d15d08802": 1795882118.971101,
     "bef2712b77ad4469": 1795885722.3941174,
     "6837737882b0fa02": 1795885722.3941174,
     "95b38c6be2aef71e": 1795885722.3941174,
@@ -2668,28 +2649,20 @@
     "1b2c43ca1be34c97": 1797088117.6481764,
     "f547149361883d2a": 1797088117.6481764,
     "3f641d76db3a63b0": 1797088117.6481764,
-    "25a97da19aca2ec2": 1797088117.6481764
+    "25a97da19aca2ec2": 1797088117.6481764,
+    "332d2156fe3e4262": 1797091717.8675864,
+    "33b1b5f0fe8f994b": 1797091717.8675864,
+    "dc538b60d3faf532": 1797091717.8675864,
+    "d3bdfe992f19195c": 1797091717.8675864,
+    "7f2ceaf71766884d": 1797091717.8675864,
+    "2ccfe9b7432382b1": 1797091717.8675864,
+    "5f838921d7ea3bda": 1797091717.8675864,
+    "4b332e6998cf62c8": 1797091717.8675864,
+    "1d7d1c8e9185bb56": 1797091717.8675864,
+    "224cdb46dd6e7c51": 1797091717.8675864,
+    "868e2ac924071185": 1797091717.8675864
   },
   "drafts": {
-    "46e58a19a2": {
-      "id": "46e58a19a2",
-      "created": 1797003533.536464,
-      "headline": "All 15 Blinged Up Standout Vehicles: Guide Is Live",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBDTmxvc0g1TVc5VDk2VTNudXRRTnlielpqZ3FLT0VLck5aTjhTOE9DMFZZTVZFNDJXa25PMUdMMkpQXzhRWE1rZ0pNY0ptbFp0QjhqeG9WY0E0RWtjSmRUdENKWGJmblFvVUVRakFUVUI1eGc3WUE?oc=5",
-      "source": "Rock Paper Shotgun",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797003533/gta-bot/46e58a19a2-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797003533/gta-bot/46e58a19a2-0.jpg"
-      ],
-      "full_caption": "Vehicle collectors, this one's for you. 🚗\n\nRock Paper Shotgun has published a guide on how to get all 15 Blinged Up Standout Vehicles in GTA 6. If you're hunting for a full set, it's a handy place to start your checklist. We're sending you to the full guide for the details rather than guessing at them here.\n\nHow many of the 15 have you found so far?\n\nSource: Rock Paper Shotgun\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #GTA6Guide #GTA6Vehicles #BlingedUp #StandoutVehicles #RockstarGames #GTA6Tips",
-      "alt_text": "Graphic with the title 'All 15 Blinged Up Standout Vehicles: Guide Is Live' promoting a GTA 6 vehicle collection guide.",
-      "score": 7,
-      "reel_url": null,
-      "category": "GUIDE",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
-      "text_message_id": 1454
-    },
     "d89eb6aeb3": {
       "id": "d89eb6aeb3",
       "created": 1797007139.5645895,
@@ -2976,6 +2949,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg",
       "text_message_id": 1486
+    },
+    "b6f1256ac4": {
+      "id": "b6f1256ac4",
+      "created": 1797091745.2692592,
+      "headline": "GTA 6 Lands on Google's Most Searched Games List",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeld4QjdzYTMzU1lnV2RwclMwazg0cUhxbkQ5bzBHaHppMFpDSXBEQzNHNUh3aU52R3ZpaDlmZGhpbk5mZTZOZ3lLQjVfbDNLVUhOZ1ozNU9wb0Z4T2xYUV8wVHBVR2VBMk42aEhHMkJ3TjMyTGhOdmlqWjNqVTlqUHpGcHFNdkZ6VXNNNEVxd3JRZHAxXzd3Z0xTZkhFamxhVUdfNVJ2YzdBczdqMGd0ZzNPM21SdGhFd25hbA?oc=5",
+      "source": "www.levelup.com",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797091744/gta-bot/b6f1256ac4-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797091744/gta-bot/b6f1256ac4-0.jpg"
+      ],
+      "full_caption": "Leonida is still on everyone's mind. 🌴\n\nAccording to LevelUp, Grand Theft Auto VI is one of the games topping Google's most searched games of 2026. It shares the spotlight with Zelda: Ocarina of Time and Pokémon Pokopia.\n\nThe report doesn't give full rankings or search numbers in what we have, so we can't say who's number one. Still, it shows how much attention GTA 6 is getting.\n\nWhat are you most hyped to see in Leonida? Tell us below 👇\n\nSource: LevelUp\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Leonida #RockstarGames #GTAOnline #GamingNews #Google #MostSearched #VideoGames",
+      "alt_text": "News graphic reading that GTA 6 appears among Google's most searched games of 2026, alongside Zelda: Ocarina of Time and Pokémon Pokopia.",
+      "score": 5,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
+      "text_message_id": 1488
     }
   },
   "queue": [],
@@ -3838,14 +3830,12 @@
     1797080930.9193158,
     1797084530.3155372,
     1797084559.1302605,
-    1797088139.999726
+    1797088139.999726,
+    1797091747.2039688
   ],
-  "feed_errors": {
-    "Google News: GTA 6 update OR patch": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=GTA+6+update+OR+patch+when%3A1d&hl=en-US&gl=US&ceid=US:en"
-  },
+  "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
@@ -3874,6 +3864,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_03.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg"
   ]
 }
