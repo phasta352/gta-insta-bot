@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797098913.14767,
+  "last_scout": 1797102510.5458305,
   "seen": {
     "384bc5e3e6349f5e": 1795892938.3732295,
     "6fac77988026880d": 1795892938.3732295,
@@ -2655,7 +2655,13 @@
     "03f945da784381da": 1797098920.99976,
     "3f6b2a025c6cb2c7": 1797098920.99976,
     "b6ecbdeb82445d19": 1797098920.99976,
-    "50587ac337532a8f": 1797098920.99976
+    "50587ac337532a8f": 1797098920.99976,
+    "b447bc5db15dea93": 1797102516.559581,
+    "d281f64126a113cc": 1797102516.559581,
+    "a63a1e12d304c48c": 1797102516.559581,
+    "d2c2d27f78e67eee": 1797102516.559581,
+    "7e0473c99ac13f81": 1797102516.559581,
+    "510921555b519651": 1797102516.559581
   },
   "drafts": {
     "c3be51d8ad": {
@@ -2925,6 +2931,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996744/Jason_and_Lucia_05.jpg",
       "text_message_id": 1490
+    },
+    "fd569c6d21": {
+      "id": "fd569c6d21",
+      "created": 1797102531.2229667,
+      "headline": "Rockstar's Rob Nelson Couldn't Do It All in GTA 6, Even After 100 Hours",
+      "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQUGZIREJJaHhlbm0yR0lYVTZkTXhxMnBiaG14eTN6cllYVE15ZVZ0V0U2cnJ3QVlzYnEzb3U1V3pMMWFyelp5cUtrYktmV0xDbjh5aFMzRHZ6czlBbEFlOHd6MnZuTTkwOUZWbFczdUhMc2RnbS1ESm5XMTB6OHJwck9tS2lHY01aRWVtN3o4azU4NmUzcVIxcF9ENzZXTVZtMW5lV0lXTzZSU2JDU2UwYVQtMG5iOUpFUTEzYlkwZVJtY1FuNUVFYndQVHlUaXUtWFQyUDhGS3psOG5GRExoUDlBWnFtcVd3M0p3cXV1SU5fQlZJalVSRGRERUVZeFJvRVF6aU1PVndMSUFQcjlpcmkwSUZTalIya2c?oc=5",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797102530/gta-bot/fd569c6d21-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797102530/gta-bot/fd569c6d21-0.jpg"
+      ],
+      "full_caption": "100 hours in, and Rockstar's own boss still wants more time in Leonida. 👀\n\nAccording to GamesRadar+, Rob Nelson says GTA 6 left him \"slightly frustrated\" during playthroughs. Even after roughly 100 hours, he couldn't do everything he wanted.\n\nIt's a fun hint that the game is packed with things to do. We don't have specifics yet on what he meant, so we'll wait for more detail.\n\nWhat's the first thing you want to do when you land in Leonida?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTANews #GTA #Gaming #GamingNews #OpenWorld",
+      "alt_text": "News graphic with the headline that Rockstar's Rob Nelson felt slightly frustrated in GTA 6 playthroughs because he couldn't do everything he wanted in 100 hours.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996750/Jason_and_Lucia_04.jpg",
+      "text_message_id": 1492
     }
   },
   "queue": [],
@@ -3786,12 +3811,12 @@
     1797084559.1302605,
     1797088139.999726,
     1797091747.2039688,
-    1797098930.887616
+    1797098930.887616,
+    1797102532.4263217
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996659/Grassrivers_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_04.jpg",
@@ -3820,6 +3845,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996630/Vice_City_13.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996744/Jason_and_Lucia_05.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996744/Jason_and_Lucia_05.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996750/Jason_and_Lucia_04.jpg"
   ]
 }
