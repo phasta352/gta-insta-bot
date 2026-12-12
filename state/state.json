@@ -2,20 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797080912.7741787,
+  "last_scout": 1797084511.0490701,
   "seen": {
-    "e72c0d1eac94457e": 1795874917.174109,
-    "077533cfd0083a31": 1795874917.174109,
-    "f655f455c6dd749a": 1795874917.174109,
-    "78b6c81221409787": 1795874917.174109,
-    "2b6833bd0332251d": 1795874917.174109,
-    "a9f847edc506f6ec": 1795874917.174109,
-    "c1455ba0e02d927f": 1795874917.174109,
-    "04dc2ea082807916": 1795874917.174109,
-    "36b8a7be4d67a58e": 1795874917.174109,
-    "eda978c94f5bfb8a": 1795874917.174109,
-    "9e7ad61e5d413f6f": 1795874917.174109,
-    "a94eea14052a434f": 1795874917.174109,
     "39c5b140ab7d5a37": 1795878521.862228,
     "1ae76fa83b11909e": 1795878521.862228,
     "d001849472f778bf": 1795878521.862228,
@@ -2673,28 +2661,19 @@
     "479de4107f39f2f5": 1797080919.4976945,
     "b0221927c5592043": 1797080919.4976945,
     "bce53acea9fd2321": 1797080919.4976945,
-    "673db3e41bf7d6f5": 1797080919.4976945
+    "673db3e41bf7d6f5": 1797080919.4976945,
+    "e650b617d37f3499": 1797084519.5283873,
+    "e837d5885fc2256f": 1797084519.5283873,
+    "f57f36179f4ded66": 1797084519.5283873,
+    "3e04be0e7a112935": 1797084519.5283873,
+    "38d5fb526e23e7b7": 1797084519.5283873,
+    "439fd587e9627c59": 1797084519.5283873,
+    "c448fcd71f1dab05": 1797084519.5283873,
+    "874ea27bd44b04a8": 1797084519.5283873,
+    "fd3ce2bb19d713ef": 1797084519.5283873,
+    "57dfc29d3eea0b27": 1797084519.5283873
   },
   "drafts": {
-    "d14021775d": {
-      "id": "d14021775d",
-      "created": 1796996354.7182233,
-      "headline": "The Weeknd and Michael McDonald Play Their GTA 6 Songs Live",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbjNxZjBMMzNXQzNJY1cwOHB3aU9QcmJ5Y2NCNzhBWHZ5OVh1RUZRdVFBN25lNi1WQUNMYlJSNE5GWFZaOXcyS2lLMFhUVVpPMTVvXzRRdHBMTVA5dWdfMVdpSlVSdk5jNEs2ZXYxa1NycXdobGZmV1JzQ0tXbk1PVjJkNFB2Z2dPaEcwUlcwRGZ4Yl8tYXJOQm9HTmJmMVo5aS0ydENGQXBKUU9wUHVkbDQ1U2V6bDFXMExTY2ZhYlRJZjhXRUNIaEtWUzBBZmR3WlhSYTJITUNMM0RwYjM2d0gzZVM1QQ?oc=5",
-      "source": "Stereogum",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796996354/gta-bot/d14021775d-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1796996354/gta-bot/d14021775d-0.jpg"
-      ],
-      "full_caption": "GTA 6 music just took the stage at The Game Awards 🎤\n\nAccording to Stereogum, The Weeknd and Michael McDonald performed their GTA 6 songs at the show. It's a big moment for Leonida fans, since it's a rare public look at how music is being tied to the game.\n\nThe report is a wider music roundup, so we only have the headline details for now. We'll share more once there's something official to add.\n\nWhich artist are you most hyped to hear in Leonida?\n\nSource: Stereogum\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #TheGameAwards #TheWeeknd #MichaelMcDonald #Leonida #GamingNews #VideoGameMusic",
-      "alt_text": "News graphic reading that The Weeknd and Michael McDonald performed their GTA 6 songs at The Game Awards.",
-      "score": 5,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
-      "text_message_id": 1452
-    },
     "46e58a19a2": {
       "id": "46e58a19a2",
       "created": 1797003533.536464,
@@ -2943,6 +2922,44 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_03.jpg",
       "text_message_id": 1480
+    },
+    "7e06befc6b": {
+      "id": "7e06befc6b",
+      "created": 1797084529.049698,
+      "headline": "GTA 6 Crashes Into the Top 10 Best-Sellers of All Time",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY3RGdXlpdi1zaEZvaUI2UTJZcGU0cHlTZTYtR2g1dUdLSjJmX1VXaXJTS2lwZGdlZXI3emZIanNfc2NDQnJFSzNXZFdQS1p6aTJpbi1IN0thWFRTcXc0UXhPcmd1MzBGMlVkUDgtV2xIQnN2V1duQWpEN3N5c2Zrd0lfSEw2SVZDTnNsc0hvcExmdVJsRVJFcmdpQWZLMkJaRi10cHdUVjBnbzVYdlVOQkdZZEhxTGFjWUQtOEUzdkJyeFNEZWkteGRBWW90WjNkd0sxRw?oc=5",
+      "source": "www.levelup.com",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797084528/gta-bot/7e06befc6b-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797084528/gta-bot/7e06befc6b-0.jpg"
+      ],
+      "full_caption": "GTA 6 is already climbing the all-time sales charts. 🏆\n\nAccording to LevelUp, Grand Theft Auto VI has broken into the top 10 best-selling video games ever, and it did so less than a month after launch. That is a very fast climb into the biggest-selling games in history. The report's headline gives no exact sales figures, so we're waiting on the full numbers before saying more.\n\nWhere do you think GTA 6 ends up on that list once the dust settles?\n\nSource: LevelUp\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #TheLeonidaDaily #Leonida #GTANews #VideoGameSales #Gaming",
+      "alt_text": "News graphic reading that GTA 6 has broken into the top 10 best-selling video games of all time less than a month after launch.",
+      "score": 8,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
+      "text_message_id": 1482
+    },
+    "d7130e1d60": {
+      "id": "d7130e1d60",
+      "created": 1797084557.8463805,
+      "headline": "GTA 6 Loses Its All-Time Metacritic Score Record",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdTczQi1LcTFiQWJUMU5WdGZneEIyZGV2MVBYT1liTmxBMTRZcjRzNGpBZXlMUnoxNnpQREdUU19lRkh5NEJPanZUQ2lUWVlGaFRVZW8yYTJodjduWVZ1QlotMlI1UlNLbGNONnJHM3ZqaXpmSGNaTGJOTE82Nm8xaXFvUFR3N19I?oc=5",
+      "source": "Yahoo Tech",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797084557/gta-bot/d7130e1d60-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797084557/gta-bot/d7130e1d60-0.jpg"
+      ],
+      "full_caption": "GTA 6's Metacritic crown has slipped. 👑\n\nYahoo Tech reports that GTA 6 has lost its all-time Metacritic score record because of a single review. The headline doesn't say what the score was or which outlet's review caused the change. We'll share more once the details are clear.\n\nMetacritic scores are averages, so one review can move the number, especially when the score sits right at the top of the chart.\n\nDo you pay attention to Metacritic scores, or do you make up your own mind? Tell us below.\n\nSource: Yahoo Tech\n\n#GTA6 #GrandTheftAutoVI #Metacritic #RockstarGames #Leonida #GTAVI #GamingNews #VideoGames #GTA #GameReviews",
+      "alt_text": "News graphic with the headline 'GTA 6 Loses Its All-Time Metacritic Score Record' in the style of The Leonida Daily.",
+      "score": 6,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_03.jpg",
+      "text_message_id": 1484
     }
   },
   "queue": [],
@@ -3806,13 +3823,13 @@
     1797062963.3472056,
     1797073742.1510243,
     1797077332.6376002,
-    1797080930.9193158
+    1797080930.9193158,
+    1797084530.3155372,
+    1797084559.1302605
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_08.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_25.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996664/Leonida_Keys_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996618/Vice_City_15.jpg",
@@ -3840,6 +3857,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996720/Lucia_Caminos_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996703/Cal_Hampton_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996718/Lucia_Caminos_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996713/Brian_Heder_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996711/DreQuan_Priest_02.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996658/Grassrivers_03.jpg"
   ]
 }
