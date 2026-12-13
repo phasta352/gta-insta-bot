@@ -2,16 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797185318.7126222,
+  "last_scout": 1797188908.3841863,
   "seen": {
-    "15f08a58659b690e": 1795979323.4886322,
-    "afb455d05546085c": 1795979323.4886322,
-    "0dc8d798350f54eb": 1795979323.4886322,
-    "b17c429def827525": 1795979323.4886322,
-    "f2bae8b9bf8b27db": 1795979323.4886322,
-    "27f7e4c7406a85c8": 1795979323.4886322,
-    "591e8e2e827d771f": 1795979323.4886322,
-    "b70b9043cb2ed1bb": 1795979323.4886322,
     "99e6fe93ad912bbe": 1795982916.5800867,
     "98720ff93a721574": 1795982916.5800867,
     "e9b2c5ac1e6ca184": 1795982916.5800867,
@@ -2617,7 +2609,12 @@
     "fca294f39db7d082": 1797185325.1317987,
     "5432b8c19d1599ef": 1797185325.1317987,
     "6d54bb30b88a8b9d": 1797185325.1317987,
-    "22e4d171cef3e230": 1797185325.1317987
+    "22e4d171cef3e230": 1797185325.1317987,
+    "c041b9c8bfde57c4": 1797188914.6677306,
+    "63dbf257edc5b69c": 1797188914.6677306,
+    "3643ac80c89a981e": 1797188914.6677306,
+    "2bc20710769a7840": 1797188914.6677306,
+    "d37e8af939a78af7": 1797188914.6677306
   },
   "drafts": {
     "fd569c6d21": {
@@ -2815,6 +2812,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
       "text_message_id": 1516
+    },
+    "9a27fe7ea6": {
+      "id": "9a27fe7ea6",
+      "created": 1797188949.9204097,
+      "headline": "GTA 6's Gliding Man Mystery: Every Fire Tower and Clue So Far",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-gliding-man-mystery-all-fire-tower-locations-clues-and-shed-code-explained/",
+      "source": "VGC",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797188924/gta-bot/9a27fe7ea6-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797188924/gta-bot/9a27fe7ea6-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797188925/gta-bot/9a27fe7ea6-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797188926/gta-bot/9a27fe7ea6-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797188927/gta-bot/9a27fe7ea6-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797188927/gta-bot/9a27fe7ea6-4.jpg"
+      ],
+      "full_caption": "Four fire towers, a missing ranger and a figure that glides through the air 🔥\n\nPlayers have found a still-unsolved mystery around Mount Kalaga National Park. Three towers hold ranger logbooks, and the fourth, Moreau, is burned out. The trail seems to stop there for now, so fresh eyes could crack it.\n\nWhat do you think is waiting past Moreau?\n\nSource: VGC\n\n#GTA6 #GrandTheftAutoVI #GTAVI #Leonida #RockstarGames #GamingNews #GTA6Mystery #GlidingMan #EasterEggs #GTA6Guide",
+      "alt_text": "Graphic about the GTA 6 Gliding Man mystery, showing the topic of fire lookout towers around Mount Kalaga National Park.",
+      "score": 8,
+      "reel_url": "https://res.cloudinary.com/nnmxf7gb/video/upload/v1797188948/gta-bot/9a27fe7ea6-reel.mp4",
+      "category": "GUIDE",
+      "slides": [
+        {
+          "title": "What is the Gliding Man?",
+          "text": "It's an unexplained figure mentioned in ranger logbooks around Mount Kalaga National Park. The logs also mention missing rangers, strange lights in the sky and odd radio activity."
+        },
+        {
+          "title": "Switchback and Kalaga Towers",
+          "text": "Switchback's logbook follows rangers SF and KB, and KB starts reporting sightings of the figure. Kalaga's log describes smoke and lights over Moreau at around 3am, followed by an evacuation order."
+        },
+        {
+          "title": "Stone Hills Tower and its shed",
+          "text": "A locked shed here holds another logbook with drawings of the Gliding Man and more mentions of Moreau. VGC reports the shed code is 69185."
+        },
+        {
+          "title": "Moreau Tower: the dead end",
+          "text": "Moreau is burned out, but you can climb it. A working radio at the top plays strange noises after 3AM in-game time. Nobody has found the next step yet."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
+      "text_message_id": 1523
     }
   },
   "queue": [],
@@ -3656,7 +3693,6 @@
     }
   ],
   "drafts_sent": [
-    1797014330.2374325,
     1797017937.8268728,
     1797021532.009287,
     1797055748.8619108,
@@ -3676,12 +3712,12 @@
     1797142151.9414003,
     1797167341.3620205,
     1797174544.3183253,
-    1797185345.966981
+    1797185345.966981,
+    1797188953.6905332
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
@@ -3710,6 +3746,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg"
   ]
 }
