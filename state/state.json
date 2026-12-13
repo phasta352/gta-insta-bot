@@ -2,22 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797181731.4209237,
+  "last_scout": 1797185318.7126222,
   "seen": {
-    "40512b2e68d25166": 1795975723.1975546,
-    "4388d321a268c1e6": 1795975723.1975546,
-    "4e0f96af98fac207": 1795975723.1975546,
-    "c0d2c6f64ee66f05": 1795975723.1975546,
-    "efa0bdcd26911b61": 1795975723.1975546,
-    "e134062144a9aa59": 1795975723.1975546,
-    "bd19233beb20e42b": 1795975723.1975546,
-    "129e4ad4a9738f10": 1795975723.1975546,
-    "cd1a0033e1d32c7f": 1795975723.1975546,
-    "1afa45dc1eb2c6f4": 1795975723.1975546,
-    "9e08211585a1f22a": 1795975723.1975546,
-    "4c467c1e35298537": 1795975723.1975546,
-    "b415e30e609ed73f": 1795975723.1975546,
-    "5582b671f5dbf404": 1795975723.1975546,
     "15f08a58659b690e": 1795979323.4886322,
     "afb455d05546085c": 1795979323.4886322,
     "0dc8d798350f54eb": 1795979323.4886322,
@@ -2623,7 +2609,15 @@
     "084569c1c41c9d86": 1797181738.5700748,
     "e00735e6597574bc": 1797181738.5700748,
     "62609983e8a671dd": 1797181738.5700748,
-    "6a2a89218f1966ad": 1797181738.5700748
+    "6a2a89218f1966ad": 1797181738.5700748,
+    "49556586d0a83c9a": 1797185325.1317987,
+    "9f52332ddbf24b07": 1797185325.1317987,
+    "0ec6804a4a40b228": 1797185325.1317987,
+    "7b1e33aa099c96c3": 1797185325.1317987,
+    "fca294f39db7d082": 1797185325.1317987,
+    "5432b8c19d1599ef": 1797185325.1317987,
+    "6d54bb30b88a8b9d": 1797185325.1317987,
+    "22e4d171cef3e230": 1797185325.1317987
   },
   "drafts": {
     "95db0a83e7": {
@@ -2800,6 +2794,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
       "text_message_id": 1510
+    },
+    "8f22070b71": {
+      "id": "8f22070b71",
+      "created": 1797185344.483442,
+      "headline": "GTA 6's Album Hits No. 1 on Billboard, and the Score Deserves Love Too",
+      "url": "https://www.pcgamer.com/games/gta-6s-star-studded-album-has-topped-the-charts-but-its-original-score-is-just-as-deserving-of-praise/",
+      "source": "PC Gamer",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797185340/gta-bot/8f22070b71-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797185340/gta-bot/8f22070b71-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797185341/gta-bot/8f22070b71-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797185342/gta-bot/8f22070b71-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797185343/gta-bot/8f22070b71-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797185343/gta-bot/8f22070b71-4.jpg"
+      ],
+      "full_caption": "Leonida is climbing the charts 🎶 Grand Theft Auto 6: The Album is the first videogame soundtrack ever to top the US Billboard chart, and it has held No. 1 for two weeks, per PC Gamer. Meanwhile, the separate Original Score by French duo Justice is now on streaming and for sale. PC Gamer's writer calls it one of the year's most impressive soundtracks. Which do you play more: the radio or the score? 🎧\n\nSource: PC Gamer\n\n#GTA6 #GrandTheftAuto6 #GTAVI #Leonida #Rockstar #RockstarGames #Billboard #GamingNews #VideoGameMusic #Justice",
+      "alt_text": "Graphic announcing that the Grand Theft Auto 6 album has reached number one on the US Billboard chart, with a nod to Justice's original score.",
+      "score": 6,
+      "reel_url": null,
+      "category": "RECORDS",
+      "slides": [
+        {
+          "title": "A first for game soundtracks",
+          "text": "Grand Theft Auto 6: The Album is the first videogame soundtrack to top the US Billboard chart. PC Gamer says it has been No. 1 for two weeks, ending Olivia Rodrigo's five-week run."
+        },
+        {
+          "title": "A who's-who of artists",
+          "text": "The two-disc album features Travis Scott, Dua Lipa, Don Toliver, Cardi B, Zara Larsson and Lana Del Rey. Some contributed new tracks, and others dug up old demos."
+        },
+        {
+          "title": "The budget report",
+          "text": "The Ankler reportedly put Rockstar's spend at around $16 million for both the original songs and the hundreds of licensed tracks. That is a report, not an official figure."
+        },
+        {
+          "title": "Meet the Original Score",
+          "text": "French duo Justice made the score, and per GQ, Rockstar didn't want it to sound like typical game music. It's on streaming and for sale, and PC Gamer calls it one of the year's most impressive soundtracks."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
+      "text_message_id": 1516
     }
   },
   "queue": [],
@@ -3641,7 +3675,6 @@
     }
   ],
   "drafts_sent": [
-    1797010734.3357372,
     1797014330.2374325,
     1797017937.8268728,
     1797021532.009287,
@@ -3661,12 +3694,12 @@
     1797142141.2013075,
     1797142151.9414003,
     1797167341.3620205,
-    1797174544.3183253
+    1797174544.3183253,
+    1797185345.966981
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg",
@@ -3695,6 +3728,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_20.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg"
   ]
 }
