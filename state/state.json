@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797163719.8313055,
+  "last_scout": 1797167306.7661197,
   "seen": {
     "4bf37e3da47cbfb2": 1795957802.6346147,
     "03d0aaa3078a4ec1": 1795957802.6346147,
@@ -2631,7 +2631,17 @@
     "707623254f3f963e": 1797163729.4759445,
     "3cf73da974142990": 1797163729.4759445,
     "b0778b1042ad3fb3": 1797163729.4759445,
-    "d5a624185766792e": 1797163729.4759445
+    "d5a624185766792e": 1797163729.4759445,
+    "1654a25fd1c1562a": 1797167315.0493598,
+    "ae72a9b3eea050c4": 1797167315.0493598,
+    "484481841e3f5ec5": 1797167315.0493598,
+    "a01424209b52ffa6": 1797167315.0493598,
+    "bca39b4f0ec324bd": 1797167315.0493598,
+    "d31193bd4f103653": 1797167315.0493598,
+    "7530c92cb49f210f": 1797167315.0493598,
+    "6879d7bccf99f570": 1797167315.0493598,
+    "072d60ae4032c412": 1797167315.0493598,
+    "9c3e1ff5616f135a": 1797167315.0493598
   },
   "drafts": {
     "a62041c603": {
@@ -2823,6 +2833,46 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
       "text_message_id": 1498
+    },
+    "d6881def13": {
+      "id": "d6881def13",
+      "created": 1797167339.6895874,
+      "headline": "Rockstar is \"lifting the floor\" for every NPC in GTA 6",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167336/gta-bot/d6881def13-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167336/gta-bot/d6881def13-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167337/gta-bot/d6881def13-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167337/gta-bot/d6881def13-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167338/gta-bot/d6881def13-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167339/gta-bot/d6881def13-4.jpg"
+      ],
+      "full_caption": "Rockstar is raising the bar for every pedestrian in GTA 6. 🚶\n\nStudio head Rob Nelson says Red Dead Redemption 2's random encounters felt almost jarring next to ordinary NPCs. The fix is to simplify some elaborate encounter animations and upgrade NPC behaviours and animations across the open world, so everything feels consistent.\n\nWould you rather notice wild set-pieces or a believable crowd?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #RockstarNorth #LeonidaDaily #RedDeadRedemption2 #GTA #OpenWorld #GamingNews",
+      "alt_text": "News graphic with the headline about Rockstar raising the quality of every NPC in GTA 6, tagged NEWS.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "The Red Dead 2 problem",
+          "text": "Rockstar noticed that RDR2's random events looked more polished than the general NPC systems. Studio head Rob Nelson says that gap felt jarring."
+        },
+        {
+          "title": "Mo-cap vs. everyday NPCs",
+          "text": "Encounters like two drunks brawling outside a bar were often fully motion-captured. Next to simpler pedestrians with basic behaviours, they stood out."
+        },
+        {
+          "title": "A two-part fix",
+          "text": "Rockstar pulls back on some of the intricate encounter animation. It also raises the quality of NPC behaviours and animations across GTA 6's open world."
+        },
+        {
+          "title": "\"Lifting the floor\"",
+          "text": "That's the team's phrase for it: everything has to rise to a certain level. Nelson says it's a big challenge and takes a long time to get the systems feeling consistent."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
+      "text_message_id": 1504
     }
   },
   "queue": [],
@@ -3685,12 +3735,12 @@
     1797102532.4263217,
     1797106128.2229602,
     1797142141.2013075,
-    1797142151.9414003
+    1797142151.9414003,
+    1797167341.3620205
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
@@ -3719,6 +3769,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996750/Jason_and_Lucia_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_20.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg"
   ]
 }
