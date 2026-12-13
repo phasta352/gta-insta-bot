@@ -2,18 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797170908.7736478,
+  "last_scout": 1797174521.3508792,
   "seen": {
-    "0e92637c4f31a4bd": 1795964924.8985295,
-    "b15ff202cff2c352": 1795964924.8985295,
-    "0db4307389773f44": 1795964924.8985295,
-    "0029cee5c28454ca": 1795964924.8985295,
-    "968e5c4eafaedb31": 1795964924.8985295,
-    "62f8b81153eaefdb": 1795964924.8985295,
-    "e094bf9da04abbfe": 1795964924.8985295,
-    "bc065280387430c4": 1795964924.8985295,
-    "23c3e18c8f48637b": 1795964924.8985295,
-    "56df75eb0cd76bf7": 1795964924.8985295,
     "1bca9db812fe736e": 1795968537.8106906,
     "ad53ff6adbdfdaf8": 1795968537.8106906,
     "39b406f6fad6bbe2": 1795968537.8106906,
@@ -2627,7 +2617,12 @@
     "bcc11c1b0b9890ce": 1797170915.443098,
     "5126e78f4152ba0b": 1797170915.443098,
     "f5f6d58e821cc918": 1797170915.443098,
-    "cbbaa16d341eb608": 1797170915.443098
+    "cbbaa16d341eb608": 1797170915.443098,
+    "b2aa86161f88a85e": 1797174527.744655,
+    "73887222451754d1": 1797174527.744655,
+    "4db3c509320017c6": 1797174527.744655,
+    "d82a64133d56edf0": 1797174527.744655,
+    "d436594efd1d3c21": 1797174527.744655
   },
   "drafts": {
     "3188131be1": {
@@ -2802,6 +2797,46 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
       "text_message_id": 1504
+    },
+    "5bd47b9066": {
+      "id": "5bd47b9066",
+      "created": 1797174542.47174,
+      "headline": "Rockstar boss: GTA 6's love story is a 'rebellious act'",
+      "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6s-earnest-love-story-is-actually-very-grand-theft-auto-rockstar-boss-says-because-its-a-rebellious-act-in-a-world-so-polarized-and-so-angry/",
+      "source": "GamesRadar+",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797174539/gta-bot/5bd47b9066-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797174539/gta-bot/5bd47b9066-0.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797174540/gta-bot/5bd47b9066-1.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797174540/gta-bot/5bd47b9066-2.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797174541/gta-bot/5bd47b9066-3.jpg",
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797174542/gta-bot/5bd47b9066-4.jpg"
+      ],
+      "full_caption": "Rockstar thinks a sincere romance is the most GTA move possible. 💘\n\nRob Nelson, head of Rockstar North, told GamesRadar+ that putting an earnest love story at the heart of GTA 6 feels rebellious in a world that is so polarised and angry. In his words, that makes it \"very Grand Theft Auto.\" He also stressed that the game's systems and its narrative are meant to work together, including how money is tuned.\n\nSatire meets sincerity. Does that work for you?\n\nSource: GamesRadar+\n\n#GTA6 #GrandTheftAuto6 #GTAVI #RockstarGames #RockstarNorth #Leonida #GTA #GamingNews #OpenWorld #RobNelson",
+      "alt_text": "News graphic with the headline about Rockstar North's studio head describing GTA 6's earnest love story as a rebellious act.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [
+        {
+          "title": "A sincere take on GTA",
+          "text": "Rockstar North studio head Rob Nelson says the intimate love story at the core of GTA 6 is \"actually very Grand Theft Auto\", even though the series is known for biting satire."
+        },
+        {
+          "title": "Why it's 'rebellious'",
+          "text": "Nelson asked how you satirise a world that has gone beyond satire, one that is polarised and angry. An earnest romance at the centre felt, in his words, like a rebellious act."
+        },
+        {
+          "title": "Systems serve the story",
+          "text": "He hopes players see how the systems support the narrative. Money was tuned so missions don't pay too much, pushing players to use the open world to earn."
+        },
+        {
+          "title": "Emotion in a GTA",
+          "text": "Nelson says the team played with selfishness versus selflessness, aiming for emotional resonance the series hasn't really had before. He says the characters made him care more than he expected."
+        }
+      ],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
+      "text_message_id": 1510
     }
   },
   "queue": [],
@@ -3664,12 +3699,12 @@
     1797106128.2229602,
     1797142141.2013075,
     1797142151.9414003,
-    1797167341.3620205
+    1797167341.3620205,
+    1797174544.3183253
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996652/Vice_City_19.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
@@ -3698,6 +3733,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_20.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg"
   ]
 }
