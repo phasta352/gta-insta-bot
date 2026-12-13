@@ -2,7 +2,7 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797106107.1774588,
+  "last_scout": 1797142112.9202635,
   "seen": {
     "ca691e801600008f": 1795932557.975614,
     "03a73eda7bde6aea": 1795932557.975614,
@@ -2645,7 +2645,40 @@
     "6dd3580c3e4a6340": 1797106114.8497074,
     "8fd12e40fecf1d30": 1797106114.8497074,
     "f15bb26518e549dc": 1797106114.8497074,
-    "bfddb05f7735e4b0": 1797106114.8497074
+    "bfddb05f7735e4b0": 1797106114.8497074,
+    "01a19ec40bbc43f1": 1797142124.256611,
+    "5b098ed9c92713b1": 1797142124.256611,
+    "5a8ddfd3eae641bf": 1797142124.256611,
+    "b47fce7366f67cd4": 1797142124.256611,
+    "5ce76b6c8cb1fd71": 1797142124.256611,
+    "8fd63b6c9bac88e6": 1797142124.256611,
+    "f4a389feb0785b40": 1797142124.256611,
+    "8f0264f539cca3ed": 1797142124.256611,
+    "588d949e30634575": 1797142124.256611,
+    "cb76a9dcbd4f0819": 1797142124.256611,
+    "486970b704385b4a": 1797142124.256611,
+    "83320a7c167d569b": 1797142124.256611,
+    "479c43695d81f3a1": 1797142124.256611,
+    "1c37fa4ab5315ee7": 1797142124.256611,
+    "18a731004c4c78c1": 1797142124.256611,
+    "ebb9e05a63408633": 1797142124.256611,
+    "e122c9b7ef3b56c8": 1797142124.256611,
+    "8b35d1d6ae39897f": 1797142124.256611,
+    "d06a91029db9255a": 1797142124.256611,
+    "2faefd3f61a05dbe": 1797142124.256611,
+    "0e99e3fd53aa0a14": 1797142124.256611,
+    "85af2742f555d400": 1797142124.256611,
+    "0df1df2d9fa06f72": 1797142124.256611,
+    "9713b733f57a348a": 1797142124.256611,
+    "633b593670c568ed": 1797142124.256611,
+    "0f3fc2e8dfab1f94": 1797142124.256611,
+    "ffaef703886292cb": 1797142124.256611,
+    "b3338a144a022d7b": 1797142124.256611,
+    "7dd81849733bce51": 1797142124.256611,
+    "01278a82d0fc6565": 1797142124.256611,
+    "6227fb53f99dd354": 1797142124.256611,
+    "ad38ba9d8c2c79cf": 1797142124.256611,
+    "b00c3339e9f470bd": 1797142124.256611
   },
   "drafts": {
     "881068a81d": {
@@ -2894,6 +2927,44 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg",
       "text_message_id": 1494
+    },
+    "fd90d6666f": {
+      "id": "fd90d6666f",
+      "created": 1797142139.6299274,
+      "headline": "GTA 6 Online Reportedly Still Months Away",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVWlXMncwa3JVZl9ILXZydXg5SmxjTFpCNFd2Z3RaQmxYaVZVTGFXSXIySVJuNklHRk5uRlkzOE9CXy10S0dzZV96RklJUm5jYk5zSFVlY2JlVndYb1BtWWF2eXdRYUg1ekNva0pHWkhlaHE0RnB0S19RNktyTUNzQ0thUlVUOW90UnVMbUVWYmp0QQ?oc=5",
+      "source": "shattered.io",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797142139/gta-bot/fd90d6666f-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797142139/gta-bot/fd90d6666f-0.jpg"
+      ],
+      "full_caption": "A new report says GTA 6 Online could be a long wait. 🕐\n\nAccording to shattered.io, the online side of the game may be 6+ months away, with expansions reportedly coming first. The headline frames this as a possibility, not a certainty. Rockstar hasn't confirmed any of it in the material we have, so treat it as speculation for now.\n\nWould you be happy to wait if it meant a more polished online experience? Tell us below.\n\nSource: shattered.io\n\n#GTA6 #GTAVI #GTAOnline #RockstarGames #Leonida #ViceCity #GTANews #GTA6Online #Gaming #GamingNews",
+      "alt_text": "News graphic with the headline 'GTA 6 Online Reportedly Still Months Away' for The Leonida Daily.",
+      "score": 7,
+      "reel_url": null,
+      "category": "GTA ONLINE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_20.jpg",
+      "text_message_id": 1496
+    },
+    "f20fc19c6e": {
+      "id": "f20fc19c6e",
+      "created": 1797142150.308906,
+      "headline": "Iraq Reportedly Bans GTA 6 Over 'Public Morals' Concerns",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVDBoTklRYVQwd2oxcjUwa213UEt4VVYyYTd3V3pTNDdqS256bFRSOFRWWUI1SDBYSF8wcm5Vd293S1lMM2s0dmxyTlAweHpQX2ZtVEtVYVhIMHY1M2lYQnRPX1lxZ0lGQmhJSUVybEdjRjJFcDYzM2p4SkJaVklxbEwzWQ?oc=5",
+      "source": "Yahoo",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797142149/gta-bot/f20fc19c6e-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797142149/gta-bot/f20fc19c6e-0.jpg"
+      ],
+      "full_caption": "Iraq has reportedly banned GTA 6, and sellers could face hefty fines. 🚫\n\nAccording to Yahoo's headline, the ban cites 'public morals', and anyone selling the game could be hit with fines of nearly $20,000. The full details haven't been confirmed, so we don't yet know how the ban will be enforced or what it means for players in the country.\n\nWe'll keep an eye on this one and update you when more is confirmed. Do you think bans like this actually stop players from getting a game? 👇\n\nSource: Yahoo\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #Leonida #GTANews #GamingNews #VideoGameBan #Iraq #Gaming",
+      "alt_text": "News graphic reading that Iraq has reportedly banned GTA 6 over public morals concerns, with fines for sellers.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg",
+      "text_message_id": 1498
     }
   },
   "queue": [],
@@ -3735,7 +3806,6 @@
     }
   ],
   "drafts_sent": [
-    1796969340.929621,
     1796978336.6799076,
     1796989133.4321935,
     1796996356.8230307,
@@ -3757,13 +3827,13 @@
     1797091747.2039688,
     1797098930.887616,
     1797102532.4263217,
-    1797106128.2229602
+    1797106128.2229602,
+    1797142141.2013075,
+    1797142151.9414003
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996662/Leonida_Keys_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996606/Port_Gellhorn_04.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996610/Port_Gellhorn_02.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996725/Lucia_Caminos_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996687/Jason_Duval_16.jpg",
@@ -3791,6 +3861,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996685/Jason_Duval_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996744/Jason_and_Lucia_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996750/Jason_and_Lucia_04.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996740/Jason_and_Lucia_06.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996752/Jason_and_Lucia_20.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996643/Vice_City_18.jpg"
   ]
 }
