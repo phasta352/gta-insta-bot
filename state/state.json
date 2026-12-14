@@ -2,33 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797266350.443628,
+  "last_scout": 1797269914.6258595,
   "seen": {
-    "cd1b3d68570adb87": 1796058532.8469214,
-    "4e7f88a1f28f9d26": 1796058532.8469214,
-    "9d4ab16c52b56d94": 1796058532.8469214,
-    "e356a10c105350ad": 1796058532.8469214,
-    "bb44d4e3897ede80": 1796058532.8469214,
-    "46048e616539af12": 1796058532.8469214,
-    "03d223be13355549": 1796058532.8469214,
-    "4f4715b55f42de23": 1796058532.8469214,
-    "df34d49291c0c26f": 1796058532.8469214,
-    "7f5984347899945b": 1796058532.8469214,
-    "6841617d16f62770": 1796058532.8469214,
-    "f91bf2166078f1f0": 1796058532.8469214,
-    "9207bdf28b0c16b1": 1796058532.8469214,
-    "e6302119e43f4bd6": 1796058532.8469214,
-    "e125bd82a6c1f587": 1796058532.8469214,
-    "26c11977e87bc649": 1796058532.8469214,
-    "e60e300b8029ce39": 1796058532.8469214,
-    "e2b0d474e829f5a4": 1796058532.8469214,
-    "ee0ca4a62b8e4a20": 1796058532.8469214,
-    "d6962a8259ba1641": 1796058532.8469214,
-    "d162db1fb8989b57": 1796058532.8469214,
-    "22cadfb133bc1bf5": 1796058532.8469214,
-    "23c6457cd6695f1c": 1796058532.8469214,
-    "dc8de7df4ccf8384": 1796058532.8469214,
-    "0127a101bdda2123": 1796058532.8469214,
     "03c5d81b24737220": 1796105320.6124408,
     "a7de8b1693b54913": 1796105320.6124408,
     "45b2ea77377bbe7b": 1796105320.6124408,
@@ -2507,7 +2482,16 @@
     "e15874a245885693": 1797266360.2179344,
     "d4f807e2eec8c1e7": 1797266360.2179344,
     "fa94446a43504763": 1797266360.2179344,
-    "75975ef5c1a41696": 1797266360.2179344
+    "75975ef5c1a41696": 1797266360.2179344,
+    "8e6f0ef56ad4a9f7": 1797269924.1120462,
+    "616c9952dd555900": 1797269924.1120462,
+    "12db3625f25b4de1": 1797269924.1120462,
+    "ae70d9f2f6f50e8e": 1797269924.1120462,
+    "d2c422a085f9675d": 1797269924.1120462,
+    "9530ca8889befb9b": 1797269924.1120462,
+    "8e230bf6287dfd89": 1797269924.1120462,
+    "d634c69c33b7135c": 1797269924.1120462,
+    "16092613eb0a7740": 1797269924.1120462
   },
   "drafts": {
     "8f22070b71": {
@@ -2684,6 +2668,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996655/Grassrivers_05.jpg",
       "text_message_id": 1533
+    },
+    "b3d8edb572": {
+      "id": "b3d8edb572",
+      "created": 1797269953.698548,
+      "headline": "Rockstar Boss Calls GTA 6 Romance a 'Rebellious Act'",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeHlObUdKZW9tMDlUT0FDanhwbE9qODhjUXJkVnlBdmJFU0Z4TlFBbEFubDg2ckNyNFlUNFVVQWg5dXRYdEItNWc1X3FjTTdlTWNFeHE3ODg5TFVvWS1ucGpWMkpVVFQ1WGtYZWVQSFdmNXJTQVVvVTZoeWRZSFNBYUhDbDNabkVZc1paYkg0VHlZY2RMLURUNzVsQ3FyeWhQbWk2WXNyTmNLZw?oc=5",
+      "source": "Men's Journal",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797269953/gta-bot/b3d8edb572-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797269953/gta-bot/b3d8edb572-0.jpg"
+      ],
+      "full_caption": "Romance in Leonida is getting a thoughtful spin. 💘\n\nAccording to Men's Journal, a Rockstar boss has described the romance in GTA 6 as a \"rebellious act\". The same report frames it as part of a more grounded story. We only have the headline so far, so there are no details on how this plays out in the game. It's still a hint at the tone Rockstar is going for.\n\nDoes a more grounded story sound like what you want from GTA 6?\n\nSource: Men's Journal\n\n#GTA6 #GTAVI #RockstarGames #Leonida #GrandTheftAutoVI #GTA #GTANews #ViceCity #Gaming #GamingNews",
+      "alt_text": "News graphic with the headline 'Rockstar Boss Calls GTA 6 Romance a Rebellious Act' in the style of The Leonida Daily.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996708/Raul_Bautista_02.jpg",
+      "text_message_id": 1535
     }
   },
   "queue": [],
@@ -3538,12 +3541,12 @@
     1797239331.4868956,
     1797239350.7729723,
     1797248341.060151,
-    1797255601.2192101
+    1797255601.2192101,
+    1797269955.1802776
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996678/Jason_Duval_04.jpg",
@@ -3572,6 +3575,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996743/Jason_and_Lucia_13.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996655/Grassrivers_05.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996655/Grassrivers_05.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996708/Raul_Bautista_02.jpg"
   ]
 }
