@@ -2,29 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797242939.6643171,
+  "last_scout": 1797248314.8438942,
   "seen": {
-    "970294f53099fed7": 1796036920.3010635,
-    "1a432264ea2c2543": 1796036920.3010635,
-    "633db76b436be9d1": 1796036920.3010635,
-    "ad0a53d5c479caad": 1796036920.3010635,
-    "68db5ec1f926ce50": 1796036920.3010635,
-    "136005fc28cb1dba": 1796036920.3010635,
-    "f4e821471919ebbf": 1796036920.3010635,
-    "19a64f0e04ec550f": 1796036920.3010635,
-    "e28b734e927cd84e": 1796036920.3010635,
-    "2b7b40f667b6824d": 1796036920.3010635,
-    "dd23324109e5396f": 1796036920.3010635,
-    "e8f5218b50c28d34": 1796036920.3010635,
-    "e5727b958b5027ac": 1796036920.3010635,
-    "382a401543eda522": 1796036920.3010635,
-    "7a869407a71a7129": 1796036920.3010635,
-    "a53a7e8dbcd54ae1": 1796036920.3010635,
-    "22c3f5a606e8d6b5": 1796036920.3010635,
-    "e04b494f7f624565": 1796036920.3010635,
-    "258c97ffa7e844a6": 1796036920.3010635,
-    "57ea5c1a2035d490": 1796036920.3010635,
-    "c6b14743fdb1f76d": 1796036920.3010635,
     "7495808f0cd5a120": 1796040537.9267929,
     "d8ecd73fd7cb849e": 1796040537.9267929,
     "1d235814a2442afb": 1796040537.9267929,
@@ -2584,7 +2563,20 @@
     "d99b5056a1d7a357": 1797242947.580752,
     "a929a38034f34ac0": 1797242947.580752,
     "f99a10c534005334": 1797242947.580752,
-    "f0b71acde3bb5612": 1797242947.580752
+    "f0b71acde3bb5612": 1797242947.580752,
+    "cd87cf90c95c5539": 1797248324.3599467,
+    "31da969a14431d28": 1797248324.3599467,
+    "4af5627c3df77d81": 1797248324.3599467,
+    "e852f2e65202c5ed": 1797248324.3599467,
+    "fab4b51b7d063748": 1797248324.3599467,
+    "d39de9e21c4669ec": 1797248324.3599467,
+    "db86a49e400e3d0a": 1797248324.3599467,
+    "7f94a69d6831f9e9": 1797248324.3599467,
+    "d511c03af6f135e1": 1797248324.3599467,
+    "0d27c0cde295dd0f": 1797248324.3599467,
+    "41bff3ec6b4c2f88": 1797248324.3599467,
+    "08644d239024871f": 1797248324.3599467,
+    "e21793f8149b4811": 1797248324.3599467
   },
   "drafts": {
     "d6881def13": {
@@ -2803,6 +2795,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
       "text_message_id": 1529
+    },
+    "35ca20b257": {
+      "id": "35ca20b257",
+      "created": 1797248339.8719676,
+      "headline": "Xbox Reverses Suspensions Tied to a GTA 6 Achievement",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYll4QVpmLUQxdmlXcGg4YlFXRllDYU0zRW5uX3FJOWxkckY5N3BOaDJSS1ZkeHpybjVPNUhSRVBUMC1iMEZKN0l3UVVoQzdYeFcwUXFUeUZod0oxdUtnRXpnNVhHc3pNOTlwaXY2c08yOFdZdFVQVm5BcGsxVWo1eU5tMnFvb2ZiZXNMMkhB?oc=5",
+      "source": "The Verge",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797248339/gta-bot/35ca20b257-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797248339/gta-bot/35ca20b257-0.jpg"
+      ],
+      "full_caption": "Xbox has hit the undo button. 🔄\n\nAccording to The Verge, Xbox has walked back suspensions that were handed out over profanity linked to a GTA 6 achievement. The full details of how it happened aren't in the headline we have, so we'll update when more is clear. For players, it's a reminder of how closely platform rules and game content can collide.\n\nDid you think the suspensions were fair in the first place? Tell us below.\n\nSource: The Verge\n\n#GTA6 #GrandTheftAutoVI #Xbox #XboxSeriesX #Achievements #RockstarGames #GTAVI #GamingNews #Leonida #XboxLive",
+      "alt_text": "News graphic with the headline that Xbox has reversed suspensions tied to profanity over a GTA 6 achievement.",
+      "score": 7,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996743/Jason_and_Lucia_13.jpg",
+      "text_message_id": 1531
     }
   },
   "queue": [],
@@ -3644,7 +3655,6 @@
     }
   ],
   "drafts_sent": [
-    1797073742.1510243,
     1797077332.6376002,
     1797080930.9193158,
     1797084530.3155372,
@@ -3662,14 +3672,12 @@
     1797188953.6905332,
     1797235731.7423615,
     1797239331.4868956,
-    1797239350.7729723
+    1797239350.7729723,
+    1797248341.060151
   ],
-  "feed_errors": {
-    "Google News: GTA Online Rockstar": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=GTA+Online+Rockstar+when%3A1d&hl=en-US&gl=US&ceid=US:en"
-  },
+  "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
@@ -3698,6 +3706,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996666/Leonida_Keys_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996743/Jason_and_Lucia_13.jpg"
   ]
 }
