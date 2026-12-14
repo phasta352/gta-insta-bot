@@ -2,19 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797235711.7670305,
+  "last_scout": 1797239314.7274618,
   "seen": {
-    "ed45bceed90f7ce7": 1796029722.094423,
-    "4ea67b0b2b178ba6": 1796029722.094423,
-    "9fba6a428813131a": 1796029722.094423,
-    "ba6d0dff378a4df3": 1796029722.094423,
-    "85072c8a74de82c6": 1796029722.094423,
-    "eb5e38b65b7989f3": 1796029722.094423,
-    "5f49cf61e2e9f984": 1796029722.094423,
-    "1016761499821432": 1796029722.094423,
-    "b91fa6df6847ef96": 1796029722.094423,
-    "0f37c1d56ac81e4d": 1796029722.094423,
-    "0a2f08033da60c6e": 1796029722.094423,
     "500f5c0cbe5259f0": 1796033326.268509,
     "013e94c93e446f41": 1796033326.268509,
     "b24215af023a0208": 1796033326.268509,
@@ -2582,7 +2571,19 @@
     "37f6c9e8964393ac": 1797235719.0803897,
     "c19620ac6bb9eb83": 1797235719.0803897,
     "357026fd964b4293": 1797235719.0803897,
-    "bff23342b31f37b7": 1797235719.0803897
+    "bff23342b31f37b7": 1797235719.0803897,
+    "72062b5cb19e40c1": 1797239321.985191,
+    "045a1d1302996a5b": 1797239321.985191,
+    "a36b5a4ccd8a4bb5": 1797239321.985191,
+    "74a45a07ee9ccd71": 1797239321.985191,
+    "b8b3616482ec5170": 1797239321.985191,
+    "7bd518b8c3ed529e": 1797239321.985191,
+    "f63baf1cf90983f4": 1797239321.985191,
+    "c6f73cab0ba5fb95": 1797239321.985191,
+    "a8260b8587e99411": 1797239321.985191,
+    "c8ade723b07a64fe": 1797239321.985191,
+    "f9c2093ed7758dbd": 1797239321.985191,
+    "601edded7326b721": 1797239321.985191
   },
   "drafts": {
     "d6881def13": {
@@ -2763,6 +2764,44 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996666/Leonida_Keys_03.jpg",
       "text_message_id": 1525
+    },
+    "54af7594f7": {
+      "id": "54af7594f7",
+      "created": 1797239330.3257935,
+      "headline": "GTA+ Members Can Grab a Free Benefactor LRC GT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlZOb2tmZUZxaU1hSU8ybDM4bC1HaXRPMHlZUG4xSWZkS0tGOTA1bDBhLVpHT3RHbkZRZjZjSWdZdFhPR3FJcDVhT2dFaFZfQWlHRXhfay1vUGhGOVhnYWlxd0l4RTMxYTdlTkVRS1pHVFgxTmJlRl9BQWltbmxtTWJhN2VzS25MRmFsbEJOczJORXM3Y2c?oc=5",
+      "source": "A 90s Kid",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797239329/gta-bot/54af7594f7-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797239329/gta-bot/54af7594f7-0.jpg"
+      ],
+      "full_caption": "Free ride alert for GTA+ members! 🚗\n\nRockstar is offering GTA+ members a free Benefactor LRC GT in GTA Online. If you're a member, it's worth logging in to check how to claim it, since details like the timing and the claim steps weren't in the report we saw. We'll share more once Rockstar's own announcement is confirmed.\n\nWill the LRC GT be joining your garage, or is it not your style?\n\nSource: A 90s Kid\n\n#GTAOnline #GTAPlus #GTA #GTA6 #RockstarGames #BenefactorLRCGT #GTAOnlineCars #GTANews #Leonida",
+      "alt_text": "News graphic announcing that GTA+ members can get a free Benefactor LRC GT car in GTA Online.",
+      "score": 8,
+      "reel_url": null,
+      "category": "GTA ONLINE",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
+      "text_message_id": 1527
+    },
+    "a9b3e72250": {
+      "id": "a9b3e72250",
+      "created": 1797239349.6718917,
+      "headline": "GTA 6 Launch Reportedly Sparks Sick Note Spike in Berlin",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc0dMa1J6dXpXN0V5akRtMVFDN1RiWlE5eUEyTlpkTF9vRU4yOE9HaVlLN042Sms5SDRkWm0zbVVhUG1RTjhBTXY3RmFzY1EteFlLeGM3a2FsQVBoZ29IRm93S29LSE1FQkJFM3FvTkFUSk42YmV4RzJvTXhrRWN3SkVaSzhESFNHQVhv?oc=5",
+      "source": "Yahoo",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797239349/gta-bot/a9b3e72250-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797239349/gta-bot/a9b3e72250-0.jpg"
+      ],
+      "full_caption": "Did GTA VI's launch have an effect outside the game too? 🏙️\n\nAccording to a report, an insurer found a spike in sick notes in Berlin around the launch. Only the headline is available so far, so details like the exact figures, the timeframe and how the insurer drew the link aren't clear yet. It's an eye-catching sign of how big the release has been, but it's a finding from an insurer and not an official Rockstar announcement.\n\nAre you planning your playtime around work, or did Leonida win the tug of war? 😅\n\nSource: Yahoo\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Rockstar #RockstarGames #Leonida #GTANews #Gaming #GamingNews #Berlin",
+      "alt_text": "News graphic with the headline that GTA 6's launch reportedly caused a spike in sick notes in Berlin, according to an insurer.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
+      "text_message_id": 1529
     }
   },
   "queue": [],
@@ -3620,13 +3659,13 @@
     1797174544.3183253,
     1797185345.966981,
     1797188953.6905332,
-    1797235731.7423615
+    1797235731.7423615,
+    1797239331.4868956,
+    1797239350.7729723
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
@@ -3654,6 +3693,8 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996666/Leonida_Keys_03.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996666/Leonida_Keys_03.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg"
   ]
 }
