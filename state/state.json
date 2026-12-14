@@ -2,15 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797232115.042021,
+  "last_scout": 1797235711.7670305,
   "seen": {
-    "e7edd1b31cbee5ac": 1796026127.748147,
-    "43485056e343b1c8": 1796026127.748147,
-    "9dbe9a661f42bf77": 1796026127.748147,
-    "5aaddefcca75f7ac": 1796026127.748147,
-    "1a8c2b43213bfd50": 1796026127.748147,
-    "a920294a18810952": 1796026127.748147,
-    "1227fc8477939aba": 1796026127.748147,
     "ed45bceed90f7ce7": 1796029722.094423,
     "4ea67b0b2b178ba6": 1796029722.094423,
     "9fba6a428813131a": 1796029722.094423,
@@ -2583,7 +2576,13 @@
     "762ce6c29353df5b": 1797232122.0730407,
     "9080d7171a8b41c8": 1797232122.0730407,
     "ed7b07a75b552ca5": 1797232122.0730407,
-    "fed1a02a6d67ace1": 1797232122.0730407
+    "fed1a02a6d67ace1": 1797232122.0730407,
+    "3a37f28c0d6015f4": 1797235719.0803897,
+    "f17bf6867009aac9": 1797235719.0803897,
+    "37f6c9e8964393ac": 1797235719.0803897,
+    "c19620ac6bb9eb83": 1797235719.0803897,
+    "357026fd964b4293": 1797235719.0803897,
+    "bff23342b31f37b7": 1797235719.0803897
   },
   "drafts": {
     "d6881def13": {
@@ -2745,6 +2744,25 @@
       ],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
       "text_message_id": 1523
+    },
+    "a122223ff3": {
+      "id": "a122223ff3",
+      "created": 1797235729.939699,
+      "headline": "GTA 6 Achievement Reportedly Triggered an Xbox Auto-Ban",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPSHhOdEZmeGFZU0pIQ2l5Y01JVlR4SW9RMi1yYlpOcEd2UnV2RHNDc0pXemxnYmFmeFc0WkI5ZnEtbHFZaGtHbGFpM2F6ZDBLNGtTNHhwTi1adkkwdFFSZG5lM0VoQUNxVlJVdXYzazJULWM1TXBqU2ViZmJkdElTMjB0MnRhYUY2Q3dxRDllNTgxS3lYZlVRcE1GcFZHdXZBYWFuTTBmeTJjaGJpaGlpM21RQzktRTVvRGhFR1E0dlNlYk1hc25IbU5zZmJuMzNTU25WZjVTcWlxRjVtMmpTZVd1aWxhX0Y0LVVZ?oc=5",
+      "source": "IGN",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797235729/gta-bot/a122223ff3-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797235729/gta-bot/a122223ff3-0.jpg"
+      ],
+      "full_caption": "Unlocking one GTA 6 achievement reportedly got a player banned automatically. 🚨\n\nIGN reports that an achievement with profanity in it was enough to trip Xbox's AI moderation tools and trigger an automatic ban. The headline suggests the player did nothing except unlock it. That raises questions about how automated moderation handles content that comes from the game itself.\n\nWe're waiting on fuller details, so treat this as a developing report.\n\nHave you run into any odd moderation issues on Xbox? Tell us below.\n\nSource: IGN\n\n#GTA6 #GTAVI #GrandTheftAutoVI #Xbox #XboxLive #Achievements #RockstarGames #GTANews #LeonidaDaily #Gaming",
+      "alt_text": "News graphic with the headline about a GTA 6 achievement reportedly triggering an automatic Xbox ban.",
+      "score": 6,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996666/Leonida_Keys_03.jpg",
+      "text_message_id": 1525
     }
   },
   "queue": [],
@@ -3602,12 +3620,12 @@
     1797167341.3620205,
     1797174544.3183253,
     1797185345.966981,
-    1797188953.6905332
+    1797188953.6905332,
+    1797235731.7423615
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996654/Grassrivers_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996612/Mount_Kalaga_National_Park_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996605/Port_Gellhorn_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996727/Lucia_Caminos_05.jpg",
@@ -3636,6 +3654,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996641/Vice_City_23.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996671/Jason_Duval_18.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996714/Brian_Heder_01.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996666/Leonida_Keys_03.jpg"
   ]
 }
