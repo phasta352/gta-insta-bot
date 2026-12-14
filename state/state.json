@@ -2,27 +2,8 @@
   "telegram_offset": 889593736,
   "paused": false,
   "force_scout": false,
-  "last_scout": 1797251915.277004,
+  "last_scout": 1797255555.0439317,
   "seen": {
-    "33d08dad80b74a4f": 1796044132.2470927,
-    "55c74de6d0b4e253": 1796044132.2470927,
-    "d3c839ea57e272c7": 1796044132.2470927,
-    "09768ff4a365f580": 1796044132.2470927,
-    "19108e6a3ed51e33": 1796044132.2470927,
-    "b0b2044bc9c90199": 1796044132.2470927,
-    "95a402a15e1da1bc": 1796044132.2470927,
-    "8d12248dc3cde9b2": 1796044132.2470927,
-    "e3131f5b139da1fe": 1796044132.2470927,
-    "f5c8192f6f014e25": 1796044132.2470927,
-    "bae0ea14b369b196": 1796044132.2470927,
-    "74d9b5c87684b0f9": 1796044132.2470927,
-    "079fef2adbc74b6d": 1796044132.2470927,
-    "3054e9b6065fa250": 1796044132.2470927,
-    "8f4a19b554fbbf07": 1796044132.2470927,
-    "d1439a677c81c20c": 1796044132.2470927,
-    "bfcaedeb16cb3109": 1796044132.2470927,
-    "6f69b30377a2fac9": 1796044132.2470927,
-    "20a27b6f1ee388e5": 1796044132.2470927,
     "c3ab050fd6b73de0": 1796047754.0839343,
     "de34b1d2c6413fa9": 1796047754.0839343,
     "9b30421c90809538": 1796047754.0839343,
@@ -2560,49 +2541,17 @@
     "6995322d58119a7a": 1797251923.9509764,
     "a1761a7797e0d0dd": 1797251923.9509764,
     "a3d093640b8636c5": 1797251923.9509764,
-    "c7586e2793a996b6": 1797251923.9509764
+    "c7586e2793a996b6": 1797251923.9509764,
+    "dbe8ca8eb6ab35b9": 1797255563.3626995,
+    "d954ece891aa5079": 1797255563.3626995,
+    "14d296242482d6c8": 1797255563.3626995,
+    "a1f463a208e98305": 1797255563.3626995,
+    "eb080a23e9d61f12": 1797255563.3626995,
+    "54ec6cc5493d4f00": 1797255563.3626995,
+    "f4fa3670434bc957": 1797255563.3626995,
+    "dca5cbea6cff82df": 1797255563.3626995
   },
   "drafts": {
-    "d6881def13": {
-      "id": "d6881def13",
-      "created": 1797167339.6895874,
-      "headline": "Rockstar is \"lifting the floor\" for every NPC in GTA 6",
-      "url": "https://www.gamesradar.com/games/grand-theft-auto/red-dead-redemption-2s-overproduced-random-encounters-taught-rockstar-that-everything-has-to-rise-to-a-certain-level-in-gta-6/",
-      "source": "GamesRadar+",
-      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167336/gta-bot/d6881def13-0.jpg",
-      "image_urls": [
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167336/gta-bot/d6881def13-0.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167337/gta-bot/d6881def13-1.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167337/gta-bot/d6881def13-2.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167338/gta-bot/d6881def13-3.jpg",
-        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797167339/gta-bot/d6881def13-4.jpg"
-      ],
-      "full_caption": "Rockstar is raising the bar for every pedestrian in GTA 6. 🚶\n\nStudio head Rob Nelson says Red Dead Redemption 2's random encounters felt almost jarring next to ordinary NPCs. The fix is to simplify some elaborate encounter animations and upgrade NPC behaviours and animations across the open world, so everything feels consistent.\n\nWould you rather notice wild set-pieces or a believable crowd?\n\nSource: GamesRadar+\n\n#GTA6 #GTAVI #GrandTheftAutoVI #RockstarGames #RockstarNorth #LeonidaDaily #RedDeadRedemption2 #GTA #OpenWorld #GamingNews",
-      "alt_text": "News graphic with the headline about Rockstar raising the quality of every NPC in GTA 6, tagged NEWS.",
-      "score": 5,
-      "reel_url": null,
-      "category": "NEWS",
-      "slides": [
-        {
-          "title": "The Red Dead 2 problem",
-          "text": "Rockstar noticed that RDR2's random events looked more polished than the general NPC systems. Studio head Rob Nelson says that gap felt jarring."
-        },
-        {
-          "title": "Mo-cap vs. everyday NPCs",
-          "text": "Encounters like two drunks brawling outside a bar were often fully motion-captured. Next to simpler pedestrians with basic behaviours, they stood out."
-        },
-        {
-          "title": "A two-part fix",
-          "text": "Rockstar pulls back on some of the intricate encounter animation. It also raises the quality of NPC behaviours and animations across GTA 6's open world."
-        },
-        {
-          "title": "\"Lifting the floor\"",
-          "text": "That's the team's phrase for it: everything has to rise to a certain level. Nelson says it's a big challenge and takes a long time to get the systems feeling consistent."
-        }
-      ],
-      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996753/Jason_and_Lucia_18.jpg",
-      "text_message_id": 1504
-    },
     "5bd47b9066": {
       "id": "5bd47b9066",
       "created": 1797174542.47174,
@@ -2798,6 +2747,25 @@
       "slides": [],
       "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996743/Jason_and_Lucia_13.jpg",
       "text_message_id": 1531
+    },
+    "1b295c97a2": {
+      "id": "1b295c97a2",
+      "created": 1797255598.1375675,
+      "headline": "GTA 6 on PS5 Gets a $10 Price Drop at Woot",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51dTdjbi1XZ0pBZWNidWdMWkVJcnF1eVZKVDU3NnNtSnVwanJDMG9qUmczT3BUT3VXa056b3I2alhjX3h4Z2VHWXJ2b29MU1hIZEt3TjRROUROMk0?oc=5",
+      "source": "Mashable",
+      "image_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797255597/gta-bot/1b295c97a2-0.jpg",
+      "image_urls": [
+        "https://res.cloudinary.com/nnmxf7gb/image/upload/v1797255597/gta-bot/1b295c97a2-0.jpg"
+      ],
+      "full_caption": "A real discount on GTA 6 for PS5 has landed 💰\n\nAccording to Mashable, retailer Woot has cut $10 off the PS5 version of Grand Theft Auto VI. The outlet calls it a true price drop for the game. It's a retailer deal, not an announcement from Rockstar. Deals like this can change or sell out quickly, so check the listing for the current price and terms before you buy.\n\nWill you grab it at this price, or hold out for a bigger discount?\n\nSource: Mashable\n\n#GTA6 #GrandTheftAutoVI #GTAVI #PS5 #PlayStation5 #GameDeals #VideoGameDeals #Rockstar #Leonida #GamingNews",
+      "alt_text": "News graphic announcing a $10 price drop on the PS5 version of Grand Theft Auto VI at retailer Woot.",
+      "score": 5,
+      "reel_url": null,
+      "category": "NEWS",
+      "slides": [],
+      "background_url": "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996655/Grassrivers_05.jpg",
+      "text_message_id": 1533
     }
   },
   "queue": [],
@@ -3639,7 +3607,6 @@
     }
   ],
   "drafts_sent": [
-    1797080930.9193158,
     1797084530.3155372,
     1797084559.1302605,
     1797088139.999726,
@@ -3656,12 +3623,12 @@
     1797235731.7423615,
     1797239331.4868956,
     1797239350.7729723,
-    1797248341.060151
+    1797248341.060151,
+    1797255601.2192101
   ],
   "feed_errors": {},
   "ig_handle": "@the.leonida.daily",
   "recent_backgrounds": [
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996624/Vice_City_12.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996751/Jason_and_Lucia_08.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996623/Vice_City_07.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996733/Jason_and_Lucia_15.jpg",
@@ -3690,6 +3657,7 @@
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996666/Leonida_Keys_03.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996665/Leonida_Keys_01.jpg",
     "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996647/Grassrivers_08.jpg",
-    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996743/Jason_and_Lucia_13.jpg"
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996743/Jason_and_Lucia_13.jpg",
+    "https://res.cloudinary.com/nnmxf7gb/image/upload/v1794996655/Grassrivers_05.jpg"
   ]
 }
